@@ -1,0 +1,157 @@
+[
+  {
+    "id": 1,
+    "list": 1,
+    "day": 1,
+    "word": "interpret",
+    "pos": "v.",
+    "meaning": "解释；口译",
+    "derivatives": [
+      {
+        "word": "interpretation",
+        "pos": "n.",
+        "meaning": "解释"
+      },
+      {
+        "word": "interpreter",
+        "pos": "n.",
+        "meaning": "口译员"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "list": 1,
+    "day": 1,
+    "word": "suppress",
+    "pos": "v.",
+    "meaning": "压制；抑制",
+    "derivatives": [
+      {
+        "word": "suppression",
+        "pos": "n.",
+        "meaning": "压制"
+      },
+      {
+        "word": "suppressor",
+        "pos": "n.",
+        "meaning": "抑制器"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "list": 1,
+    "day": 1,
+    "word": "hostile",
+    "pos": "adj.",
+    "meaning": "敌对的；不友善的",
+    "derivatives": [
+      {
+        "word": "hostility",
+        "pos": "n.",
+        "meaning": "敌意"
+      },
+      {
+        "word": "hostilely",
+        "pos": "adv.",
+        "meaning": "敌对地"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "list": 2,
+    "day": 25,
+    "word": "allocate",
+    "pos": "v.",
+    "meaning": "分配；拨给",
+    "derivatives": [
+      {
+        "word": "allocation",
+        "pos": "n.",
+        "meaning": "分配"
+      },
+      {
+        "word": "allocable",
+        "pos": "adj.",
+        "meaning": "可分配的"
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "list": 3,
+    "day": 2,
+    "word": "success",
+    "pos": "n.",
+    "meaning": "成功；胜利",
+    "derivatives": [
+      {
+        "word": "successful",
+        "pos": "adj.",
+        "meaning": "成功的"
+      },
+      {
+        "word": "succeed",
+        "pos": "v.",
+        "meaning": "成功；继承"
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "list": 4,
+    "day": 1,
+    "word": "mouse",
+    "pos": "n.",
+    "meaning": "老鼠；鼠标",
+    "derivatives": [
+      {
+        "word": "mousy",
+        "pos": "adj.",
+        "meaning": "胆小的；鼠灰色的"
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "list": 4,
+    "day": 2,
+    "word": "write",
+    "pos": "v.",
+    "meaning": "写；写作",
+    "derivatives": [
+      {
+        "word": "writer",
+        "pos": "n.",
+        "meaning": "作家；作者"
+      },
+      {
+        "word": "writing",
+        "pos": "n.",
+        "meaning": "写作；著作"
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "list": 4,
+    "day": 3,
+    "word": "choose",
+    "pos": "v.",
+    "meaning": "选择；挑选",
+    "derivatives": [
+      {
+        "word": "choice",
+        "pos": "n.",
+        "meaning": "选择"
+      },
+      {
+        "word": "choosy",
+        "pos": "adj.",
+        "meaning": "挑剔的"
+      }
+    ]
+  }
+]

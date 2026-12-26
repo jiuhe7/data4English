@@ -1,0 +1,177 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://english-exam.local/schema/vocab_index.schema.json",
+  "title": "Cross-Year Vocabulary Index Schema",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "generated_at",
+    "source_word_count",
+    "exam_years",
+    "entries"
+  ],
+  "properties": {
+    "generated_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "source_word_count": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "exam_years": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "type": "integer",
+        "minimum": 2001,
+        "maximum": 2024
+      }
+    },
+    "entries": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/index_entry"
+      }
+    }
+  },
+  "$defs": {
+    "vocab_category": {
+      "type": "string",
+      "enum": [
+        "rare_meaning",
+        "collocation",
+        "confusable",
+        "exam_core",
+        "writing_phrase"
+      ]
+    },
+    "occurrence_item": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "year",
+        "id",
+        "headword",
+        "pos",
+        "category",
+        "context_meaning",
+        "base_meaning",
+        "note",
+        "sentence_ids",
+        "sample_en",
+        "sample_zh"
+      ],
+      "properties": {
+        "year": {
+          "type": "integer",
+          "minimum": 2001,
+          "maximum": 2024
+        },
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "headword": {
+          "type": "string",
+          "minLength": 1
+        },
+        "pos": {
+          "type": "string"
+        },
+        "category": {
+          "$ref": "#/$defs/vocab_category"
+        },
+        "context_meaning": {
+          "type": "string"
+        },
+        "base_meaning": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "note": {
+          "type": "string"
+        },
+        "sentence_ids": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "sample_en": {
+          "type": "string"
+        },
+        "sample_zh": {
+          "type": "string"
+        }
+      }
+    },
+    "index_entry": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "key",
+        "headword",
+        "category",
+        "in_core_vocab",
+        "matched_core_word",
+        "core_unit",
+        "years",
+        "occurrence_count",
+        "items"
+      ],
+      "properties": {
+        "key": {
+          "type": "string",
+          "minLength": 1
+        },
+        "headword": {
+          "type": "string",
+          "minLength": 1
+        },
+        "category": {
+          "$ref": "#/$defs/vocab_category"
+        },
+        "in_core_vocab": {
+          "type": "boolean"
+        },
+        "matched_core_word": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "core_unit": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "years": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "type": "integer",
+            "minimum": 2001,
+            "maximum": 2024
+          }
+        },
+        "occurrence_count": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "items": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/occurrence_item"
+          }
+        }
+      }
+    }
+  }
+}

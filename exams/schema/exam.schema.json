@@ -1,0 +1,891 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://english-exam.local/schema/exam.schema.json",
+  "title": "Postgraduate Entrance Exam Data Schema",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "year",
+    "title",
+    "format_era",
+    "source_pdf",
+    "page_count",
+    "answer_source",
+    "answer_reference_note",
+    "answer_summary",
+    "status",
+    "sections",
+    "vocab"
+  ],
+  "properties": {
+    "year": {
+      "type": "integer",
+      "minimum": 2001,
+      "maximum": 2024
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1
+    },
+    "format_era": {
+      "type": "string",
+      "enum": [
+        "legacy_2001_2004",
+        "modern_2005_2024"
+      ]
+    },
+    "source_pdf": {
+      "type": "string",
+      "minLength": 1
+    },
+    "page_count": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "answer_source": {
+      "type": "string",
+      "enum": [
+        "pdf",
+        "external_verified",
+        "missing_in_pdf"
+      ]
+    },
+    "answer_reference_note": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "answer_summary": {
+      "type": "object",
+      "propertyNames": {
+        "pattern": "^[0-9]+$"
+      },
+      "additionalProperties": {
+        "type": [
+          "string",
+          "null"
+        ]
+      }
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "draft",
+        "reviewed",
+        "published"
+      ]
+    },
+    "sections": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "#/$defs/section"
+      }
+    },
+    "vocab": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/vocab_entry"
+      }
+    }
+  },
+  "$defs": {
+    "section": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "section_label",
+        "type"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "section_label": {
+          "type": "string",
+          "minLength": 1
+        },
+        "type": {
+          "type": "string",
+          "enum": [
+            "cloze",
+            "reading_a",
+            "reading_b_new_type",
+            "translation",
+            "writing_a",
+            "writing_b",
+            "other"
+          ]
+        },
+        "points": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "directions": {
+          "type": "string"
+        },
+        "title": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "paragraphs": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/paragraph"
+          }
+        },
+        "questions": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/question"
+          }
+        },
+        "translation_items": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/translation_item"
+          }
+        },
+        "writing_task": {
+          "oneOf": [
+            {
+              "type": "null"
+            },
+            {
+              "$ref": "#/$defs/writing_task"
+            }
+          ]
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "type": {
+                "enum": [
+                  "cloze",
+                  "reading_a",
+                  "reading_b_new_type",
+                  "translation"
+                ]
+              }
+            },
+            "required": [
+              "type"
+            ]
+          },
+          "then": {
+            "required": [
+              "paragraphs"
+            ]
+          }
+        }
+      ]
+    },
+    "paragraph": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "paragraph_no",
+        "role_note",
+        "sentences"
+      ],
+      "properties": {
+        "paragraph_no": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "role_note": {
+          "type": "string"
+        },
+        "sentences": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/sentence"
+          }
+        }
+      }
+    },
+    "syntax_segment": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "text",
+        "role"
+      ],
+      "properties": {
+        "text": {
+          "type": "string",
+          "minLength": 1
+        },
+        "role": {
+          "type": "string",
+          "enum": [
+            "subject",
+            "predicate",
+            "object",
+            "predicative",
+            "attribute",
+            "adverbial",
+            "clause",
+            "non_finite",
+            "insertion",
+            "connector",
+            "inversion",
+            "plain"
+          ]
+        },
+        "note": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    },
+    "vocab_ref": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "vocab_id",
+        "surface"
+      ],
+      "properties": {
+        "vocab_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "surface": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "sentence": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "en",
+        "zh",
+        "is_complex",
+        "difficulty",
+        "syntax_segments",
+        "grammar_tags",
+        "grammar_notes",
+        "vocab_refs"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "en": {
+          "type": "string",
+          "minLength": 1
+        },
+        "en_with_blanks": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "en_filled": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "zh": {
+          "type": "string"
+        },
+        "literal_zh": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "is_complex": {
+          "type": "boolean"
+        },
+        "difficulty": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 5
+        },
+        "syntax_segments": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/syntax_segment"
+          }
+        },
+        "syntax_outline": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "grammar_tags": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "grammar_notes": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "vocab_refs": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/vocab_ref"
+          }
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "is_complex": {
+                "const": true
+              }
+            },
+            "required": [
+              "is_complex"
+            ]
+          },
+          "then": {
+            "required": [
+              "literal_zh",
+              "syntax_outline",
+              "grammar_tags",
+              "grammar_notes"
+            ],
+            "properties": {
+              "literal_zh": {
+                "type": "string",
+                "minLength": 1
+              },
+              "syntax_outline": {
+                "type": "string",
+                "minLength": 1
+              },
+              "grammar_tags": {
+                "type": "array",
+                "minItems": 1
+              },
+              "grammar_notes": {
+                "type": "array",
+                "minItems": 1
+              }
+            }
+          }
+        }
+      ]
+    },
+    "option": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "key",
+        "text",
+        "zh",
+        "is_correct",
+        "error_type",
+        "analysis"
+      ],
+      "properties": {
+        "key": {
+          "type": "string",
+          "minLength": 1
+        },
+        "text": {
+          "type": "string",
+          "minLength": 1
+        },
+        "zh": {
+          "type": "string"
+        },
+        "is_correct": {
+          "type": "boolean"
+        },
+        "error_type": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "enum": [
+            "distorted",
+            "not_mentioned",
+            "too_narrow",
+            "too_broad",
+            "reversed_logic",
+            "too_absolute",
+            "off_topic",
+            "wrong_collocation",
+            "wrong_meaning",
+            "wrong_connector",
+            "misplaced_cohesion",
+            null
+          ]
+        },
+        "analysis": {
+          "type": "string"
+        }
+      },
+      "if": {
+        "properties": {
+          "is_correct": {
+            "const": true
+          }
+        },
+        "required": [
+          "is_correct"
+        ]
+      },
+      "then": {
+        "properties": {
+          "error_type": {
+            "type": "null"
+          }
+        }
+      },
+      "else": {
+        "properties": {
+          "error_type": {
+            "type": "string",
+            "enum": [
+              "distorted",
+              "not_mentioned",
+              "too_narrow",
+              "too_broad",
+              "reversed_logic",
+              "too_absolute",
+              "off_topic",
+              "wrong_collocation",
+              "wrong_meaning",
+              "wrong_connector",
+              "misplaced_cohesion"
+            ]
+          }
+        }
+      }
+    },
+    "question": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "question_no",
+        "stem",
+        "stem_zh",
+        "question_type",
+        "options",
+        "correct_answer",
+        "evidence_sentence_ids",
+        "paraphrase_pair",
+        "solution_steps"
+      ],
+      "properties": {
+        "question_no": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "stem": {
+          "type": "string"
+        },
+        "stem_zh": {
+          "type": "string"
+        },
+        "question_type": {
+          "type": "string",
+          "minLength": 1
+        },
+        "options": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/option"
+          }
+        },
+        "correct_answer": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "evidence_sentence_ids": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "paraphrase_pair": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "solution_steps": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "score_chunk": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "en_chunk",
+        "literal",
+        "polished",
+        "trap_note"
+      ],
+      "properties": {
+        "en_chunk": {
+          "type": "string",
+          "minLength": 1
+        },
+        "literal": {
+          "type": "string"
+        },
+        "polished": {
+          "type": "string"
+        },
+        "trap_note": {
+          "type": "string"
+        }
+      }
+    },
+    "translation_item": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "question_no",
+        "sentence_id",
+        "underlined_en",
+        "official_zh",
+        "score_chunks",
+        "polished_zh",
+        "pitfalls"
+      ],
+      "properties": {
+        "question_no": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "sentence_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "underlined_en": {
+          "type": "string",
+          "minLength": 1
+        },
+        "official_zh": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "score_chunks": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/score_chunk"
+          }
+        },
+        "polished_zh": {
+          "type": "string"
+        },
+        "pitfalls": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "writing_image": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "path",
+        "caption",
+        "alt_text"
+      ],
+      "properties": {
+        "path": {
+          "type": "string",
+          "minLength": 1
+        },
+        "caption": {
+          "type": "string"
+        },
+        "alt_text": {
+          "type": "string"
+        }
+      }
+    },
+    "writing_essay_paragraph": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "en",
+        "zh",
+        "role",
+        "highlights",
+        "frame_pattern"
+      ],
+      "properties": {
+        "en": {
+          "type": "string",
+          "minLength": 1
+        },
+        "zh": {
+          "type": "string"
+        },
+        "role": {
+          "type": "string",
+          "minLength": 1
+        },
+        "highlights": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "frame_pattern": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    },
+    "writing_task": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "question_no",
+        "genre",
+        "word_limit",
+        "points",
+        "directions_en",
+        "directions_zh",
+        "images",
+        "analysis",
+        "model_essay",
+        "reusable_frames",
+        "vocab_refs"
+      ],
+      "properties": {
+        "question_no": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "genre": {
+          "type": "string",
+          "minLength": 1
+        },
+        "word_limit": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "min",
+            "max",
+            "target_text"
+          ],
+          "properties": {
+            "min": {
+              "type": "integer",
+              "minimum": 1
+            },
+            "max": {
+              "type": "integer",
+              "minimum": 1
+            },
+            "target_text": {
+              "type": "string",
+              "minLength": 1
+            }
+          }
+        },
+        "points": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "directions_en": {
+          "type": "string"
+        },
+        "directions_zh": {
+          "type": "string"
+        },
+        "images": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/writing_image"
+          }
+        },
+        "analysis": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "topic_intent",
+            "visual_data_reading",
+            "outline"
+          ],
+          "properties": {
+            "topic_intent": {
+              "type": "string"
+            },
+            "visual_data_reading": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "outline": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            }
+          }
+        },
+        "model_essay": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "content_origin",
+            "word_count",
+            "paragraphs"
+          ],
+          "properties": {
+            "content_origin": {
+              "const": "authored_model_essay"
+            },
+            "word_count": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "paragraphs": {
+              "type": "array",
+              "minItems": 1,
+              "items": {
+                "$ref": "#/$defs/writing_essay_paragraph"
+              }
+            }
+          }
+        },
+        "reusable_frames": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "vocab_refs": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      }
+    },
+    "vocab_entry": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "headword",
+        "phonetic",
+        "pos",
+        "context_meaning",
+        "base_meaning",
+        "category",
+        "note",
+        "sentence_ids",
+        "in_core_vocab",
+        "matched_core_word",
+        "core_unit"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "headword": {
+          "type": "string",
+          "minLength": 1
+        },
+        "phonetic": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "pos": {
+          "type": "string"
+        },
+        "context_meaning": {
+          "type": "string",
+          "minLength": 1
+        },
+        "base_meaning": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "category": {
+          "type": "string",
+          "enum": [
+            "rare_meaning",
+            "collocation",
+            "confusable",
+            "exam_core",
+            "writing_phrase"
+          ]
+        },
+        "note": {
+          "type": "string"
+        },
+        "sentence_ids": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "in_core_vocab": {
+          "type": "boolean"
+        },
+        "matched_core_word": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "core_unit": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    }
+  }
+}

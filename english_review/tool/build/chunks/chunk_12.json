@@ -1,0 +1,323 @@
+{
+ "unit_vocabulary": {
+  "5-6": [
+   "guarantee | guarantor | guaranteed",
+   "shape | shapely | shapeless",
+   "commerce | commercial | commercially",
+   "manufacture | manufacturer | manufactured",
+   "shuttle | shuttled | shuttleless",
+   "resign | resignation | resigned",
+   "nightmare | nightmarish | nightmared",
+   "landscape | landscaped | landscaper",
+   "irrespective | respect | irrespectively",
+   "cargo | cargoless | cargoed",
+   "delegate | delegation | delegated",
+   "ascend | ascent | ascending",
+   "speciality | special | specially",
+   "propaganda | propagandist | propagandistic",
+   "sovereign | sovereignty | sovereignly",
+   "eminent | eminence | eminently",
+   "graphic | graphics | graphically",
+   "tropical | tropic | tropically",
+   "irony | ironic | ironically",
+   "funeral | funerary | funeraless",
+   "breeze | breezy | breezeless",
+   "warranty | warrant | warranted",
+   "irrigate | irrigation | irrigated",
+   "pub | publess | pubbed",
+   "crust | crusted | crustless",
+   "federation | federate | federated",
+   "razor | razorless | razored",
+   "insert | insertion | inserted"
+  ],
+  "5-7": [
+   "puppet | puppetry | puppetless",
+   "delicate | delicacy | delicately",
+   "insist | insistence | insistent",
+   "warfare | warfarer | warfareless",
+   "emphasize | emphasis | emphatic",
+   "bore | boredom | boring",
+   "tribute | tributary | tributed",
+   "revenue | revenuer | revenueless",
+   "mercy | merciful | merciless",
+   "arouse | arousal | arousing",
+   "goose | gooselike | gooseless",
+   "exquisite | exquisiteness | exquisitely",
+   "ward | warden | wardless",
+   "lend | lender | lendable",
+   "entail | entailment | entailed",
+   "engagement | engage | engaged",
+   "Catholic | Catholicism | Catholicize",
+   "prosperity | prosperous | prosperously",
+   "slap | slapper | slapping",
+   "spoil | spoiler | spoiled",
+   "hum | hummer | humming",
+   "textile | textural | textileless",
+   "excel | excellence | excellent",
+   "midst | mid | midstless",
+   "outrage | outrageous | outrageously",
+   "insure | insurance | insured",
+   "negligible | negligence | negligibly",
+   "corporation | corporate | corporately",
+   "lottery | lotter | lotteryless"
+  ],
+  "5-8": [
+   "stuff | stuffing | stuffed",
+   "reed | reedy | reedless",
+   "index | indexed | indexless",
+   "exceptional | exception | exceptionally",
+   "ritual | ritualize | ritually",
+   "refrigerator | refrigerate | refrigerated",
+   "clothe | clothing | clothed",
+   "ladder | laddered | ladderless",
+   "liberate | liberation | liberated",
+   "virtue | virtuous | virtuously",
+   "groan | groaner | groaning",
+   "preposition | prepositional | prepositionally",
+   "corruption | corrupt | corruptly",
+   "peculiar | peculiarity | peculiarly",
+   "pea | pealike | pealess",
+   "correspond | correspondence | corresponding",
+   "syndrome | syndromic | syndromeless",
+   "directory | directorial | directoryless",
+   "reverse | reversal | reversed",
+   "sow | sower | sown",
+   "stationary | station | stationarily",
+   "commence | commencement | commencing",
+   "pulse | pulsed | pulseless",
+   "pool | pooled | poolless",
+   "wipe | wiper | wiped",
+   "garlic | garlicky | garlicless",
+   "prosecute | prosecution | prosecuted",
+   "hound | hounded | houndless",
+   "bleak | bleakness | bleakly"
+  ]
+ },
+ "sentences": [
+  {
+   "id": 541,
+   "unit": "5-6",
+   "en": "The manufacturer guaranteed the shuttle's cargo would ascend safely, though the nightmarish landscape of tropical storms made this warranty somewhat ironic."
+  },
+  {
+   "id": 542,
+   "unit": "5-6",
+   "en": "Sovereign nations often delegate commercial matters to specialized federations, irrespective of how this might affect local manufacturers' sovereignty."
+  },
+  {
+   "id": 543,
+   "unit": "5-6",
+   "en": "The eminent landscape architect resigned after his propagandistic graphics failed to shape public opinion about the irrigated tropical gardens."
+  },
+  {
+   "id": 544,
+   "unit": "5-6",
+   "en": "\"Our speciality in razor-thin crust manufacturing,\" the delegate stated breezily, \"is warranted by years of commercial success in the pub industry.\""
+  },
+  {
+   "id": 545,
+   "unit": "5-6",
+   "en": "The funerary procession moved graphically through the manufactured landscape, its ascending path an ironic contrast to the deceased's descending fortunes."
+  },
+  {
+   "id": 546,
+   "unit": "5-6",
+   "en": "Tropical breezes carried the scent of irrigated fields as the federated delegates inserted last-minute changes to the commerce agreement."
+  },
+  {
+   "id": 547,
+   "unit": "5-6",
+   "en": "The propagandist's graphic depiction of a sovereign nation's ascent to eminence was ironically shaped by foreign manufacturers' influence."
+  },
+  {
+   "id": 548,
+   "unit": "5-6",
+   "en": "Irrespective of warranty claims, the razor's insertion mechanism proved commercially unsuccessful in tropical climates where humidity caused crusted residue."
+  },
+  {
+   "id": 549,
+   "unit": "5-6",
+   "en": "The resigned landscaper's nightmarish vision of a shuttleless future was ironically contrasted with his earlier eminent designs for tropical resorts."
+  },
+  {
+   "id": 550,
+   "unit": "5-6",
+   "en": "Manufactured goods in the federated states carried no guarantee of quality, though commercial propaganda shaped consumer perceptions otherwise."
+  },
+  {
+   "id": 551,
+   "unit": "5-6",
+   "en": "The pub's specialty - crustless tropical fruit pies - became ironically famous after a breezeless heatwave caused the cream filling to ascend to room temperature too quickly."
+  },
+  {
+   "id": 552,
+   "unit": "5-6",
+   "en": "Sovereignly ignoring the delegation's warnings, the manufacturer inserted substandard parts into the irrigation equipment, leading to warranted complaints from tropical farmers."
+  },
+  {
+   "id": 553,
+   "unit": "5-6",
+   "en": "The funerary commerce of selling guaranteed grave markers shaped like shuttles struck many as an ironic commentary on mankind's ascent to space."
+  },
+  {
+   "id": 554,
+   "unit": "5-6",
+   "en": "\"Our federation's eminence in razor manufacturing,\" the delegate proclaimed graphically, \"is warranted by three centuries of commercial success.\""
+  },
+  {
+   "id": 555,
+   "unit": "5-6",
+   "en": "Irrespective of the tropical storm warnings, the landscaper inserted the final plants, guaranteeing the nightmarish project would be completed by the deadline."
+  },
+  {
+   "id": 556,
+   "unit": "5-7",
+   "en": "The delicate puppetry performance in the Catholic ward aroused such enthusiasm that even the usually bored revenue officers stood in tribute."
+  },
+  {
+   "id": 557,
+   "unit": "5-7",
+   "en": "\"Warfare entails more than just physical conflict,\" the professor emphasized, while his students engaged in a heated debate about medieval tributary systems."
+  },
+  {
+   "id": 558,
+   "unit": "5-7",
+   "en": "The textile corporation's prosperity was insured through exquisite craftsmanship, though some critics insisted their methods spoiled traditional techniques."
+  },
+  {
+   "id": 559,
+   "unit": "5-7",
+   "en": "In the midst of humming sewing machines, the engaged couple lent their support to a puppetry workshop for ward patients, creating an atmosphere far from boring."
+  },
+  {
+   "id": 560,
+   "unit": "5-7",
+   "en": "Catholic charities showed merciful insistence on helping the revenueless families, their actions serving as a quiet tribute to human dignity."
+  },
+  {
+   "id": 561,
+   "unit": "5-7",
+   "en": "The outrageous slap on the table startled everyone as the warden insisted the spoiled food in the cafeteria was negligible compared to real problems."
+  },
+  {
+   "id": 562,
+   "unit": "5-7",
+   "en": "Excellent textile designs from the corporate competition will be exhibited alongside exquisite puppetry creations in the hospital ward."
+  },
+  {
+   "id": 563,
+   "unit": "5-7",
+   "en": "The lottery winner's sudden prosperity aroused mixed emotions - joy from lenders who'd be repaid, outrage from those who saw it as unearned."
+  },
+  {
+   "id": 564,
+   "unit": "5-7",
+   "en": "\"Puppetry isn't just child's play,\" the artist emphasized delicately, \"it entails the same excellence as any fine art form.\""
+  },
+  {
+   "id": 565,
+   "unit": "5-7",
+   "en": "In Catholic tradition, the merciful are blessed with prosperity, though modern corporations often negligibly consider such values in their business models."
+  },
+  {
+   "id": 566,
+   "unit": "5-7",
+   "en": "The engaged couple's exquisite wedding plans were nearly spoiled when the caterer insisted on serving gooseless dishes despite the family's traditions."
+  },
+  {
+   "id": 567,
+   "unit": "5-7",
+   "en": "Midst the humming of the textile factory, workers found the insurance representative's speech about negligible risks to be outrageously misleading."
+  },
+  {
+   "id": 568,
+   "unit": "5-7",
+   "en": "The puppetry performance delicately portrayed warfare's cruelty while paying tribute to those who showed mercy in conflict zones."
+  },
+  {
+   "id": 569,
+   "unit": "5-7",
+   "en": "\"Our corporation's excellence in textile manufacturing,\" the CEO insisted, \"is insured by generations of exquisite craftsmanship.\""
+  },
+  {
+   "id": 570,
+   "unit": "5-7",
+   "en": "The Catholic warden's merciful decision to allow puppetry performances in the children's ward aroused prosperity in spirits if not in revenue."
+  },
+  {
+   "id": 571,
+   "unit": "5-8",
+   "en": "The stuffed refrigerator in the communal kitchen stood as a peculiar exception to the otherwise bleak living conditions in the liberated village."
+  },
+  {
+   "id": 572,
+   "unit": "5-8",
+   "en": "Ritually wiping the ladder before climbing, the virtuous farmer commenced sowing peas in the reedy field, his groaning knees protesting each movement."
+  },
+  {
+   "id": 573,
+   "unit": "5-8",
+   "en": "\"Corruption in the directory of public officials,\" the prosecutor emphasized, \"corresponds directly to the syndrome of distrust plaguing our society.\""
+  },
+  {
+   "id": 574,
+   "unit": "5-8",
+   "en": "The exceptional case of pulseless revival puzzled doctors, while in the pool house, others were hounded by peculiar garlicky odors from the stationary food truck."
+  },
+  {
+   "id": 575,
+   "unit": "5-8",
+   "en": "In the liberated territory, people clothed in traditional garments ritually reversed roles during harvest festivals, their corresponding dances telling stories of virtue overcoming corruption."
+  },
+  {
+   "id": 576,
+   "unit": "5-8",
+   "en": "The bleak landscape showed no reeds or peas, just an indexless collection of abandoned refrigerators standing like sentinels of a failed agricultural experiment."
+  },
+  {
+   "id": 577,
+   "unit": "5-8",
+   "en": "\"Commencing prosecution in corruption cases requires exceptional evidence,\" the judge noted, wiping his glasses while stationary at the bench."
+  },
+  {
+   "id": 578,
+   "unit": "5-8",
+   "en": "The virtuous grandmother's ritual of stuffing garlicky peas into homemade sausages corresponded perfectly with the commencement of winter solstice celebrations."
+  },
+  {
+   "id": 579,
+   "unit": "5-8",
+   "en": "In the liberated prison camp, even the bleakest barracks had makeshift refrigerators - peculiar, groaning contraptions made from reversed washing machine parts."
+  },
+  {
+   "id": 580,
+   "unit": "5-8",
+   "en": "The directory of virtuous leaders stood in stark contrast to the corrupted officials currently being hounded by prosecutors through corresponding legal channels."
+  },
+  {
+   "id": 581,
+   "unit": "5-8",
+   "en": "\"Exceptional circumstances require exceptional measures,\" the doctor muttered, feeling the patient's pulseless wrist while stationary in the bleak emergency room."
+  },
+  {
+   "id": 582,
+   "unit": "5-8",
+   "en": "The ritual sowing of reeds along the riverbank commenced under bleak skies, while corresponding plantings of peas were delayed due to the corrupted soil."
+  },
+  {
+   "id": 583,
+   "unit": "5-8",
+   "en": "In the liberated factory, workers stuffed clothing into refrigerators - a peculiar but effective method they'd developed to protect textiles from corrupt officials' searches."
+  },
+  {
+   "id": 584,
+   "unit": "5-8",
+   "en": "The virtuous teacher's stationary position at the head of the classroom contrasted with her liberated teaching methods that reversed traditional educational hierarchies."
+  },
+  {
+   "id": 585,
+   "unit": "5-8",
+   "en": "As the groaning refrigerator finally died, its peculiar contents - from garlic to peas - were hastily stuffed into coolers corresponding to their perishability."
+  }
+ ]
+}

@@ -1,0 +1,18 @@
+# Build / dependency caches (exceed GitHub 100 MB file limit or regenerable)
+english_review/.dart_tool/
+english_review/build/
+english_review/.flutter-plugins-dependencies
+english_review/.idea/
+exams/tools/node_modules/
+exams/.venv/
+exams/raw_pages/
+exams/raw_ocr/
+**/__pycache__/
+*.pyc
+
+# Local agent scratch
+.superpowers/
+
+# OS metadata
+.DS_Store
+Thumbs.db

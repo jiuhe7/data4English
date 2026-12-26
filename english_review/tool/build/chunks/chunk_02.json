@@ -1,0 +1,454 @@
+{
+ "unit_vocabulary": {
+  "2-23": [
+   "prevail | prevailing | prevalence",
+   "documentary | document",
+   "juvenile | juvenility",
+   "enrol | enrollment",
+   "tile | tiling",
+   "cashier | cash",
+   "headline | headliner",
+   "lubricate | lubrication | lubricant",
+   "nitrogen | nitrogenous",
+   "seal | sealed",
+   "exclaim | exclamation | exclamatory",
+   "pose | poser",
+   "navy | naval",
+   "hail | hailer",
+   "ounce | ouncer",
+   "bride | bridal",
+   "oxide | oxidize",
+   "leaflet | leafleting",
+   "discreet | discretion",
+   "supper | supperless",
+   "up-to-date | update",
+   "tide | tidal",
+   "bibliography | bibliographic",
+   "sip | sipper",
+   "decorate | decoration | decorative",
+   "headquarters | headquarter"
+  ],
+  "2-24": [
+   "terminate | termination",
+   "electrician | electric",
+   "shrug | shrugger",
+   "celebrate | celebration | celebratory",
+   "alliance | ally",
+   "temporal | temporality",
+   "saddle | saddler",
+   "lawn | lawned",
+   "spite | spiteful",
+   "import | importer",
+   "tank | tanker",
+   "coarse | coarsen",
+   "laundry | launder",
+   "paradox | paradoxical",
+   "vaccine | vaccinate",
+   "oblige | obligation"
+  ],
+  "2-25": [
+   "resolve | resolution",
+   "tentative | tentatively",
+   "spontaneous | spontaneity",
+   "colonel | colonelcy",
+   "subject | subjective",
+   "imperial | imperialism",
+   "solitary | solitude",
+   "intrigue | intriguing",
+   "pant | panting",
+   "portion | portionless",
+   "commonwealth | commonweal",
+   "butcher | butchery",
+   "gaol | gaoler",
+   "imperative | imperatively",
+   "shove | shover",
+   "regard | regardless",
+   "bang | banger",
+   "aluminum | aluminize",
+   "hydrogen | hydrogenate",
+   "ministry | ministerial",
+   "affiliate | affiliation"
+  ],
+  "2-26": [
+   "repertoire | repertory",
+   "expire | expiration | expiratory",
+   "desolate | desolation",
+   "surgeon | surgery | surgical",
+   "slender | slenderize",
+   "pickup | pick",
+   "tray | trayful",
+   "analogy | analogous",
+   "sake | sake",
+   "pillar | pillared",
+   "expenditure | expend",
+   "specimen | specific",
+   "germ | germinate",
+   "security | secure",
+   "discrepancy | discrepant",
+   "missionary | mission",
+   "situate | situation",
+   "rent | rental",
+   "illusion | illusory",
+   "champagne | champagneless",
+   "scarce | scarcity",
+   "restless | restlessly"
+  ],
+  "2-27": [
+   "discard | discardable",
+   "sharp | sharpen",
+   "panel | panelist",
+   "prototype | prototypical",
+   "rod | rodlike",
+   "weekly | week",
+   "veteran | veteranship",
+   "renovate | renovation",
+   "ascertain | ascertainable",
+   "youngster | young",
+   "foul | foulness",
+   "turmoil | turmoiled",
+   "peanut | peanutty",
+   "outing | out",
+   "obstacle | obstruct",
+   "lace | lacy",
+   "rip | ripped",
+   "thorn | thorny",
+   "succession | successive",
+   "enlighten | enlightenment",
+   "subordinate | subordination",
+   "wax | waxy",
+   "merge | merger",
+   "occasion | occasional"
+  ],
+  "2-28": [
+   "magnetic | magnetism | magnetize",
+   "posture | postural | posture",
+   "decisive | decide | decision | indecisive",
+   "metropolitan | metropolis | metropolitanize",
+   "glide | glider | gliding",
+   "curiosity | curious | curiously",
+   "naive | naivety | naively",
+   "wander | wanderer | wandering",
+   "melt | melting | meltdown",
+   "steel | steely | steeliness",
+   "valve | valved | valveless",
+   "ripe | ripen | ripeness",
+   "fiction | fictional | fictionalize",
+   "damp | dampen | dampness",
+   "lofty | loftiness | loftily",
+   "bruise | bruised | bruising",
+   "wooden | woodenly | woodenness",
+   "flesh | fleshy | fleshly",
+   "mistress | master | mistress-ship",
+   "renaissance | renaissance | renaissant",
+   "loan | loaner | loanee",
+   "periodical | periodically | periodicity"
+  ],
+  "2-29": [
+   "Contemplate | contemplation | contemplative",
+   "Shipment | ship | shippable",
+   "Deck | decked | deckless",
+   "Endow | endowment | endowed",
+   "Controversy | controversial | controversially",
+   "Technical | technically | technician",
+   "County | countywide | countyless",
+   "Leather | leathery | leatherless",
+   "Suite | suited | suiteless",
+   "Instantaneous | instantaneously | instantaneity",
+   "Shed | shedding | shedless",
+   "Foundation | foundational | foundationless",
+   "Locker | lockered | lockerless",
+   "Claw | clawed | clawless",
+   "Possess | possession | possessive",
+   "Disastrous | disaster | disastrously",
+   "Serial | serialize | serially",
+   "Render | rendering | renderable",
+   "Stack | stacked | stackless",
+   "Tender | tenderness | tenderly",
+   "Cheque | chequebook | chequeless",
+   "Bail | bailable | bailment",
+   "Calculate | calculation | calculative",
+   "Destruction | destructive | destructively",
+   "Pat | patted | patless",
+   "Owing to | owe | owed",
+   "Nap | napped | napless",
+   "Curb | curbed | curbless",
+   "Estimate | estimation | estimative",
+   "Congress | congressional | congressless",
+   "Plumber | plumbing | plumberless",
+   "Illustrate | illustration | illustrative",
+   "Individual | individuality | individually",
+   "Fleet | fleeting | fleetless",
+   "Urgent | urgency | urgently",
+   "Disc | disced | discless",
+   "Interference | interfere | interfering",
+   "Percentage | percent | percental"
+  ],
+  "2-30": [
+   "accord | accordance | accordant",
+   "boycott | boycotter | boycottable",
+   "conceive | conception | conceivable",
+   "colony | colonial | colonize",
+   "counterpart | counterparty | counterpartless",
+   "coward | cowardly | cowardice",
+   "demographic | demography | demographically",
+   "diameter | diametric | diametrically",
+   "drum | drummer | drumless",
+   "echo | echoic | echoless",
+   "fatigue | fatigued | fatigueless",
+   "flush | flushed | flushable",
+   "fragment | fragmented | fragmentary",
+   "harness | harnessed | harnessless",
+   "inhabit | inhabitant | inhabitable",
+   "incidentally | incidental | incident",
+   "intersection | intersect | intersectional",
+   "intrinsic | intrinsically | intrinsicality",
+   "interact | interaction | interactive",
+   "lever | leverage | leverless",
+   "motel | motellike | moteless",
+   "normalization | normalize | normalizable",
+   "pedestrian | pedestrianize | pedestrianism",
+   "peel | peeled | peeler",
+   "plunge | plunger | plunging",
+   "pop | popper | popless",
+   "preach | preacher | preachable",
+   "quantitative | quantity | quantitatively",
+   "reinforce | reinforcement | reinforced",
+   "snatch | snatcher | snatchy",
+   "sole | solely | soleless",
+   "spark | sparkly | sparkless",
+   "straight | straighten | straightness",
+   "sway | swaying | swayless",
+   "tub | tubful | tubless",
+   "tuck | tucked | tucker",
+   "warrant | warranty | warranted",
+   "wicked | wickedly | wickedness"
+  ]
+ },
+ "sentences": [
+  {
+   "id": 91,
+   "unit": "2-23",
+   "en": "The juvenile offender's enrollment in the rehabilitation program was seen as a positive step forward."
+  },
+  {
+   "id": 92,
+   "unit": "2-23",
+   "en": "Headline news about the lubricant breakthrough dominated business discussions for weeks."
+  },
+  {
+   "id": 93,
+   "unit": "2-23",
+   "en": "Nitrogen levels in the soil were carefully monitored to ensure optimal conditions for crop growth."
+  },
+  {
+   "id": 94,
+   "unit": "2-23",
+   "en": "The navy's discreet operations in the region were finally disclosed after months of speculation."
+  },
+  {
+   "id": 95,
+   "unit": "2-24",
+   "en": "Electricians worked around the clock to repair damage caused by the storm before the celebration events."
+  },
+  {
+   "id": 96,
+   "unit": "2-24",
+   "en": "The temporal nature of the pain suggested it wasn't caused by any chronic condition."
+  },
+  {
+   "id": 97,
+   "unit": "2-24",
+   "en": "Coarse language during the parliamentary debate shocked observers expecting more dignified discourse."
+  },
+  {
+   "id": 98,
+   "unit": "2-24",
+   "en": "The paradox of requiring experience for entry-level positions frustrated many young job seekers."
+  },
+  {
+   "id": 99,
+   "unit": "2-24",
+   "en": "Vaccine distribution became the county's top priority as infection rates continued to climb."
+  },
+  {
+   "id": 100,
+   "unit": "2-25",
+   "en": "Her tentative approach to the problem reflected the complexity of issues involved in the imperial trade system."
+  },
+  {
+   "id": 101,
+   "unit": "2-25",
+   "en": "Solitary confinement is sometimes used as punishment but may have negative psychological effects."
+  },
+  {
+   "id": 102,
+   "unit": "2-25",
+   "en": "The portion of the budget allocated to infrastructure repairs was deemed insufficient by city planners."
+  },
+  {
+   "id": 103,
+   "unit": "2-25",
+   "en": "Commonwealth nations maintain special relationships that go beyond typical international alliances."
+  },
+  {
+   "id": 104,
+   "unit": "2-25",
+   "en": "Imperative safety protocols were implemented following the accident at the chemical plant."
+  },
+  {
+   "id": 105,
+   "unit": "2-26",
+   "en": "The surgeon's repertoire of techniques included innovative procedures that reduced recovery times significantly."
+  },
+  {
+   "id": 106,
+   "unit": "2-26",
+   "en": "Expenditure on research and development reached record levels as companies competed to bring new products to market."
+  },
+  {
+   "id": 107,
+   "unit": "2-26",
+   "en": "Security concerns led to discrepancies between what was reported publicly and what was discussed in closed sessions."
+  },
+  {
+   "id": 108,
+   "unit": "2-26",
+   "en": "Missionary work in the region had to be suspended due to the increasingly desolate security situation."
+  },
+  {
+   "id": 109,
+   "unit": "2-26",
+   "en": "The illusion of stability vanished when economic indicators revealed underlying weaknesses in the system."
+  },
+  {
+   "id": 110,
+   "unit": "2-27",
+   "en": "Prototype testing revealed several flaws that needed to be addressed before full-scale production could begin."
+  },
+  {
+   "id": 111,
+   "unit": "2-27",
+   "en": "Weekly meetings were instituted to ensure all team members remained informed about project developments."
+  },
+  {
+   "id": 112,
+   "unit": "2-27",
+   "en": "Veteran employees often serve as valuable mentors to younger colleagues just starting their careers."
+  },
+  {
+   "id": 113,
+   "unit": "2-27",
+   "en": "The foul odor coming from the basement turned out to be caused by a broken sewage pipe."
+  },
+  {
+   "id": 114,
+   "unit": "2-27",
+   "en": "Succession planning became a priority as several key executives announced their retirement dates."
+  },
+  {
+   "id": 115,
+   "unit": "2-28",
+   "en": "Magnetic personality traits often contribute to success in leadership positions more than technical skills alone."
+  },
+  {
+   "id": 116,
+   "unit": "2-28",
+   "en": "Metropolitan areas face unique challenges in providing services to dense and diverse populations."
+  },
+  {
+   "id": 117,
+   "unit": "2-28",
+   "en": "The decisive moment came when the defense attorney produced evidence that completely changed the case's trajectory."
+  },
+  {
+   "id": 118,
+   "unit": "2-28",
+   "en": "Curiosity about different cultures drives many people to travel and experience new ways of life."
+  },
+  {
+   "id": 119,
+   "unit": "2-28",
+   "en": "Naive assumptions about the ease of starting a business lead many entrepreneurs to underestimate the challenges involved."
+  },
+  {
+   "id": 120,
+   "unit": "2-29",
+   "en": "The county congress debated whether to endow the technical foundation with funds to calculate the percentage of destruction caused by disastrous floods, while contemplating stricter curb measures on industrial shipments."
+  },
+  {
+   "id": 121,
+   "unit": "2-29",
+   "en": "As the leather suite in the executive deck began to show wear, the CEO rendered an urgent decision to pat the tender budget and bail out the fleet maintenance program owing to critical failures."
+  },
+  {
+   "id": 122,
+   "unit": "2-29",
+   "en": "The serial entrepreneur's possession of instantaneous analytical skills allowed accurate market trend estimates, though his recent controversy with individual investors nearly collapsed his stack of ventures."
+  },
+  {
+   "id": 123,
+   "unit": "2-29",
+   "en": "During congressional hearings, expert witnesses used detailed disc recordings to illustrate how technical system interference could destroy sensitive locker-stored data."
+  },
+  {
+   "id": 124,
+   "unit": "2-29",
+   "en": "The plumber's discovery of claw marks near the shed foundation suggested animal interference, requiring urgent repair cost estimates to render the building winter-safe."
+  },
+  {
+   "id": 125,
+   "unit": "2-29",
+   "en": "While reviewing the stack of cheques, the accountant noticed a disastrous calculation error in tax percentages, forcing the firm to contemplate bailing on their financial strategy."
+  },
+  {
+   "id": 126,
+   "unit": "2-29",
+   "en": "The naval architect's tender for the new fleet included controversial leather upholstery specifications that county officials questioned for cost and durability."
+  },
+  {
+   "id": 127,
+   "unit": "2-29",
+   "en": "Owing to serial security failures, the museum shed its impenetrable reputation after a thief patted down foundation walls bypassing technical alarms."
+  },
+  {
+   "id": 128,
+   "unit": "2-29",
+   "en": "The individual investor's possession of shipment delay knowledge enabled calculating the percentage stock drop before disastrous news became public."
+  },
+  {
+   "id": 129,
+   "unit": "2-29",
+   "en": ".Congressional investigators found a stack of foundation cheques with memo line interference suggesting possible fraud."
+  },
+  {
+   "id": 130,
+   "unit": "2-30",
+   "en": "The colonial government's accord with local inhabitants sparked controversy when demographic data revealed the diametrically opposed interests of settlers and indigenous populations."
+  },
+  {
+   "id": 131,
+   "unit": "2-30",
+   "en": "After conceiving a quantitative research method to study pedestrian behavior at busy intersections, the team reinforced their findings with fragmentary evidence from traffic cameras."
+  },
+  {
+   "id": 132,
+   "unit": "2-30",
+   "en": "The cowardly boycott of the peace conference by some factions fragmented the fragile normalization process between the warring colonies."
+  },
+  {
+   "id": 133,
+   "unit": "2-30",
+   "en": "Environmental activists harnessed intrinsic public concern about climate change to preach sustainable practices, creating sparks of hope amid plunging ecological indicators."
+  },
+  {
+   "id": 134,
+   "unit": "2-30",
+   "en": "The motel owner's wicked decision to snatch property from elderly residents warranted legal intervention, though some saw it as merely incidental to urban development."
+  },
+  {
+   "id": 135,
+   "unit": "2-30",
+   "en": "Researchers studying echo patterns in caves developed an interactive model showing how sound waves behave in harnessed versus harnessless environments."
+  }
+ ]
+}

@@ -1,0 +1,297 @@
+{
+ "unit_vocabulary": {
+  "6-11": [
+   "deviate | deviation | deviant",
+   "streamline | streamlined | streamliner",
+   "oppress | oppression | oppressive",
+   "badge | badged | badgeless",
+   "mayor | mayoral | mayorship",
+   "steak | steakhouse | steakless",
+   "menace | menacing | menacingly",
+   "manoeuvre | manoeuvrable | manoeuvred",
+   "fabric | fabricate | fabricated",
+   "parliament | parliamentary | parliamentarian",
+   "revolt | revolting | revolted",
+   "plague | plagued | plagueless",
+   "amplify | amplification | amplified",
+   "line | lined | lineless",
+   "geology | geologic | geologically",
+   "allege | allegation | alleged",
+   "presume | presumption | presumptive",
+   "clay | clayey | clayless",
+   "clinic | clinical | clinically",
+   "optical | optic | optically",
+   "stoop | stooped | stoopless",
+   "hollow | hollowed | hollowness",
+   "verdict | verdictive | verdictless",
+   "row | rower | rowed",
+   "arithmetic | arithmetical | arithmetically",
+   "nominal | nominate | nominally",
+   "dose | dosed | doseless",
+   "moderate | moderation | moderately",
+   "suffice | sufficiency | sufficient",
+   "harsh | harshness | harshly",
+   "scorn | scornful | scornfully",
+   "hierarchy | hierarchical | hierarchically",
+   "swell | swelling | swollen",
+   "modest | modesty | modestly",
+   "quiver | quivering | quiverful",
+   "preface | prefaced | prefaceless",
+   "immense | immensity | immensely",
+   "pioneer | pioneering | pioneered",
+   "suppose | supposition | supposed",
+   "guest | guestless | guested",
+   "medal | medaled | medalless",
+   "wound | wounded | woundless",
+   "sense | sensible | senseless"
+  ],
+  "6-12": [
+   "humor | humorous | humorously",
+   "shoot | shooter | shooting",
+   "throat | throatiness | throaty",
+   "lap | lapping | lapped",
+   "bottom | bottomless | bottomed",
+   "pronounce | pronunciation | pronounced",
+   "emperor | emperorship",
+   "term | terminology | termed",
+   "band | banded | banding",
+   "bully | bullying | bullied",
+   "pork | porky",
+   "dialog | dialogic | dialogical",
+   "glue | glued | gluing",
+   "remain | remainder | remaining",
+   "cucumber | ",
+   "instrument | instrumental | instrumentally",
+   "attend | attendance | attentive",
+   "trade | trader | trading",
+   "athlete | athletic | athletically"
+  ]
+ },
+ "sentences": [
+  {
+   "id": 901,
+   "unit": "6-11",
+   "en": "The board dismissed the allegations on the grounds that they were not only unsubstantiated but also allegedly motivated by personal vendettas."
+  },
+  {
+   "id": 902,
+   "unit": "6-11",
+   "en": "Although the theory is widely presumed to be valid, recent data has cast doubt on its foundational assumptions."
+  },
+  {
+   "id": 903,
+   "unit": "6-11",
+   "en": "Given the clayey consistency of the soil, agricultural development in the area proved challenging without significant intervention."
+  },
+  {
+   "id": 904,
+   "unit": "6-11",
+   "en": "Despite the clinician’s expertise, the patient’s condition continued to deteriorate, prompting a reassessment of the clinical approach."
+  },
+  {
+   "id": 905,
+   "unit": "6-11",
+   "en": "The optical illusion, although scientifically explainable, revealed much about the limitations of human perception."
+  },
+  {
+   "id": 906,
+   "unit": "6-11",
+   "en": "As he stooped to retrieve the manuscript, a sharp pain reminded him of the consequences of years spent in stooped posture over lab benches."
+  },
+  {
+   "id": 907,
+   "unit": "6-11",
+   "en": "The verdict, though expected, sent shockwaves through the industry due to its potential implications for regulatory policy."
+  },
+  {
+   "id": 908,
+   "unit": "6-11",
+   "en": "The synchronized efforts of each rower, guided by precise metronomic rhythm, propelled the vessel steadily across the current."
+  },
+  {
+   "id": 909,
+   "unit": "6-11",
+   "en": "Although the child demonstrated a natural aptitude for arithmetic, her performance in more abstract mathematics remained inconsistent."
+  },
+  {
+   "id": 910,
+   "unit": "6-11",
+   "en": "While nominally independent, the organization relied heavily on external funding, rendering its autonomy largely theoretical."
+  },
+  {
+   "id": 911,
+   "unit": "6-11",
+   "en": "Because the medication had been improperly dosed, the patient experienced neither relief nor significant side effects."
+  },
+  {
+   "id": 912,
+   "unit": "6-11",
+   "en": "In attempting to moderate the tone of the debate, the chairperson inadvertently drew criticism from both factions."
+  },
+  {
+   "id": 913,
+   "unit": "6-11",
+   "en": "Although the available resources sufficed under normal circumstances, the emergency revealed critical infrastructural insufficiencies."
+  },
+  {
+   "id": 914,
+   "unit": "6-11",
+   "en": "Despite his harsh tone, his underlying intention was to instill discipline rather than fear."
+  },
+  {
+   "id": 915,
+   "unit": "6-11",
+   "en": "Her remarks, though scornfully delivered, underscored a valid critique of the institution’s outdated policies."
+  },
+  {
+   "id": 916,
+   "unit": "6-11",
+   "en": "The hierarchical structure of the company, while efficient in theory, often stifled innovation at the lower levels."
+  },
+  {
+   "id": 917,
+   "unit": "6-11",
+   "en": "Though the injury initially appeared minor, the subsequent swelling indicated a more severe underlying issue."
+  },
+  {
+   "id": 918,
+   "unit": "6-11",
+   "en": "While his modest demeanor endeared him to his colleagues, it sometimes masked the depth of his intellectual contributions."
+  },
+  {
+   "id": 919,
+   "unit": "6-11",
+   "en": "The child’s hands quivered as she presented her findings, not from fear, but from the weight of intellectual responsibility."
+  },
+  {
+   "id": 920,
+   "unit": "6-11",
+   "en": "The preface, although brief, provided critical insight into the author’s intent and the context of the work."
+  },
+  {
+   "id": 921,
+   "unit": "6-11",
+   "en": "Despite the immensity of the challenge, the team pressed forward, buoyed by a shared sense of purpose and resolve."
+  },
+  {
+   "id": 922,
+   "unit": "6-11",
+   "en": "Her pioneering contributions to computational biology redefined the field and opened entirely new avenues of research."
+  },
+  {
+   "id": 923,
+   "unit": "6-11",
+   "en": "Even though the hypothesis was only supposed for experimental purposes, it ended up reshaping the direction of the study."
+  },
+  {
+   "id": 924,
+   "unit": "6-11",
+   "en": "The estate, once lively with guests, now stood in melancholic silence—entirely guestless and forgotten."
+  },
+  {
+   "id": 925,
+   "unit": "6-11",
+   "en": "Although he had medaled in prior competitions, this year’s performance was hindered by injury and illness."
+  },
+  {
+   "id": 926,
+   "unit": "6-11",
+   "en": "Though wounded, the soldier continued to transmit coordinates, ensuring the safety of his comrades."
+  },
+  {
+   "id": 927,
+   "unit": "6-11",
+   "en": "His conclusions, grounded in both sense data and abstract inference, exemplified a rare blend of empiricism and rationalism."
+  },
+  {
+   "id": 928,
+   "unit": "6-12",
+   "en": "While the comedian’s humor occasionally bordered on the irreverent, its underlying critique of social norms was both sharp and intentional."
+  },
+  {
+   "id": 929,
+   "unit": "6-12",
+   "en": "Despite his limited training, the shooter demonstrated such precision under pressure that his performance challenged conventional assumptions about experience-based skill."
+  },
+  {
+   "id": 930,
+   "unit": "6-12",
+   "en": "Though her voice was naturally throaty, it lent a distinctive resonance to her performances that critics often described as hauntingly beautiful."
+  },
+  {
+   "id": 931,
+   "unit": "6-12",
+   "en": "As the waves lapped relentlessly against the shore, their rhythmic lapping provided an unsettling contrast to the stillness of the surrounding forest."
+  },
+  {
+   "id": 932,
+   "unit": "6-12",
+   "en": "Although the well appeared to be bottomless, geological surveys later confirmed that it extended no deeper than previously recorded sinkholes in the region."
+  },
+  {
+   "id": 933,
+   "unit": "6-12",
+   "en": "Because her accent was so pronounced, linguists were able to identify her regional origin with remarkable accuracy."
+  },
+  {
+   "id": 934,
+   "unit": "6-12",
+   "en": "Although his emperorship was initially met with enthusiasm, it gradually devolved into tyranny as power consolidated within a shrinking inner circle."
+  },
+  {
+   "id": 935,
+   "unit": "6-12",
+   "en": "While the term \"post-truth\" has entered common discourse, its precise terminology continues to evolve alongside debates in epistemology and media studies."
+  },
+  {
+   "id": 936,
+   "unit": "6-12",
+   "en": "Although the specimen was superficially unremarkable, further examination revealed intricately banded patterns consistent with rare mineral deposits."
+  },
+  {
+   "id": 937,
+   "unit": "6-12",
+   "en": "Though the school implemented a zero-tolerance policy against bullying, victims reported that covert forms of aggression continued largely unabated."
+  },
+  {
+   "id": 938,
+   "unit": "6-12",
+   "en": "Even though pork remains a dietary staple in many cultures, its consumption has become increasingly controversial in health-conscious circles."
+  },
+  {
+   "id": 939,
+   "unit": "6-12",
+   "en": "While dialogic teaching methods promote engagement, they require a level of responsiveness from instructors that can be difficult to maintain in large classrooms."
+  },
+  {
+   "id": 940,
+   "unit": "6-12",
+   "en": "Because the artifacts had been carelessly glued together without proper conservation protocols, significant historical information was irretrievably lost."
+  },
+  {
+   "id": 941,
+   "unit": "6-12",
+   "en": "Although several guests had already departed, the remaining attendees continued their animated discussion well into the night."
+  },
+  {
+   "id": 942,
+   "unit": "6-12",
+   "en": "While the cucumber might appear nutritionally modest, recent studies suggest it plays a more significant role in digestive regulation than previously assumed."
+  },
+  {
+   "id": 943,
+   "unit": "6-12",
+   "en": "Although instrumental in orchestrating the agreement, the mediator deliberately avoided the spotlight to preserve neutrality."
+  },
+  {
+   "id": 944,
+   "unit": "6-12",
+   "en": "Despite the chaotic environment, the nurse remained exceptionally attentive to every patient, demonstrating a level of care seldom seen in overburdened facilities."
+  },
+  {
+   "id": 945,
+   "unit": "6-12",
+   "en": "Although the trader claimed to act solely in accordance with market logic, his decisions repeatedly reflected an awareness of broader geopolitical shifts."
+  }
+ ]
+}

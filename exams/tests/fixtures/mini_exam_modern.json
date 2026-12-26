@@ -1,0 +1,995 @@
+{
+  "year": 2024,
+  "title": "2024年全国硕士研究生招生考试英语（一）试题（测试精简样例）",
+  "format_era": "modern_2005_2024",
+  "source_pdf": "真题/真题及答案速查（2001-2024）/2024年真题及答案速查【公众号：南山 小菊花】.pdf",
+  "page_count": 16,
+  "answer_source": "pdf",
+  "answer_reference_note": null,
+  "answer_summary": {
+    "1": "B",
+    "2": "C",
+    "3": "A",
+    "4": "D",
+    "5": "他们并非试图消除全部风险，而是审慎地解释数据所呈现出的细微信号。",
+    "6": "见范文",
+    "7": "见范文"
+  },
+  "status": "reviewed",
+  "sections": [
+    {
+      "id": "cloze",
+      "section_label": "Section I · Use of English",
+      "type": "cloze",
+      "points": 10,
+      "directions": "Read the following text. Choose the best word(s) for each numbered blank and mark A, B, C or D on the answer form.",
+      "title": null,
+      "paragraphs": [
+        {
+          "paragraph_no": 1,
+          "role_note": "提出研究者面对异常信号时的常见反应与失败尝试。",
+          "sentences": [
+            {
+              "id": "2024-CL-P1-S1",
+              "en": "When a researcher faces unexpected errors, it is tempting to suppress early doubts.",
+              "en_with_blanks": "When a researcher faces unexpected errors, it is tempting to {{1}} early doubts.",
+              "en_filled": "When a researcher faces unexpected errors, it is tempting to suppress early doubts.",
+              "zh": "当研究者面对意外误差时，人们很容易压制早期的疑虑。",
+              "literal_zh": null,
+              "is_complex": false,
+              "difficulty": 2,
+              "syntax_segments": [
+                {
+                  "text": "When a researcher faces unexpected errors",
+                  "role": "adverbial",
+                  "note": "时间状语从句"
+                },
+                {
+                  "text": ", ",
+                  "role": "plain"
+                },
+                {
+                  "text": "it",
+                  "role": "subject",
+                  "note": "形式主语"
+                },
+                {
+                  "text": " ",
+                  "role": "plain"
+                },
+                {
+                  "text": "is",
+                  "role": "predicate"
+                },
+                {
+                  "text": " ",
+                  "role": "plain"
+                },
+                {
+                  "text": "tempting",
+                  "role": "predicative"
+                },
+                {
+                  "text": " ",
+                  "role": "plain"
+                },
+                {
+                  "text": "to suppress early doubts",
+                  "role": "subject",
+                  "note": "真正主语（不定式短语）"
+                },
+                {
+                  "text": ".",
+                  "role": "plain"
+                }
+              ],
+              "syntax_outline": null,
+              "grammar_tags": [],
+              "grammar_notes": [],
+              "vocab_refs": [
+                {
+                  "vocab_id": "2024-V001",
+                  "surface": "suppress"
+                }
+              ]
+            },
+            {
+              "id": "2024-CL-P1-S2",
+              "en": "Several teams tried to silence the warning with no success.",
+              "en_with_blanks": "Several teams tried to silence the warning {{2}} no success.",
+              "en_filled": "Several teams tried to silence the warning with no success.",
+              "zh": "有几个团队曾试图平息这一警告，但徒劳无功。",
+              "literal_zh": null,
+              "is_complex": false,
+              "difficulty": 2,
+              "syntax_segments": [
+                {
+                  "text": "Several teams",
+                  "role": "subject"
+                },
+                {
+                  "text": " ",
+                  "role": "plain"
+                },
+                {
+                  "text": "tried",
+                  "role": "predicate"
+                },
+                {
+                  "text": " ",
+                  "role": "plain"
+                },
+                {
+                  "text": "to silence the warning",
+                  "role": "object"
+                },
+                {
+                  "text": " ",
+                  "role": "plain"
+                },
+                {
+                  "text": "with no success",
+                  "role": "adverbial",
+                  "note": "固定介词短语，表结果“毫无成功”"
+                },
+                {
+                  "text": ".",
+                  "role": "plain"
+                }
+              ],
+              "syntax_outline": null,
+              "grammar_tags": [],
+              "grammar_notes": [],
+              "vocab_refs": [
+                {
+                  "vocab_id": "2024-V002",
+                  "surface": "with no success"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question_no": 1,
+          "stem": "",
+          "stem_zh": "第 1 空完形填空",
+          "question_type": "词义辨析",
+          "options": [
+            {
+              "key": "A",
+              "text": "broadcast",
+              "zh": "广播；传播",
+              "is_correct": false,
+              "error_type": "wrong_meaning",
+              "analysis": "broadcast 意为“传播、广播”，与下句 silence the warning 形成语义冲突。"
+            },
+            {
+              "key": "B",
+              "text": "suppress",
+              "zh": "压制；抑制",
+              "is_correct": true,
+              "error_type": null,
+              "analysis": "suppress 与 early doubts 搭配自然，意为“压制早期疑虑”，且与下句 silence the warning 相呼应。"
+            },
+            {
+              "key": "C",
+              "text": "expand",
+              "zh": "扩大；扩展",
+              "is_correct": false,
+              "error_type": "reversed_logic",
+              "analysis": "expand early doubts 表示“扩大疑虑”，与研究者回避意外误差的倾向相反。"
+            },
+            {
+              "key": "D",
+              "text": "celebrate",
+              "zh": "庆祝；赞美",
+              "is_correct": false,
+              "error_type": "wrong_collocation",
+              "analysis": "celebrate 通常接积极事件，不与 early doubts 搭配。"
+            }
+          ],
+          "correct_answer": "B",
+          "evidence_sentence_ids": [
+            "2024-CL-P1-S1",
+            "2024-CL-P1-S2"
+          ],
+          "paraphrase_pair": "suppress early doubts ↔ silence the warning",
+          "solution_steps": [
+            "先定位空前 tempting to 与空后宾语 early doubts，判断应填及物动词。",
+            "结合下句 silence the warning 的复现提示，锁定表示“压制、隐匿”的动词 suppress。"
+          ]
+        },
+        {
+          "question_no": 2,
+          "stem": "",
+          "stem_zh": "第 2 空完形填空",
+          "question_type": "固定搭配",
+          "options": [
+            {
+              "key": "A",
+              "text": "against",
+              "zh": "反对；靠着",
+              "is_correct": false,
+              "error_type": "wrong_collocation",
+              "analysis": "英文中无 against no success 的固定搭配。"
+            },
+            {
+              "key": "B",
+              "text": "behind",
+              "zh": "在……之后",
+              "is_correct": false,
+              "error_type": "wrong_collocation",
+              "analysis": "behind 不能引导结果状语“毫无成功”。"
+            },
+            {
+              "key": "C",
+              "text": "with",
+              "zh": "带着；以……结果",
+              "is_correct": true,
+              "error_type": null,
+              "analysis": "with no success 为高频固定搭配，表示“毫无成功、徒劳无功”。"
+            },
+            {
+              "key": "D",
+              "text": "upon",
+              "zh": "在……之上；一……就",
+              "is_correct": false,
+              "error_type": "wrong_connector",
+              "analysis": "upon 常用于表时间紧接，无法与 no success 构成结果表达。"
+            }
+          ],
+          "correct_answer": "C",
+          "evidence_sentence_ids": [
+            "2024-CL-P1-S2"
+          ],
+          "paraphrase_pair": null,
+          "solution_steps": [
+            "观察空后名词短语 no success，判断此处考察介词固定搭配。",
+            "回忆固定表达 with no success（等同于 without success），故选 C。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "reading_a_1",
+      "section_label": "Section II Part A · Text 1",
+      "type": "reading_a",
+      "points": 10,
+      "directions": "Read the following text. Answer the questions by choosing A, B, C or D.",
+      "title": "Disciplined Interpretation in Public Science",
+      "paragraphs": [
+        {
+          "paragraph_no": 1,
+          "role_note": "交代公众围绕科学不确定性的敌对情绪背景。",
+          "sentences": [
+            {
+              "id": "2024-R1-P1-S1",
+              "en": "Public debates about scientific uncertainty often draw hostile reactions from impatient audiences.",
+              "en_with_blanks": null,
+              "en_filled": null,
+              "zh": "关于科学不确定性的公共辩论，常常引来缺乏耐心的受众的敌对反应。",
+              "literal_zh": null,
+              "is_complex": false,
+              "difficulty": 2,
+              "syntax_segments": [
+                {
+                  "text": "Public debates about scientific uncertainty",
+                  "role": "subject"
+                },
+                {
+                  "text": " ",
+                  "role": "plain"
+                },
+                {
+                  "text": "often",
+                  "role": "adverbial"
+                },
+                {
+                  "text": " ",
+                  "role": "plain"
+                },
+                {
+                  "text": "draw",
+                  "role": "predicate"
+                },
+                {
+                  "text": " ",
+                  "role": "plain"
+                },
+                {
+                  "text": "hostile reactions",
+                  "role": "object"
+                },
+                {
+                  "text": " ",
+                  "role": "plain"
+                },
+                {
+                  "text": "from impatient audiences",
+                  "role": "adverbial"
+                },
+                {
+                  "text": ".",
+                  "role": "plain"
+                }
+              ],
+              "syntax_outline": null,
+              "grammar_tags": [],
+              "grammar_notes": [],
+              "vocab_refs": [
+                {
+                  "vocab_id": "2024-V003",
+                  "surface": "hostile"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "paragraph_no": 2,
+          "role_note": "以表语前置倒装突出严谨学者解释证据的习惯。",
+          "sentences": [
+            {
+              "id": "2024-R1-P2-S1",
+              "en": "Equally revealing is the disciplined habit that guides scholars who interpret evidence before declaring conclusions.",
+              "en_with_blanks": null,
+              "en_filled": null,
+              "zh": "同样发人深省的是一种严谨的习惯，它引导学者在宣布结论之前先解读证据。",
+              "literal_zh": "同样具有揭示性的是那项严谨的习惯，这项习惯引导着那些在宣布结论之前先解释证据的学者们。",
+              "is_complex": true,
+              "difficulty": 4,
+              "syntax_segments": [
+                {
+                  "text": "Equally revealing",
+                  "role": "inversion",
+                  "note": "表语前置全部倒装"
+                },
+                {
+                  "text": " ",
+                  "role": "plain"
+                },
+                {
+                  "text": "is",
+                  "role": "predicate"
+                },
+                {
+                  "text": " ",
+                  "role": "plain"
+                },
+                {
+                  "text": "the disciplined habit",
+                  "role": "subject",
+                  "note": "真正主语后置"
+                },
+                {
+                  "text": " ",
+                  "role": "plain"
+                },
+                {
+                  "text": "that guides scholars who interpret evidence before declaring conclusions",
+                  "role": "clause",
+                  "note": "外层 that 定语从句修饰 habit，内层 who 定语从句修饰 scholars"
+                },
+                {
+                  "text": ".",
+                  "role": "plain"
+                }
+              ],
+              "syntax_outline": "主干（还原语序）：The disciplined habit is equally revealing. 外层定语从句：that guides scholars ...（修饰 habit）；内层定语从句：who interpret evidence before declaring conclusions（修饰 scholars）。",
+              "grammar_tags": [
+                "full_inversion_predicative",
+                "nested_attributive_clause"
+              ],
+              "grammar_notes": [
+                "句首 Equally revealing 为分词表语提前，系动词 is 后才是带长定语的真正主语 the disciplined habit。",
+                "that 引导的定语从句修饰 habit，其宾语 scholars 后再接 who 引导的内层定语从句，翻译时宜拆为两个分句以避免“的”字堆叠。"
+              ],
+              "vocab_refs": [
+                {
+                  "vocab_id": "2024-V004",
+                  "surface": "interpret"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question_no": 3,
+          "stem": "According to Paragraph 2, disciplined scholars tend to ______.",
+          "stem_zh": "根据第二段，严谨的学者往往会______。",
+          "question_type": "细节理解题",
+          "options": [
+            {
+              "key": "A",
+              "text": "analyze evidence prior to announcing conclusions",
+              "zh": "在宣布结论之前先分析证据",
+              "is_correct": true,
+              "error_type": null,
+              "analysis": "对应原文 interpret evidence before declaring conclusions，属于精准同义改写。"
+            },
+            {
+              "key": "B",
+              "text": "avoid discussing scientific uncertainty in public",
+              "zh": "避免在公开场合讨论科学不确定性",
+              "is_correct": false,
+              "error_type": "not_mentioned",
+              "analysis": "原文仅提及公众辩论常引发敌对反应，并未建议学者回避公开讨论。"
+            },
+            {
+              "key": "C",
+              "text": "declare conclusions before gathering any evidence",
+              "zh": "在收集任何证据前就宣布结论",
+              "is_correct": false,
+              "error_type": "reversed_logic",
+              "analysis": "将原文 before 表达的先后顺序完全颠倒。"
+            },
+            {
+              "key": "D",
+              "text": "guarantee that every audience accepts their findings",
+              "zh": "确保每位受众都接受他们的发现",
+              "is_correct": false,
+              "error_type": "too_absolute",
+              "analysis": "guarantee 与 every 均过于绝对，且原文未提及学者能消除受众敌意。"
+            }
+          ],
+          "correct_answer": "A",
+          "evidence_sentence_ids": [
+            "2024-R1-P2-S1"
+          ],
+          "paraphrase_pair": "interpret evidence before declaring conclusions ↔ analyze evidence prior to announcing conclusions",
+          "solution_steps": [
+            "定位题干关键词 disciplined scholars 至第二段倒装句。",
+            "还原倒装主干并提取内层 who 定语从句的核心动作：先解读证据，再宣布结论。",
+            "比对选项同义改写，确认 A 项正确并排除未提及、逻辑倒置及过于绝对的干扰项。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "reading_b",
+      "section_label": "Section II Part B · New Type",
+      "type": "reading_b_new_type",
+      "points": 10,
+      "directions": "Choose the most suitable heading from the list A-D to match the paragraph.",
+      "title": "Structuring Long Arguments",
+      "paragraphs": [
+        {
+          "paragraph_no": 1,
+          "role_note": "说明清晰标题和统一术语对长篇论证结构衔接的作用。",
+          "sentences": [
+            {
+              "id": "2024-RB-P1-S1",
+              "en": "Clear headings address structural confusion and help sensible readers follow an extended argument without losing track.",
+              "en_with_blanks": null,
+              "en_filled": null,
+              "zh": "清晰的标题能够消除结构混乱，帮助明智的读者顺畅跟进长篇论证而不至于迷失方向。",
+              "literal_zh": null,
+              "is_complex": false,
+              "difficulty": 2,
+              "syntax_segments": [
+                {
+                  "text": "Clear headings",
+                  "role": "subject"
+                },
+                {
+                  "text": " ",
+                  "role": "plain"
+                },
+                {
+                  "text": "address",
+                  "role": "predicate"
+                },
+                {
+                  "text": " ",
+                  "role": "plain"
+                },
+                {
+                  "text": "structural confusion",
+                  "role": "object"
+                },
+                {
+                  "text": " ",
+                  "role": "plain"
+                },
+                {
+                  "text": "and",
+                  "role": "connector"
+                },
+                {
+                  "text": " ",
+                  "role": "plain"
+                },
+                {
+                  "text": "help",
+                  "role": "predicate"
+                },
+                {
+                  "text": " ",
+                  "role": "plain"
+                },
+                {
+                  "text": "sensible readers",
+                  "role": "object"
+                },
+                {
+                  "text": " ",
+                  "role": "plain"
+                },
+                {
+                  "text": "follow an extended argument without losing track",
+                  "role": "non_finite",
+                  "note": "省略 to 的不定式作宾语补足语"
+                },
+                {
+                  "text": ".",
+                  "role": "plain"
+                }
+              ],
+              "syntax_outline": null,
+              "grammar_tags": [],
+              "grammar_notes": [],
+              "vocab_refs": [
+                {
+                  "vocab_id": "2024-V005",
+                  "surface": "address"
+                },
+                {
+                  "vocab_id": "2024-V006",
+                  "surface": "sensible"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question_no": 4,
+          "stem": "Select the best heading for Paragraph 1.",
+          "stem_zh": "为第一段选择最合适的小标题。",
+          "question_type": "小标题匹配",
+          "options": [
+            {
+              "key": "A",
+              "text": "Ignoring Structural Markers",
+              "zh": "忽略结构标记",
+              "is_correct": false,
+              "error_type": "reversed_logic",
+              "analysis": "原文强调清晰标题的价值，而非忽略结构标记。"
+            },
+            {
+              "key": "B",
+              "text": "Why Readers Prefer Fiction",
+              "zh": "读者为何偏爱小说",
+              "is_correct": false,
+              "error_type": "off_topic",
+              "analysis": "段落围绕论证结构展开，并未涉及小说阅读偏好。"
+            },
+            {
+              "key": "C",
+              "text": "Adding Unrelated Case Studies",
+              "zh": "增加无关案例研究",
+              "is_correct": false,
+              "error_type": "misplaced_cohesion",
+              "analysis": "该标题破坏段落围绕清晰衔接的核心主旨，无法概括句意。"
+            },
+            {
+              "key": "D",
+              "text": "Guiding Readers with Clear Headings",
+              "zh": "用清晰标题引导读者",
+              "is_correct": true,
+              "error_type": null,
+              "analysis": "精准对应段落主干 Clear headings address structural confusion and help sensible readers follow an extended argument。"
+            }
+          ],
+          "correct_answer": "D",
+          "evidence_sentence_ids": [
+            "2024-RB-P1-S1"
+          ],
+          "paraphrase_pair": "Clear headings ... help sensible readers follow ↔ Guiding Readers with Clear Headings",
+          "solution_steps": [
+            "抓段落主题词 clear headings 与功能描述 follow an extended argument without losing track。",
+            "对比四个小标题，排除语义相反、偏题和衔接错位的选项，锁定 D。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "translation",
+      "section_label": "Section II Part C · Translation",
+      "type": "translation",
+      "points": 10,
+      "directions": "Read the following sentence carefully and translate it into Chinese.",
+      "title": null,
+      "paragraphs": [
+        {
+          "paragraph_no": 1,
+          "role_note": "强调数据分析中的审慎态度。",
+          "sentences": [
+            {
+              "id": "2024-TR-P1-S1",
+              "en": "Rather than eliminating every risk, they carefully interpret the subtle signals that the data reveal.",
+              "en_with_blanks": null,
+              "en_filled": null,
+              "zh": "他们并非消除全部风险，而是审慎地解读数据所揭示的细微信号。",
+              "literal_zh": null,
+              "is_complex": false,
+              "difficulty": 3,
+              "syntax_segments": [
+                {
+                  "text": "Rather than eliminating every risk",
+                  "role": "adverbial",
+                  "note": "介词短语作对比状语"
+                },
+                {
+                  "text": ", ",
+                  "role": "plain"
+                },
+                {
+                  "text": "they",
+                  "role": "subject"
+                },
+                {
+                  "text": " ",
+                  "role": "plain"
+                },
+                {
+                  "text": "carefully",
+                  "role": "adverbial"
+                },
+                {
+                  "text": " ",
+                  "role": "plain"
+                },
+                {
+                  "text": "interpret",
+                  "role": "predicate"
+                },
+                {
+                  "text": " ",
+                  "role": "plain"
+                },
+                {
+                  "text": "the subtle signals",
+                  "role": "object"
+                },
+                {
+                  "text": " ",
+                  "role": "plain"
+                },
+                {
+                  "text": "that the data reveal",
+                  "role": "clause",
+                  "note": "that 引导定语从句修饰 signals"
+                },
+                {
+                  "text": ".",
+                  "role": "plain"
+                }
+              ],
+              "syntax_outline": null,
+              "grammar_tags": [],
+              "grammar_notes": [],
+              "vocab_refs": [
+                {
+                  "vocab_id": "2024-V004",
+                  "surface": "interpret"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "translation_items": [
+        {
+          "question_no": 5,
+          "sentence_id": "2024-TR-P1-S1",
+          "underlined_en": "Rather than eliminating every risk, they carefully interpret the subtle signals that the data reveal.",
+          "official_zh": "他们并非试图消除全部风险，而是审慎地解释数据所呈现出的细微信号。",
+          "score_chunks": [
+            {
+              "en_chunk": "Rather than eliminating every risk",
+              "literal": "而不是消除每一个风险",
+              "polished": "并非试图消除全部风险",
+              "trap_note": "rather than 表取舍对比，译为“并非……而是……”更符合中文语序。"
+            },
+            {
+              "en_chunk": "they carefully interpret",
+              "literal": "他们小心地解释",
+              "polished": "而是审慎地解读",
+              "trap_note": "carefully 在科研语境下宜译为“审慎地”，interpret 译为“解读/解释”。"
+            },
+            {
+              "en_chunk": "the subtle signals that the data reveal",
+              "literal": "数据揭示的那些微妙信号",
+              "polished": "数据所呈现出的细微信号",
+              "trap_note": "避免漏译 subtle，且定语从句前置修饰“信号”时应保持简洁。"
+            }
+          ],
+          "polished_zh": "他们并非一味消除所有风险，而是审慎地解读数据所揭示的细微信号。",
+          "pitfalls": [
+            "将 rather than 误译为“宁愿……也不……”导致语义偏移。",
+            "漏译副词 carefully 或形容词 subtle。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "writing_a",
+      "section_label": "Section III Part A · Practical Writing",
+      "type": "writing_a",
+      "points": 10,
+      "directions": "Write an email inviting Professor Lin to give a short talk at your reading workshop.",
+      "title": null,
+      "writing_task": {
+        "question_no": 6,
+        "genre": "邀请信",
+        "word_limit": {
+          "min": 80,
+          "max": 130,
+          "target_text": "about 100 words"
+        },
+        "points": 10,
+        "directions_en": "Write an email to Professor Lin to invite him to give a brief talk on interpreting research evidence at your student reading workshop next Friday afternoon, mentioning the time, place, and Q&A arrangement.",
+        "directions_zh": "给林教授写一封电子邮件，邀请他在下周五下午的学生读书工作坊上围绕“解读研究证据”作简短报告，并说明时间、地点与问答环节安排。",
+        "images": [],
+        "analysis": {
+          "topic_intent": "完成礼貌得体的学术邀请信，涵盖目的、主题、时间地点及回复期限。",
+          "visual_data_reading": null,
+          "outline": [
+            "第一段：问候并说明邀请目的、报告主题与受众需求。",
+            "第二段：交代具体时间、地点、问答环节并请求回复。"
+          ]
+        },
+        "model_essay": {
+          "content_origin": "authored_model_essay",
+          "word_count": 99,
+          "paragraphs": [
+            {
+              "en": "Dear Professor Lin,",
+              "zh": "尊敬的林教授：",
+              "role": "salutation",
+              "highlights": [
+                "Dear Professor Lin,"
+              ],
+              "frame_pattern": "Dear [Title + Surname],"
+            },
+            {
+              "en": "I am writing to invite you to deliver a brief talk on interpreting research evidence at our upcoming reading workshop next Friday afternoon. As many students struggle to distinguish reliable findings from premature claims, your practical guidance would greatly benefit everyone attending.",
+              "zh": "我写信诚挚邀请您在下周五下午即将举行的读书工作坊上，围绕“解读研究证据”作一场简短报告。由于许多同学难以区分可靠结论与过早断言，您的实践指导将使在场每位同学受益匪浅。",
+              "role": "body_purpose",
+              "highlights": [
+                "deliver a brief talk",
+                "distinguish reliable findings from premature claims"
+              ],
+              "frame_pattern": "I am writing to invite you to [action] at [event] on [time]."
+            },
+            {
+              "en": "The session will take place in Room 302 of the Library starting at two in the afternoon, followed by twenty minutes for questions and open discussion. If you would like any materials prepared in advance, I will gladly assist. Please let me know by Tuesday whether this schedule suits you.",
+              "zh": "本次活动将于下午两点开始在图书馆 302 室举行，随后安排二十分钟的提问与自由交流环节。如需提前准备任何资料，我将十分乐意协助。请您在周二前告知这一安排是否方便。",
+              "role": "body_details",
+              "highlights": [
+                "followed by twenty minutes for questions",
+                "whether this schedule suits you"
+              ],
+              "frame_pattern": "The session will take place in [place] from [start] to [end], followed by [Q&A]."
+            },
+            {
+              "en": "Yours sincerely, Li Ming",
+              "zh": "您真诚的，李明",
+              "role": "sign_off",
+              "highlights": [
+                "Yours sincerely,"
+              ],
+              "frame_pattern": "Yours sincerely, [Name]"
+            }
+          ]
+        },
+        "reusable_frames": [
+          "I am writing to invite you to deliver a brief talk on [topic] at [event].",
+          "Please let me know by [deadline] whether this schedule suits you."
+        ],
+        "vocab_refs": [
+          "2024-V004"
+        ]
+      }
+    },
+    {
+      "id": "writing_b",
+      "section_label": "Section III Part B · Essay Writing",
+      "type": "writing_b",
+      "points": 20,
+      "directions": "Write an essay based on the bar chart below. You should describe the chart, interpret its meaning, and give your comments.",
+      "title": null,
+      "writing_task": {
+        "question_no": 7,
+        "genre": "图表作文",
+        "word_limit": {
+          "min": 150,
+          "max": 230,
+          "target_text": "160-200 words"
+        },
+        "points": 20,
+        "directions_en": "Write an essay of 160-200 words based on the bar chart illustrating citizen park visits before and after facility upgrades.",
+        "directions_zh": "根据柱状图所示社区公园改造前后的居民到访情况，写一篇 160—200 词的短文，要求描述图表、分析原因并提出评论或建议。",
+        "images": [
+          {
+            "path": "assets/mini/writing_b.png",
+            "caption": "2024年大作文提示图（测试样例）",
+            "alt_text": "A bar chart illustrating citizen park visits before and after facility upgrades."
+          }
+        ],
+        "analysis": {
+          "topic_intent": "通过居民公园到访量上升的现象，阐释公共空间优化与城市生活质量之间的关系。",
+          "visual_data_reading": "柱状图对比设施升级前后的周均到访人次：升级前处于较低水平，增设遮阴步道、阅读角与健身区后各年龄段均显著增长。",
+          "outline": [
+            "第一段：客观概括柱状图所呈现的改造前后显著对比。",
+            "第二段：从空间设计与动静平衡两方面分析到访量上升原因。",
+            "第三段：总结趋势并建议持续收集居民反馈、保障日常维护。"
+          ]
+        },
+        "model_essay": {
+          "content_origin": "authored_model_essay",
+          "word_count": 169,
+          "paragraphs": [
+            {
+              "en": "The bar chart illustrates a notable shift in residents' use of community parks following recent facility upgrades. Before the renovation, average weekly visits stood at a modest level, whereas after shaded paths, reading corners, and fitness zones were introduced, attendance rose sharply across every age group.",
+              "zh": "该柱状图展示了近期设施升级后居民使用社区公园情况的显著变化。改造前，周均到访量处于较低水平；而在增设遮阴步道、阅读角与健身区之后，各个年龄段的到访人数均大幅上升。",
+              "role": "description",
+              "highlights": [
+                "a notable shift",
+                "stood at a modest level",
+                "rose sharply across every age group"
+              ],
+              "frame_pattern": "The bar chart illustrates a notable shift in [topic] following [change]."
+            },
+            {
+              "en": "Two key factors help explain this encouraging trend. First, thoughtful spatial design encourages citizens to spend more leisure time outdoors rather than remaining indoors on digital screens. More importantly, local authorities have managed to strike a balance between quiet spaces for reflection and active areas for exercise, which makes the parks appealing to both retirees and young families. As a result, public green spaces have gradually evolved into vital hubs for neighborhood interaction and healthy routines.",
+              "zh": "两个关键因素有助于解释这一令人鼓舞的趋势。首先，周到的空间设计鼓励市民把更多闲暇时间花在户外，而非待在室内盯着电子屏幕。更重要的是，地方管理部门成功在安静思考区域与活力健身区域之间取得平衡，使公园对退休老人和年轻家庭都极具吸引力。由此，公共绿地逐步演变为邻里交流与健康生活方式的重要枢纽。",
+              "role": "analysis",
+              "highlights": [
+                "strike a balance between",
+                "vital hubs for neighborhood interaction"
+              ],
+              "frame_pattern": "Two key factors help explain this encouraging trend. First, ... More importantly, ..."
+            },
+            {
+              "en": "In summary, the upward trend reflects growing public demand for accessible and welcoming public spaces. To sustain these gains, city planners should continue gathering community feedback, protecting quiet green corners, and allocating steady resources to regular upkeep so that every resident can benefit over the long term.",
+              "zh": "总之，这一上升趋势反映出公众对便捷、友好公共空间日益增长的需求。为了巩固这些成果，城市规划者应继续收集社区反馈、保护安静的绿地角落，并持续拨付资源用于日常维护，从而让每位居民都能长期受益。",
+              "role": "conclusion",
+              "highlights": [
+                "sustain these gains",
+                "allocating steady resources to regular upkeep"
+              ],
+              "frame_pattern": "In summary, the upward trend reflects [demand]. To sustain these gains, [stakeholder] should [actions]."
+            }
+          ]
+        },
+        "reusable_frames": [
+          "The bar chart illustrates a notable shift in [topic] following [event].",
+          "Local authorities have managed to strike a balance between [A] and [B]."
+        ],
+        "vocab_refs": [
+          "2024-V007"
+        ]
+      }
+    }
+  ],
+  "vocab": [
+    {
+      "id": "2024-V001",
+      "headword": "suppress",
+      "phonetic": "/səˈpres/",
+      "pos": "v.",
+      "context_meaning": "压制；隐匿",
+      "base_meaning": "压制；镇压；抑制",
+      "category": "exam_core",
+      "note": "考研高频核心词，常与 doubts / emotions / evidence 搭配。",
+      "sentence_ids": [
+        "2024-CL-P1-S1"
+      ],
+      "in_core_vocab": false,
+      "matched_core_word": null,
+      "core_unit": null
+    },
+    {
+      "id": "2024-V002",
+      "headword": "with no success",
+      "phonetic": null,
+      "pos": "phr.",
+      "context_meaning": "毫无成功；徒劳无功",
+      "base_meaning": null,
+      "category": "collocation",
+      "note": "等同于 without success，完形与阅读常见结果介词搭配。",
+      "sentence_ids": [
+        "2024-CL-P1-S2"
+      ],
+      "in_core_vocab": false,
+      "matched_core_word": null,
+      "core_unit": null
+    },
+    {
+      "id": "2024-V003",
+      "headword": "hostile",
+      "phonetic": "/ˈhɒstaɪl/",
+      "pos": "adj.",
+      "context_meaning": "敌对的；强烈反对的",
+      "base_meaning": "敌对的；不友善的",
+      "category": "exam_core",
+      "note": "阅读态度题常见负面评价词，名词形式为 hostility。",
+      "sentence_ids": [
+        "2024-R1-P1-S1"
+      ],
+      "in_core_vocab": false,
+      "matched_core_word": null,
+      "core_unit": null
+    },
+    {
+      "id": "2024-V004",
+      "headword": "interpret",
+      "phonetic": "/ɪnˈtɜːprət/",
+      "pos": "v.",
+      "context_meaning": "解读；解释",
+      "base_meaning": "解释；口译",
+      "category": "exam_core",
+      "note": "在阅读和翻译中多译为“解读（数据/证据）”，名词形式为 interpretation。",
+      "sentence_ids": [
+        "2024-R1-P2-S1",
+        "2024-TR-P1-S1"
+      ],
+      "in_core_vocab": false,
+      "matched_core_word": null,
+      "core_unit": null
+    },
+    {
+      "id": "2024-V005",
+      "headword": "address",
+      "phonetic": "/əˈdres/",
+      "pos": "v.",
+      "context_meaning": "处理；应对；解决",
+      "base_meaning": "地址；演说",
+      "category": "rare_meaning",
+      "note": "熟词僻义高频动词，作及物动词时常接 problem / issue / confusion。",
+      "sentence_ids": [
+        "2024-RB-P1-S1"
+      ],
+      "in_core_vocab": false,
+      "matched_core_word": null,
+      "core_unit": null
+    },
+    {
+      "id": "2024-V006",
+      "headword": "sensible",
+      "phonetic": "/ˈsensəbl/",
+      "pos": "adj.",
+      "context_meaning": "明智的；理智的",
+      "base_meaning": "明智的；合乎情理的",
+      "category": "confusable",
+      "note": "易混词：sensible 指“明智的”，sensitive 指“敏感的、易受影响的”。",
+      "sentence_ids": [
+        "2024-RB-P1-S1"
+      ],
+      "in_core_vocab": false,
+      "matched_core_word": null,
+      "core_unit": null
+    },
+    {
+      "id": "2024-V007",
+      "headword": "strike a balance between",
+      "phonetic": null,
+      "pos": "phr.",
+      "context_meaning": "在……之间取得平衡",
+      "base_meaning": null,
+      "category": "writing_phrase",
+      "note": "大作文论证段常用亮眼短语，可搭配 A and B 讨论权衡取舍。",
+      "sentence_ids": [],
+      "in_core_vocab": false,
+      "matched_core_word": null,
+      "core_unit": null
+    }
+  ]
+}

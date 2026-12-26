@@ -1,0 +1,406 @@
+{
+ "unit_vocabulary": {
+  "3-5": [
+   "converge | convergence | convergent",
+   "shear | shearing | sheared",
+   "indication | indicate | indicative",
+   "coil | coiled | coiless",
+   "splash | splashing | splasher",
+   "chin | chinned | chinless",
+   "northern | northerner | northernmost",
+   "agent | agency | agentive",
+   "bearing | bear | bearer",
+   "raw | rawness | rawly",
+   "striking | strikingly | strikingness",
+   "ultimate | ultimately | ultimateness",
+   "accuse | accusation | accusatory",
+   "debut | debutant | debutante",
+   "embark | embarkation | embarked",
+   "deploy | deployment | deployable",
+   "literacy | literate | literately",
+   "brisk | briskly | briskness",
+   "circular | circulate | circularly",
+   "mount | mounted | mounter",
+   "puff | puffy | puffiness",
+   "dump | dumping | dumper",
+   "inflation | inflate | inflationary"
+  ],
+  "3-6": [
+   "skeleton | skeletal | skeletonize",
+   "refuge | refugee | refugeless",
+   "breach | breached | breachable",
+   "glow | glowing | glowingly",
+   "briefcase | briefcased | briefcaseless",
+   "pronunciation | pronounce | pronunciational",
+   "diagnose | diagnosis | diagnostic",
+   "homogeneous | homogeneity | homogeneously",
+   "cosy | cosiness | cosily",
+   "relish | relished | relishable",
+   "loop | looped | loopless",
+   "extra | extraly | extraness",
+   "pottery | potter | potterylike",
+   "applicable | applicability | applicably",
+   "gloomy | gloom | gloomily",
+   "rack | racked | rackless",
+   "sanction | sanctioned | sanctionable",
+   "correspondent | correspondence | corresponding",
+   "blunder | blundering | blunderer",
+   "strap | strapped | strapless",
+   "prompt | promptly | promptness",
+   "nursery | nurse | nurserylike",
+   "mandate | mandated | mandatory",
+   "sponge | spongy | spongeless",
+   "legacy | legatee | legacyless",
+   "combat | combatant | combative",
+   "arena | arenalike | arenaless",
+   "segregate | segregation | segregative",
+   "solo | soloist | sololess",
+   "administer | administration | administrative",
+   "bulk | bulky | bulkiness",
+   "sightseeing | sightsee | sightseer"
+  ],
+  "3-7": [
+   "trench | trenched | trenchless",
+   "enforce | enforcement | enforceable",
+   "monopoly | monopolize | monopolistic",
+   "applaud | applause | applaudable",
+   "obsolete | obsolescence | obsoletely",
+   "detect | detection | detectable",
+   "vocation | vocational | vocationally",
+   "sarcastic | sarcasm | sarcastically",
+   "poultry | poulterer | poultryless",
+   "witch | witchcraft | witchlike",
+   "atom | atomic | atomically",
+   "theft | thief | theftless",
+   "fertilizer | fertilize | fertilizable",
+   "tropic | tropical | tropically",
+   "slump | slumped | slumpingly",
+   "resolute | resolution | resolutely",
+   "rumor | rumored | rumormonger",
+   "vulgar | vulgarity | vulgarly",
+   "transcend | transcendence | transcendent",
+   "spectacular | spectacle | spectacularly",
+   "elaborate | elaboration | elaborately",
+   "bewilder | bewilderment | bewildering",
+   "cricket | cricketer | cricketlike",
+   "shepherd | shepherdess | shepherdless",
+   "erect | erection | erectly",
+   "operational | operation | operationally",
+   "chill | chilly | chillness",
+   "differ | difference | different",
+   "lean | leaning | leanly",
+   "torrent | torrential | torrentially",
+   "stern | sternly | sternness",
+   "curse | cursed | curser",
+   "reap | reaper | reapable",
+   "victim | victimize | victimless",
+   "board | boarding | boardless",
+   "reasonable | reason | reasonably"
+  ],
+  "3-8": [
+   "heap | heaping | heapingly",
+   "perspective | perspectival | perspectively",
+   "assurance | assure | assured",
+   "sign | signal | signed",
+   "barren | barrenness | barrenly",
+   "discrete | discreteness | discretely",
+   "notify | notification | notifiable",
+   "vice | vicious | vicely",
+   "reliance | rely | reliant",
+   "entire | entirety | entirely",
+   "investigate | investigation | investigative",
+   "cushion | cushioning | cushioned",
+   "contract | contraction | contractual",
+   "slum | slummy | slumlike",
+   "physiology | physiological | physiologically",
+   "apt | aptitude | aptly",
+   "foremost | – | foremostly",
+   "invest | investment | investable",
+   "feminine | femininity | femininely",
+   "sneeze | sneezing | sneezy",
+   "merchandise | merchandising | merchandisable",
+   "rein | – | –",
+   "supreme | supremacy | supremely",
+   "log | logging | logged",
+   "excessive | excess | excessively",
+   "spouse | spousal | –",
+   "code | coding | coded",
+   "see | sight | seeable",
+   "dive | diving | diving",
+   "simply | simplicity | simple",
+   "brand | branding | branded",
+   "sack | sacking | sacked",
+   "deteriorate | deterioration | deteriorating",
+   "strain | strainer | strained",
+   "transaction | transact | transactional",
+   "dialect | dialectal | dialectally",
+   "fierce | fierceness | fiercely",
+   "comet | cometary | –",
+   "nucleus | nuclear | nuclearly"
+  ],
+  "3-9": [
+   "likelihood | likely | unlikely",
+   "canoe | canoeing | canoeist",
+   "prolong | prolongation | prolonged",
+   "title | titled | subtitle",
+   "perplex | perplexity | perplexed",
+   "bump | bumper | bumpy",
+   "rib | ribbed | ribbing",
+   "blanket | blanketly | blanketed",
+   "dessert | dessertspoon | dessertlike",
+   "notorious | notoriety | notoriously",
+   "vacuum | vacuumize | vacuumpacked",
+   "heroine | heroism | heroic",
+   "crab | crabbed | crablike",
+   "nonetheless | ",
+   "minus | minuscule | minusing",
+   "slope | sloped | sloping",
+   "palm | palmar | palmful",
+   "commend | commendation | commendable",
+   "basin | basinal | basinful",
+   "drip | drippy | dripping",
+   "municipal | municipality | municipally",
+   "endeavor | endeavoring",
+   "sceptical | scepticism | sceptically",
+   "swift | swiftness | swiftly",
+   "vessel | vesseled | vessellike",
+   "setback | ",
+   "meadow | meadowy | meadowland",
+   "vicious | viciousness | viciously",
+   "stock | stocking | stocky",
+   "banner | bannered | bannerlike",
+   "phase | phased | phasic",
+   "subscribe | subscription | subscriber",
+   "mend | mending | mendable",
+   "impression | impress | impressive",
+   "aboard | "
+  ]
+ },
+ "sentences": [
+  {
+   "id": 181,
+   "unit": "3-5",
+   "en": "The northern agents converged at the mountain base, their raw intelligence indicating a possible smuggling operation involving circular coils of copper wire."
+  },
+  {
+   "id": 182,
+   "unit": "3-5",
+   "en": "With striking efficiency, the literacy program embarked on its ultimate goal - deploying educational resources to remote villages where children would dump their farming tools to attend school."
+  },
+  {
+   "id": 183,
+   "unit": "3-5",
+   "en": "The brisk wind made the flags puff out dramatically as officials gathered to mount the podium for the product's highly anticipated debut in Asian markets."
+  },
+  {
+   "id": 184,
+   "unit": "3-5",
+   "en": "Economic analysts warned that unchecked inflation could shear away consumer purchasing power, bearing particularly hard on low-income families already struggling with basic needs."
+  },
+  {
+   "id": 185,
+   "unit": "3-5",
+   "en": "The diver's chin struck the water with a loud splash as he executed his final move, completing a near-perfect circular rotation before the judges."
+  },
+  {
+   "id": 186,
+   "unit": "3-5",
+   "en": "Environmentalists accused the factory of dumping raw waste into the river, their claims bearing striking similarities to previous pollution incidents in the northern region."
+  },
+  {
+   "id": 187,
+   "unit": "3-5",
+   "en": "The young entrepreneur's debut product line converged with current market trends, deploying innovative designs that indicated strong sales potential."
+  },
+  {
+   "id": 188,
+   "unit": "3-5",
+   "en": "Military strategists decided to embark on a bold plan to mount surveillance equipment along the coastline, bearing in mind possible enemy movements."
+  },
+  {
+   "id": 189,
+   "unit": "3-5",
+   "en": "The inflation report made a striking indication that price increases were beginning to shear profits from small businesses across multiple sectors."
+  },
+  {
+   "id": 190,
+   "unit": "3-5",
+   "en": "As the literacy program deployed its ultimate resources, volunteers noticed a brisk improvement in reading skills among participants, particularly in circular reasoning exercises."
+  },
+  {
+   "id": 191,
+   "unit": "3-6",
+   "en": "The skeletal remains found near the refugee camp prompted authorities to diagnose potential breaches of human rights sanctions, their glowing preliminary reports revealing a gloomy truth about the segregated area."
+  },
+  {
+   "id": 192,
+   "unit": "3-6",
+   "en": "In the cosy pottery studio, the correspondent blundered through his pronunciation while examining the homogeneous collection of artifacts, their legacy carefully administered under mandatory museum protocols."
+  },
+  {
+   "id": 193,
+   "unit": "3-6",
+   "en": "The bulky briefcase contained diagnostic tools and correspondence about applicable sanctions, its contents prompting a combative response from the sanctioned officials when discovered at the security rack."
+  },
+  {
+   "id": 194,
+   "unit": "3-6",
+   "en": "Nursery administrators mandated prompt segregation of contagious cases, though some staff blundered by relishing their solo authority a bit too enthusiastically in the homogeneous environment."
+  },
+  {
+   "id": 195,
+   "unit": "3-6",
+   "en": "The arena's spongy floor provided refuge for combatants during the brutal tournament, while sightseers in strapless dresses watched from the glowing balconies above."
+  },
+  {
+   "id": 196,
+   "unit": "3-6",
+   "en": "Extra administrative measures were applicable when the correspondent's gloomy report about legacy systems in public hospitals prompted swift sanction from health authorities."
+  },
+  {
+   "id": 197,
+   "unit": "3-6",
+   "en": "The skeletal framework of the new community center will comprise both nursery facilities and refugee accommodations, its design looped back to stakeholders for final approval."
+  },
+  {
+   "id": 198,
+   "unit": "3-6",
+   "en": "After diagnosing the homogeneous nature of the problem, the team promptly administered a creative solution that combated systemic issues while respecting cultural legacies."
+  },
+  {
+   "id": 199,
+   "unit": "3-6",
+   "en": "The sanctioned politician's blunderous pronunciation during the mandatory press conference made his glowing campaign promises ring hollow in the gloomy economic climate."
+  },
+  {
+   "id": 200,
+   "unit": "3-6",
+   "en": "Sightseers relished the cosy atmosphere of the pottery workshop, where extra precautions were administered to protect the fragile, homogeneous collection from potential breaches."
+  },
+  {
+   "id": 201,
+   "unit": "3-7",
+   "en": "The enforcement officers erected trenches along the border to prevent smuggling, their resolute actions applauded by local villagers who had been victims of theft."
+  },
+  {
+   "id": 202,
+   "unit": "3-7",
+   "en": "Tropical storms slumped agricultural yields, bewildering farmers who had just fertilized their fields, while rumors of monopoly practices by poultry distributors spread vulgarly through the market."
+  },
+  {
+   "id": 203,
+   "unit": "3-7",
+   "en": "The atomic research facility, operational since the 1960s, now stood obsolete and boarded up, its once spectacular technology transcended by modern innovations."
+  },
+  {
+   "id": 204,
+   "unit": "3-7",
+   "en": "Vocational training programs elaborated on sustainable farming techniques, teaching shepherds to detect early signs of disease in their flocks to reap healthier livestock."
+  },
+  {
+   "id": 205,
+   "unit": "3-7",
+   "en": "Stern officials enforced new regulations against monopolistic practices in the fertilizer industry, differing sharply from previous lax policies that had led to rampant victimization of small farmers."
+  },
+  {
+   "id": 206,
+   "unit": "3-7",
+   "en": "The cricket match continued torrentially through the rain, a bewildering spectacle to tourists unaccustomed to the sport's elaborate traditions."
+  },
+  {
+   "id": 207,
+   "unit": "3-7",
+   "en": "Tropical diseases, once thought detectable only in specialized clinics, are now diagnosable through simple blood tests, making this technology applaudable across medical communities."
+  },
+  {
+   "id": 208,
+   "unit": "3-7",
+   "en": "The witch's cursed predictions about poultry prices proved accurate, leaving farmers to reap bitter harvests while middlemen monopolized distribution channels."
+  },
+  {
+   "id": 209,
+   "unit": "3-7",
+   "en": "Operational manuals for trench construction, once considered reasonable guidelines, now appear obsolete next to modern trenchless technologies that differ significantly in approach."
+  },
+  {
+   "id": 210,
+   "unit": "3-7",
+   "en": "The shepherdess elaborated on how torrential rains had affected grazing patterns, her vocational expertise earning her applause at the agricultural conference."
+  },
+  {
+   "id": 211,
+   "unit": "3-8",
+   "en": "The investigative team assured stakeholders they would notify all parties of the discrete physiological impacts observed in the slum population, where excessive strain was deteriorating community health."
+  },
+  {
+   "id": 212,
+   "unit": "3-8",
+   "en": "From a merchandising perspective, the feminine branding strategy proved apt when sales figures showed customers entirely reliant on the company's product line, despite fierce competition."
+  },
+  {
+   "id": 213,
+   "unit": "3-8",
+   "en": "The supreme court's ruling on the contractual dispute assured workers their logged overtime hours would be compensated, setting an important precedent for similar transactional cases."
+  },
+  {
+   "id": 214,
+   "unit": "3-8",
+   "en": "Researchers taking a physiological perspective found that simple cushioning could entirely prevent the excessive strain previously observed in factory workers' joints."
+  },
+  {
+   "id": 215,
+   "unit": "3-8",
+   "en": "The assured manner with which the entrepreneur discussed her branded products contrasted sharply with the vicious rumors circulating about her company's financial stability."
+  },
+  {
+   "id": 216,
+   "unit": "3-8",
+   "en": "Investigators discovered discrete patterns in the logged transactions that assured them of fraudulent activity, though proving it required navigating complex contractual language."
+  },
+  {
+   "id": 217,
+   "unit": "3-8",
+   "en": "From an anthropological perspective, the dialectal variations in the region showed how entirely discrete communities had developed alongside each other for centuries."
+  },
+  {
+   "id": 218,
+   "unit": "3-8",
+   "en": "The feminine touch in the product's simple design proved apt for the target market, where consumers were entirely reliant on intuitive interfaces."
+  },
+  {
+   "id": 219,
+   "unit": "3-8",
+   "en": "The supreme leader's assurance of economic stability rang hollow as logged data showed excessive inflation deteriorating purchasing power."
+  },
+  {
+   "id": 220,
+   "unit": "3-8",
+   "en": "Physiologically, the cushioning material reduced strain by an average of 37%, assuring researchers of its aptness for industrial applications."
+  },
+  {
+   "id": 221,
+   "unit": "3-9",
+   "en": "The likelihood of prolonged rain made the canoe trip down the bumpy river slope increasingly unlikely, much to the perplexity of the experienced canoeists."
+  },
+  {
+   "id": 222,
+   "unit": "3-9",
+   "en": "The municipal council commended the heroic endeavor of local firefighters who worked swiftly through the night to mend broken water mains in the basin area."
+  },
+  {
+   "id": 223,
+   "unit": "3-9",
+   "en": "Despite the notorious reputation of the coastal waters, the vessel sailed smoothly across the blanketed meadow of fog, its crew remaining sceptical about reported vicious currents."
+  },
+  {
+   "id": 224,
+   "unit": "3-9",
+   "en": "The titled professor's impressive research on crab physiology faced an unexpected setback when his vacuum-packed samples were accidentally dropped during transport."
+  },
+  {
+   "id": 225,
+   "unit": "3-9",
+   "en": "Palm trees swayed in the wind as subscribers to the local journal read about the commendable efforts to restore the meadowland ecosystem after years of stock depletion."
+  }
+ ]
+}

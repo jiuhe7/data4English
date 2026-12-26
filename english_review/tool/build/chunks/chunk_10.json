@@ -1,0 +1,339 @@
+{
+ "unit_vocabulary": {
+  "4-15": [
+   "jewelry | jewel | jeweled",
+   "soda | sodaic | sodales",
+   "notion | notional | notionally",
+   "infant | infantile | infancy",
+   "dispose | disposal | disposable",
+   "fist | fisted | fistless",
+   "toll | toller | tolled",
+   "fountain | fountainless | fountained",
+   "excursion | excursive | excursionist",
+   "decree | decreer | decreed",
+   "farewell | fare | well",
+   "accordingly | accord | according",
+   "vein | veined | veinless",
+   "preside | president | presidential",
+   "reform | reformer | reformative",
+   "heroin | heroine | heroinism",
+   "thermometer | thermometric | thermometrically",
+   "psychiatry | psychiatric | psychiatrist",
+   "came | come | comer",
+   "slack | slacken | slackly",
+   "bolster | bolstered | bolsterless",
+   "loosen | loose | loosely",
+   "flatter | flattery | flattering",
+   "suicide | suicidal | suicidally",
+   "conversely | converse | converseness",
+   "susceptible | susceptibility | susceptibly",
+   "startle | startling | startled",
+   "pearl | pearly | pearled",
+   "elicit | elicitation | elicitable",
+   "simulate | simulation | simulated",
+   "spit | spitter | spitting",
+   "pit | pitted | pitless"
+  ],
+  "5-1": [
+   "tenant | tenancy | tenantless",
+   "subsidy | subsidize | subsidized",
+   "dynamic | dynamics | dynamically",
+   "insulate | insulation | insulated",
+   "dock | docker | docked",
+   "radar | radarless | radarman",
+   "meditation | meditate | meditative",
+   "comparative | compare | comparatively",
+   "edition | edit | editional",
+   "fellow | fellowship | fellowless",
+   "defect | defective | defectively",
+   "doctor | doctoral | doctorless",
+   "owl | owlish | owllike",
+   "surpass | surpassing | surpassingly",
+   "straw | strawy | strawless",
+   "conviction | convict | convicted",
+   "foresee | foreseeable | foreseeably",
+   "technique | technical | technically",
+   "career | careerist | careerless",
+   "ankle | ankled | ankleless",
+   "malignant | malignancy | malignantly",
+   "confess | confession | confessed",
+   "stall | stalled | stallholder",
+   "affirm | affirmation | affirmative",
+   "ancestor | ancestral | ancestrally",
+   "diamond | diamonded | diamondless",
+   "weight | weigh | weighted",
+   "weather | weathered | weatherless",
+   "edible | edibility | edibleness",
+   "wake | waker | waking"
+  ],
+  "5-2": [
+   "heroic | heroism | heroically",
+   "monetary | money | monetarily",
+   "divide | division | divided",
+   "despair | despairing | despairingly",
+   "antenna | antennal | antennaed",
+   "bribe | bribery | bribable",
+   "sensation | sensational | sensationally",
+   "carpenter | carpentry | carpentered",
+   "cemetery | cemeterial | cemeteryless",
+   "hitherto | hither | thither",
+   "tease | teaser | teasing",
+   "mischief | mischievous | mischievously",
+   "solar | solarium | solarly",
+   "longitude | longitudinal | longitudinally",
+   "blush | blusher | blushful",
+   "physician | physical | physicianly",
+   "outlet | outletless | outletted",
+   "moss | mossy | mossless",
+   "satire | satirical | satirically",
+   "lip | lipped | lipless",
+   "canvas | canvased | canvasless",
+   "storey | storeyed | storeyless",
+   "descent | descend | descending",
+   "provided | provide | provident",
+   "naked | nakedness | nakedly",
+   "proficiency | proficient | proficiently",
+   "humorous | humor | humorously",
+   "enquiry | inquire | enquiring",
+   "toe | toed | toeless",
+   "craft | craftsman | crafted",
+   "boast | boaster | boastful",
+   "cognitive | cognition | cognitively",
+   "conductor | conduct | conductive",
+   "eastern | east | easternmost",
+   "torture | torturer | torturous",
+   "ventilate | ventilation | ventilated",
+   "muscular | muscle | muscularly",
+   "queue | queuer | queueless",
+   "executive | execute | executively",
+   "narrative | narrate | narratively"
+  ]
+ },
+ "sentences": [
+  {
+   "id": 451,
+   "unit": "4-15",
+   "en": "The jeweled fountain in the presidential palace sparkled under the morning sun, where an excursionist accidentally dropped his disposable thermometer into the water."
+  },
+  {
+   "id": 452,
+   "unit": "4-15",
+   "en": "According to the newly decreed reform, psychiatric hospitals must dispose of medical waste more carefully, particularly when dealing with suicidal patients."
+  },
+  {
+   "id": 453,
+   "unit": "4-15",
+   "en": "The notion that pearls could be simulated in a laboratory startled the jewelry designers, who had always believed in the uniqueness of natural gems."
+  },
+  {
+   "id": 454,
+   "unit": "4-15",
+   "en": "During the farewell ceremony, the president's speech about heroin addiction reform conversely elicited cheers from both supporters and opponents of the measure."
+  },
+  {
+   "id": 455,
+   "unit": "4-15",
+   "en": "The slack rope above the pit made the rescue operation more difficult, though bolstered by professional climbers, they managed to save the startled infant."
+  },
+  {
+   "id": 456,
+   "unit": "4-15",
+   "en": "\"Your flattering words about my pearly teeth are susceptible to doubt,\" she said while spitting into the pitted sink after her dental surgery."
+  },
+  {
+   "id": 457,
+   "unit": "4-15",
+   "en": "The thermometer read dangerously high as the excursionists, susceptible to heatstroke, loosened their collars and searched for a fountainless square's shade."
+  },
+  {
+   "id": 458,
+   "unit": "4-15",
+   "en": "Presidential candidates often bolster their campaigns with notional promises of reform, though experienced voters know to take such claims loosely."
+  },
+  {
+   "id": 459,
+   "unit": "4-15",
+   "en": "The psychiatrist's startling discovery about simulated happiness in heroin users conversely led to stricter drug disposal regulations."
+  },
+  {
+   "id": 460,
+   "unit": "4-15",
+   "en": "In his infancy, the future reformer had been found abandoned near a tolled bridge, wrapped in jeweled but pit-stained fabric."
+  },
+  {
+   "id": 461,
+   "unit": "4-15",
+   "en": "The decreed changes to mental health care came too late for many suicidal patients, leaving psychiatrists to preside over countless farewell ceremonies."
+  },
+  {
+   "id": 462,
+   "unit": "4-15",
+   "en": "She wore her grandmother's pearled jewelry to the presidential dinner, though the loosely fastened clasp nearly caused the precious heirloom to fall into the fountain."
+  },
+  {
+   "id": 463,
+   "unit": "4-15",
+   "en": "The thermometer manufacturer had to dispose of an entire batch when their simulated testing revealed the devices read temperatures conversely in extreme conditions."
+  },
+  {
+   "id": 464,
+   "unit": "4-15",
+   "en": "After the startling diagnosis, the infant was immediately prescribed psychiatric care, though doctors noted his susceptibility to improvement with proper treatment."
+  },
+  {
+   "id": 465,
+   "unit": "4-15",
+   "en": "The excursionist's notion that all fountains contained drinkable soda led to an embarrassing incident when he attempted to fill his thermometric flask."
+  },
+  {
+   "id": 466,
+   "unit": "5-1",
+   "en": "The tenant confessed to illegally subsidizing his docked fishing boat, claiming the defective radar equipment made navigation technically impossible in bad weather."
+  },
+  {
+   "id": 467,
+   "unit": "5-1",
+   "en": "Through dynamic meditation techniques, the convicted doctor found himself comparatively more peaceful than during his fellowship years at the university."
+  },
+  {
+   "id": 468,
+   "unit": "5-1",
+   "en": "The stallholder's surpassing skill in diamond cutting was ancestrally passed down, though recent malignant rumors about weighted scales threatened his career."
+  },
+  {
+   "id": 469,
+   "unit": "5-1",
+   "en": "Owlish scholars in the insulated library debated whether the latest edition of maritime law would foreseeably affect tenancy agreements at the subsidized docks."
+  },
+  {
+   "id": 470,
+   "unit": "5-1",
+   "en": "The weather-beaten fisherman affirmed that his straw-filled boots provided better ankle support than modern insulated ones, though doctors called this notion defective."
+  },
+  {
+   "id": 471,
+   "unit": "5-1",
+   "en": "While meditating on his career choices, the radarman had a startling realization that his technical skills could surpass those needed for merely docking ships."
+  },
+  {
+   "id": 472,
+   "unit": "5-1",
+   "en": "The edible mushrooms growing near the tenantless cottage were comparatively safer than those found in the weatherless environment of the laboratory simulation."
+  },
+  {
+   "id": 473,
+   "unit": "5-1",
+   "en": "During the waking hours of his fellowship, the young researcher discovered a dynamic technique to insulate buildings while maintaining their ancestral architectural integrity."
+  },
+  {
+   "id": 474,
+   "unit": "5-1",
+   "en": "The convicted stallholder's malignant actions in selling defective diamonds ultimately surpassed even the prosecutor's most foreseeable predictions of fraud."
+  },
+  {
+   "id": 475,
+   "unit": "5-1",
+   "en": "Ancestral meditation practices from the island's first tenants were technically more advanced than modern dynamic stress-reduction techniques, according to recent studies."
+  },
+  {
+   "id": 476,
+   "unit": "5-1",
+   "en": "The doctor's confession about weighted medical research shook the scientific community more than any foreseeable scandal about subsidized drug trials ever could."
+  },
+  {
+   "id": 477,
+   "unit": "5-1",
+   "en": "While the docked ships waited out the weathered storm, the owlish docker could be seen comparatively studying navigation charts under his stall's dim light."
+  },
+  {
+   "id": 478,
+   "unit": "5-1",
+   "en": "The fellowship's research on edible insulation materials dynamically progressed until malignant rumors about defective testing procedures stalled their funding."
+  },
+  {
+   "id": 479,
+   "unit": "5-1",
+   "en": "Technically speaking, the tenant's claim that his subsidized apartment had weather-related defects was affirmed by inspectors, though comparatively few repairs were actually made."
+  },
+  {
+   "id": 480,
+   "unit": "5-1",
+   "en": "The diamond merchant's surpassing knowledge of ancestral cutting techniques made his stall the most affirmed destination for jewelers, despite being in a weather-beaten part of town."
+  },
+  {
+   "id": 481,
+   "unit": "5-2",
+   "en": "The physician heroically descended into the mossy cemetery, his antennaed equipment beeping despairingly as he searched for the conductive material buried beneath."
+  },
+  {
+   "id": 482,
+   "unit": "5-2",
+   "en": "Monetary disputes divided the carpenters' union, with some members accused of being bribable when voting on executive decisions about storey construction projects."
+  },
+  {
+   "id": 483,
+   "unit": "5-2",
+   "en": "\"Provided we maintain longitudinal measurements,\" the eastern conductor explained while crafting his narrative, \"we can proficiently track the solar activity affecting our antenna arrays.\""
+  },
+  {
+   "id": 484,
+   "unit": "5-2",
+   "en": "The muscular torturer satirically teased his naked prisoner about the descent of his once-boastful political career, while outside, protesters queued ventilated demonstration areas."
+  },
+  {
+   "id": 485,
+   "unit": "5-2",
+   "en": "Hitherto unknown cognitive effects of prolonged solar exposure were sensationally reported by researchers studying blushing patterns in different longitudes."
+  },
+  {
+   "id": 486,
+   "unit": "5-2",
+   "en": "The canvas-covered outlet concealed a hitherto undiscovered storey of the building, where physicians had once conducted torturous experiments in poorly ventilated chambers."
+  },
+  {
+   "id": 487,
+   "unit": "5-2",
+   "en": "With humorous despair, the carpenter examined the crafted chair's defective legs, musing how its uneven descent mimicked his own monetary troubles."
+  },
+  {
+   "id": 488,
+   "unit": "5-2",
+   "en": "The cemetery's easternmost section, though mossless and seemingly cemeteryless at first glance, concealed a heroic narrative of wartime resistance beneath its surface."
+  },
+  {
+   "id": 489,
+   "unit": "5-2",
+   "en": "Executive decisions about the museum's new solar-powered ventilation system divided the board, with some members making bribable remarks about cutting corners."
+  },
+  {
+   "id": 490,
+   "unit": "5-2",
+   "en": "The physician's proficient handling of the muscular injury stood in stark contrast to his cognitively impaired attempts at narrating the events humorously."
+  },
+  {
+   "id": 491,
+   "unit": "5-2",
+   "en": "Satirical cartoons depicting boastful politicians with antennaed heads circulated sensationally, while in reality, monetary policy debates descended into despair."
+  },
+  {
+   "id": 492,
+   "unit": "5-2",
+   "en": "The crafted wooden queue barriers outside the courthouse stood in humorous contrast to the torturous narratives unfolding within its poorly ventilated chambers."
+  },
+  {
+   "id": 493,
+   "unit": "5-2",
+   "en": "Longitudinal studies showed that children who grew up in canvas-covered homes developed more proficient cognitive skills than those in conventional storeyed houses."
+  },
+  {
+   "id": 494,
+   "unit": "5-2",
+   "en": "The eastern conductor's heroic efforts to maintain musical proficiency while descending into monetary despair became the subject of a sensationally popular narrative."
+  },
+  {
+   "id": 495,
+   "unit": "5-2",
+   "en": "\"Provided we ventilate properly,\" the carpenter remarked despairingly, \"this solar-heated glue should dry before the queue of customers returns for their crafted furniture.\""
+  }
+ ]
+}

@@ -1,0 +1,2016 @@
+{
+  "version": "1.0",
+  "cards": [
+    {
+      "id": "full_inversion_predicative",
+      "title": "表语前置倒装（全部倒装）",
+      "category": "倒装",
+      "formula": "表语（形容词/介词短语/过去分词） + 系动词（be / 静态动词） + 名词主语（常带长修饰语）",
+      "core_rules": [
+        "【三大可前置表语类型】① 形容词（最常见，多表状态，如 known / rare / strange / obvious / true / less well-known）：✅ Rare is the man who never lies.（= The man who never lies is rare.）✅ Strange is the fact.（= The fact is strange.）✅ Less well-known is the advantage of starting early.（= The advantage of starting early is less well-known.）",
+        "② 介词短语作表语/地点表语：✅ On the desk is a book.（= A book is on the desk.）✅ Among these students is Tom.（= Tom is among these students.）③ 过去分词作表语：✅ Gone are the days when we had no phones.（= The days when we had no phones are gone.）",
+        "【硬性规则 1：主语必须是名词/名词短语，不能是代词】代词主语严禁倒装：✅ On the wall hangs a picture.（主语为名词短语 a picture）❌ On the wall hangs it. → 只能用正常语序：It hangs on the wall. ✅ Rare is the bird. ❌ Rare is it. → It is rare.",
+        "【硬性规则 2：谓语只能是系动词 be 或静态不及物动词】常见静态动词有 stand / live / lie / sit / hang 等，不能是普通及物实义动词；且谓语单复数必须与后置的真正主语保持一致。",
+        "【硬性规则 3：句式目的——突出表语 + 避免头重脚轻】考研长难句中后置主语往往带有长定语从句或介词短语修饰，短表语提前、长主语后置可平衡句子结构并承接上文评价（如“Less well-known is the advantage that ...”）。",
+        "【硬性规则 4：严禁添加助动词 do/does/did】表语前置属于全部倒装（整个谓语移至主语前），区别于否定副词开头的部分倒装：✅ Rare is the boy.（全部倒装，不加 do）vs ✅ Rarely do I see him.（部分倒装，加 do）。"
+      ],
+      "pitfalls": [
+        "把句首的形容词或介词短语里的名词误当成主语，导致主谓一致判断错误（如误用单数动词接复数后置主语）。",
+        "代词作主语时误用倒装，如写成 ❌ Happy is she. 或 ❌ In the room are they.；正确语序分别为 She is happy. 和 They are in the room.",
+        "与否定副词部分倒装混淆，在表语前置倒装中误加助动词 do/does/did（如 ❌ Rare does be the boy. 或 ❌ Well-known does the story stand.；表语前置全部倒装直接用系动词/静态动词，绝不加 do/does/did）。",
+        "忽略后置主语常一直延伸到句末（含定语从句/同位语从句），翻译时截断过早。"
+      ],
+      "comparison_table": {
+        "headers": [
+          "倒装类型",
+          "句首触发成分",
+          "语序结构",
+          "是否加助动词",
+          "典型例句"
+        ],
+        "rows": [
+          [
+            "表语前置全部倒装",
+            "adj. / 介词短语 / 过去分词（done）",
+            "表语 + be（或静态动词） + 名词主语",
+            "否（全部倒装）",
+            "Gone are the days when we had no phones."
+          ],
+          [
+            "否定副词部分倒装",
+            "rarely / seldom / little / never / hardly 等",
+            "否定词 + 助动词/情态动词/be + 主语 + 谓语",
+            "是（无 be/情态时加 do/does/did）",
+            "Seldom do I go out."
+          ],
+          [
+            "地点副词全部倒装",
+            "here / there / away / out / 方位介词短语",
+            "地点成分 + 不及物动词（come/go/lie/stand/hang） + 名词主语",
+            "否（代词主语不倒装）",
+            "On the wall hangs a picture."
+          ]
+        ]
+      },
+      "mnemonic": "形介过分放句首，系动词接名词主；代词主语不倒装，不长不短不用倒。",
+      "mini_exercises": [
+        {
+          "prompt": "填空并说明理由：Well-known ____ the story.（填 be 动词合适形式）",
+          "answer": "is（完整句子：Well-known is the story.）",
+          "explanation": "句首 Well-known 为形容词表语前置，真正主语是单数名词短语 the story，不是代词，符合全部倒装条件，故系动词填 is。"
+        },
+        {
+          "prompt": "判断正误并改正：Happy ____ she.（能否倒装？应如何表达？）",
+          "answer": "不能倒装（❌ Happy is she.）；应改为正常语序：She is happy.",
+          "explanation": "主语 she 是人称代词，表语前置全部倒装要求主语必须是名词或名词短语，代词主语严禁倒装。"
+        },
+        {
+          "prompt": "填空并说明理由：In the room ____ many old books.（填 be 动词合适形式）",
+          "answer": "are（完整句子：In the room are many old books.）",
+          "explanation": "介词短语 In the room 置于句首作地点表语，真正主语 many old books 为复数名词短语，故系动词必须与后置主语一致，填 are。"
+        }
+      ],
+      "summary_tip": "阅读中看到句首出现“形容词 / 介词短语 / 过去分词 + be（或 stand/lie/hang） + 长名词短语”时，立刻识别为表语前置全部倒装，把主语移回句首还原后再抓主干。",
+      "added_in_batch": null
+    },
+    {
+      "id": "partial_inversion_negative",
+      "title": "否定词前置部分倒装",
+      "category": "倒装",
+      "formula": "否定/半否定词（短语） + 助动词 / 情态动词 / be + 主语 + 实义动词（其余部分）",
+      "core_rules": [
+        "【触发词范围】① 否定副词：never, seldom, rarely, hardly, scarcely, barely, little, nowhere；② 否定短语：not only, not until, by no means, in no way, under no circumstances, at no time, on no account；③ 固定联动结构：hardly/scarcely ... when ..., no sooner ... than ..., neither ... nor ...。",
+        "【倒装位置规则】仅将“第一个助动词 / 情态动词 / be 动词”提到主语前；若原句只有一般现在或一般过去时的实义动词，必须借用 do / does / did，且后面实义动词还原为原形。✅ Seldom does the report mention rural costs. ❌ Seldom mentions the report rural costs.",
+        "【not only ... but also ... 与 not until】not only 位于句首时，倒装只发生在 not only 所在的分句，but also 分句保持正常语序；not until 置于句首修饰时间状语（或状语从句）时，从句不倒装，倒装发生在主句：✅ Not until the data arrived did the team revise its conclusion. ❌ Not until did the data arrive the team revised its conclusion.",
+        "【不倒装例外】否定词仅修饰主语本身（如 Little effort was made... / Few experts endorse the proposal.）时，属于正常语序，绝不倒装；但若 Nowhere 等否定副词修饰地点状语放句首（如 Nowhere in Europe is...），仍需倒装。"
+      ],
+      "pitfalls": [
+        "在 not until 引导的复合句中，误把倒装放在 until 从句内部，而忘记主句才是需要倒装的“主倒从不倒”结构。",
+        "在 no sooner ... than ... 或 hardly ... when ... 中误用时态搭配：前半句倒装常用过去完成时（had + done），后半句用一般过去时（did），且 no sooner 对应 than，hardly/scarcely 对应 when。",
+        "借用助动词 does / did 后忘记把后面的实义动词还原为原形（如 ❌ Never did he saw such a shift.）。",
+        "把 little / few 作定语修饰主语（如 Little evidence exists.）误判为需要倒装的否定副词。"
+      ],
+      "comparison_table": {
+        "headers": [
+          "结构",
+          "倒装发生位置",
+          "时态/搭配要点",
+          "例句"
+        ],
+        "rows": [
+          [
+            "not only A but (also) B（A 含完整分句）",
+            "仅倒装 A 分句，B 分句不倒装",
+            "前后常保持相同主语或对称时态",
+            "Not only did funding drop, but morale also declined."
+          ],
+          [
+            "not until + 从句/时间状语 + 主句",
+            "从句不倒装，主句倒装",
+            "until 后接完整时间点或正常语序从句",
+            "Not until the audit ended did the board apologize."
+          ],
+          [
+            "no sooner ... than ... / hardly ... when ...",
+            "前半句倒装，than/when 后不倒装",
+            "前半句多用 had + done，后半句多用 did",
+            "No sooner had the rule passed than objections erupted."
+          ],
+          [
+            "in no way / under no circumstances",
+            "紧随其后的主谓部分倒装",
+            "表达强烈“绝不”语气",
+            "Under no circumstances should privacy be ignored."
+          ]
+        ]
+      },
+      "mnemonic": "否定词头抢第一，助情 be 往主前移；not until 主倒从不倒，前 not only 才倒装。",
+      "mini_exercises": [
+        {
+          "prompt": "改写为否定词前置部分倒装：The committee rarely reveals its internal debates before a vote.",
+          "answer": "Rarely does the committee reveal its internal debates before a vote.",
+          "explanation": "原句谓语为一般现在时第三人称单数实义动词 reveals，否定副词 rarely 前置后须借用助动词 does 置于主语前，reveals 还原为 reveal。"
+        },
+        {
+          "prompt": "改错：Not until did the crisis worsen the regulator issued strict guidelines.",
+          "answer": "Not until the crisis worsened did the regulator issue strict guidelines.",
+          "explanation": "not until 遵循“主倒从不倒”：从句 the crisis worsened 保持正常语序，助动词 did 移到主句主语 the regulator 前，issued 还原为 issue。"
+        },
+        {
+          "prompt": "判断正误：Little consensus has emerged regarding the long-term impact of the policy.",
+          "answer": "正确（无需倒装）。",
+          "explanation": "此处 little 为限定词修饰主语名词 consensus，并非位于句首修饰全句谓语的否定副词，故采用正常语序。"
+        }
+      ],
+      "summary_tip": "见到句首出现 rarely/seldom/little/not until/not only/no sooner/in no way 等否定触发词时，先顺着助动词找主语和实义动词还原，切勿把否定意义漏掉（极易影响态度题与细节题正反判断）。",
+      "added_in_batch": null
+    },
+    {
+      "id": "inversion_only_so_conditional",
+      "title": "only / so / 虚拟条件句倒装",
+      "category": "倒装",
+      "formula": "Only + 状语（副词/介词短语/状语从句）+ 助/情/be + 主语；So + adj./adv. + 助/情/be + 主语；Had/Were/Should + 主语 + ...",
+      "core_rules": [
+        "【only + 状语前置】only 必须修饰“状语”（如 only then / only by doing so / only when...）且置于句首时，主句才发生部分倒装；若 only 修饰主语（如 Only citizens can vote.），则绝不倒装：✅ Only through sustained reform can the system endure. ❌ Only through sustained reform the system can endure.",
+        "【so / such ... that ... 前置】that 前的主句倒装，that 后的结果状语从句不倒装：① So + 形容词/副词 + 助/情/be + 主语：✅ So severe was the shortage that prices doubled. ② Such + be + 名词短语（全部倒装，be 直接置于名词前）：✅ Such was the pressure that several members resigned.（切忌误写为 ❌ Such the pressure was...）；③ Such + 名词短语 + 助动词/情态动词 + 主语 + 实义动词（部分倒装）：✅ Such severe pressure did he face that he resigned.",
+        "【so / neither / nor 表“也（不）”】表示前者情况同样适用于另一主语时用部分倒装：✅ Prices rose, and so did wages.（同一主语表“确实如此”则不倒装：✅ —The rule is strict. —So it is.）。",
+        "【省略 if 的虚拟条件句倒装】当 if 条件从句中含有 were / had / should 时，可省去 if 并将这三个词提至主语前构成部分倒装：✅ Were I in charge, I would delay the launch.（= If I were...）✅ Had the warning been heeded, the loss could have been avoided.（= If the warning had been...）✅ Should demand surge, output will expand.（= If demand should...）。"
+      ],
+      "pitfalls": [
+        "看到句首出现 Only 就机械倒装，忽略其修饰对象可能是主语（如 Only a small fraction of applicants succeeded. 不倒装）。",
+        "在省略 if 的倒装条件句中，误将 Had / Were / Should 开头当成一般疑问句翻译，而没有识别出“如果……”的条件假设含义。",
+        "否定词 not 与省略 if 倒装并用时，not 必须留在主语之后，不能提前缩略：✅ Had he not intervened,... ❌ Hadn't he intervened,...",
+        "混淆 “So + 助动词 + 主语”（后者也如此）与 “So + 主语 + 助动词”（确实如此）。"
+      ],
+      "comparison_table": {
+        "headers": [
+          "倒装类型",
+          "句首标志",
+          "倒装条件 / 限制",
+          "正常语序还原示例"
+        ],
+        "rows": [
+          [
+            "Only + 状语",
+            "Only + 副词/介词短语/状从",
+            "only 修饰主语时不倒装；从句不倒装，主句倒装",
+            "Only when costs fall will sales rise. → Sales will rise only when costs fall."
+          ],
+          [
+            "So/Such ... that",
+            "So + adj./adv.；Such + be + 名词短语（全部倒装）或 Such + 名词短语 + 助/情 + 主 + 实义动词（部分倒装）",
+            "主句倒装，that 结果从句不倒装；Such 作表语时 be 须前置（禁 Such + 主 + be）",
+            "Such was the pressure that... → The pressure was such that...；Such pressure did he face that... → He faced such pressure that..."
+          ],
+          [
+            "省略 if 虚拟倒装",
+            "Had / Were / Should + 主语",
+            "仅限这三个词可提前；not 须留在主语后",
+            "Had it not rained, we would have hiked. → If it had not rained, ..."
+          ],
+          [
+            "So/Neither/Nor + 助 + 主",
+            "承接上文肯定/否定分句",
+            "主语须为另一对象（表“也一样”）",
+            "They cut fees, and so did rivals. → Rivals cut fees, too."
+          ]
+        ]
+      },
+      "mnemonic": "only 状语才倒主，修饰主语别乱动；句首 Had/Were/Should，无问号就译“如果”；so 倒装是“也一样”，不倒装是“确实是”。",
+      "mini_exercises": [
+        {
+          "prompt": "判断下列句子是否需要倒装并写出正确形式：Only when consumers trust the platform ______ (will they / they will) share personal data.",
+          "answer": "will they",
+          "explanation": "only 修饰时间状语从句 when consumers trust the platform 且位于句首，主句必须部分倒装，将情态动词 will 提前至 they 前。"
+        },
+        {
+          "prompt": "将句首倒装结构还原为 if 条件句并翻译：Were the regulation implemented hastily, smaller firms would bear disproportionate costs.",
+          "answer": "If the regulation were implemented hastily, smaller firms would bear disproportionate costs.（如果该法规被仓促实施，小企业将承担不成比例的成本。）",
+          "explanation": "句首 Were + 主语且句尾无问号，是省略 if 的虚拟条件倒装，表示与现在或将来事实相反的假设。"
+        },
+        {
+          "prompt": "改错：Hadn't the team verified the sample, the conclusion would have been invalid.",
+          "answer": "Had the team not verified the sample, the conclusion would have been invalid.",
+          "explanation": "省略 if 的虚拟倒装中，否定词 not 必须保留在主语之后，不可与助动词缩略成 Hadn't。"
+        }
+      ],
+      "summary_tip": "阅读中凡见到句首以 Had / Were / Should 开头且句末为句号，或以 Only + 介词短语/状从 开头，第一时间按“条件假设”或“唯一限定”还原正常语序。",
+      "added_in_batch": null
+    },
+    {
+      "id": "nested_attributive_clause",
+      "title": "嵌套定语从句",
+      "category": "从句",
+      "formula": "先行词 A + 关系词1（that/which/who...） + ... + 先行词 B + 关系词2（who/which/that...） + 从句谓语",
+      "core_rules": [
+        "【逐层右嵌套结构】外层定语从句修饰先行词 A，其内部出现的名词 B 可再引出内层定语从句，形成 A ← [关系词1 ... B ← [关系词2 ...]] 的多层链条。",
+        "【先就近、再核对三大线索】拆分每个关系词的归属时，同时核对：① 就近原则（常指代紧邻名词）；② 人/物属性（who/whom 仅指人，which 仅指物，that 均可）；③ 语义搭配与谓语单复数一致。",
+        "【识别并列定语从句 vs 嵌套定语从句】若关系词前出现 and / or / but 且两个关系词指代同一先行词（如 a policy that cuts waste and that rewards innovation），则是并列修饰同一名词，而非层层嵌套。",
+        "【长句翻译拆分策略】避免把两三层定语都译成“……的……的……”。优先译出主干，再把长外层或内层定语拆成独立短句（常用“它/他们/其中……”衔接），保证中文通顺且信息不遗漏。"
+      ],
+      "pitfalls": [
+        "只看表面语序把内层关系词误挂到最前面的主语或先行词 A 上，导致“谁做了什么”逻辑主语错位。",
+        "忽视被“长定语 + 短宾语”隔开的分隔式定语从句（如 A new measure was proposed yesterday that limits emissions.），导致找不到真正修饰的对象。",
+        "跳过被省略的关系代词（that/which/whom 在定语从句中作宾语时常省略），误以为相邻两个名词并列或句子缺谓语。"
+      ],
+      "comparison_table": {
+        "headers": [
+          "定语从句组合",
+          "结构特征",
+          "修饰对象判定",
+          "翻译处理建议"
+        ],
+        "rows": [
+          [
+            "嵌套定语从句",
+            "先行词 A + 关系词1 (... 名词 B + 关系词2 ...)",
+            "关系词2 通常修饰内层名词 B",
+            "顺译拆句或由内向外逐层切开，忌堆叠多个“的”"
+          ],
+          [
+            "并列定语从句",
+            "先行词 A + 关系词1 ... and (关系词2) ...",
+            "两层从句共同修饰先行词 A",
+            "译为“既……又……”或两个并列短分句"
+          ],
+          [
+            "分隔定语从句",
+            "先行词 A + 谓语/状语 + 关系词 ...",
+            "按人/物特征、单复数及语义回指前面的 A",
+            "在译文中把从句移回先行词旁或单列一句说明"
+          ]
+        ]
+      },
+      "mnemonic": "遇关系词画括号，人看 who 物看 which；嵌套就近找真主，翻译拆句别堆“的”。",
+      "mini_exercises": [
+        {
+          "prompt": "指出两层定语从句各自的先行词：The framework favors researchers who design experiments that can be replicated independently.",
+          "answer": "who 从句的先行词是 researchers；that 从句的先行词是 experiments。",
+          "explanation": "who 指人修饰 researchers；that 从句位于 experiments 之后且语义上“可被独立复现”只能描述实验，故为两层右嵌套。"
+        },
+        {
+          "prompt": "判断下列句子中的两个 which 分别指代什么，并给出通顺译文：The city adopted a plan which funds clinics which serve rural elders.",
+          "answer": "第一个 which 指代 a plan，第二个 which 指代 clinics。译文：该市通过了一项计划，资助面向农村老人的诊所。",
+          "explanation": "如果译成“资助服务于农村老人的诊所的计划”，连续三个“的”非常拗口；把内层和外层拆成动宾顺译更符合汉语习惯。"
+        },
+        {
+          "prompt": "识别隐含省略的关系词：The method the team tested failed in the lab that the firm built.",
+          "answer": "The method [that/which] the team tested failed in the lab [that] the firm built.",
+          "explanation": "出现“名词 + 名词 + 动词”连续碰撞（the method the team tested），说明中间省略了作宾语的关系代词 that/which，应先补全边界再找主句谓语 failed。"
+        }
+      ],
+      "summary_tip": "长难句出现两个及以上关系词或“名词+名词+动词”碰撞时，用方括号逐层标出从句边界，先抓主干谓语，再逐层确定每个关系词的真实先行词。",
+      "added_in_batch": null
+    },
+    {
+      "id": "non_restrictive_which_as",
+      "title": "非限制性定语从句（which / as）",
+      "category": "从句",
+      "formula": "主句（或先行词）, + which / as / who / where ...（补充说明，不可用 that）",
+      "core_rules": [
+        "【指代整件事时的位置差异】which 和 as 都能指代前面或整个主句的内容，但 which 引导的非限制性定语从句只能放在主句之后；as 引导的从句既可放句首、句中，也可放句末。",
+        "【语义差异】which 多表客观结果、延伸影响或评价（常译为“这一点/这导致……”）；as 含“正如、就像”之意，常与被动语态或认知动词搭配（as is often noted / as expected / as we know）。",
+        "【逗号后绝不用 that】限制性定语从句紧贴先行词无逗号，可用 that；非限制性定语从句有逗号隔开，绝不能用 that（❌ The budget fell, that angered staff. → ✅ ..., which angered staff.）。",
+        "【as ... vs what ... 句首辨析】as is known to all, + 主句（as 后有逗号，主句独立完整）；What is known to all is that ...（what 引导主语从句，后接系动词 is，无逗号隔开）。"
+      ],
+      "pitfalls": [
+        "在阅读和翻译中忽略非限制性定语从句里 which 究竟是指代“前面某个名词”还是“整件事”，尤其注意看从句谓语动词的单复数（指整件事时谓语必用单数）。",
+        "写作时误在逗号后使用 that 替代 which，或漏掉逗号导致语义限定范围改变。",
+        "误把句首 As is reported, ... 当成原因状语从句（“因为”），而实际上应译为“正如报道的那样”。",
+        "忽视 as 与 same / such 构成的限制性固定搭配（the same ... as / such ... as），此时 as 在从句中作主语/宾语/表语，不可换成 which。"
+      ],
+      "comparison_table": {
+        "headers": [
+          "对比维度",
+          "which（非限制性定从）",
+          "as（非限制性定从）",
+          "that（限制性定从）"
+        ],
+        "rows": [
+          [
+            "位置",
+            "只能位于主句之后（逗号后）",
+            "可放句首、句中或句末",
+            "紧贴先行词，无逗号"
+          ],
+          [
+            "能否指代整个主句",
+            "能（谓语动词用单数）",
+            "能（意为“正如……”）",
+            "不能（通常只指名词）"
+          ],
+          [
+            "语义侧重",
+            "“这（一点）……”（延伸结果/补充）",
+            "“正如……一样”（引证常识/预期）",
+            "必要限定信息，删去后句意不完整"
+          ],
+          [
+            "典型例句",
+            "Sales dropped, which forced layoffs.",
+            "As is often noted, growth has limits.",
+            "The policy that passed will take effect soon."
+          ]
+        ]
+      },
+      "mnemonic": "逗后禁 that 用 which，指代整句谓单数；as 灵活跑三处，意为“正如”常配被动。",
+      "mini_exercises": [
+        {
+          "prompt": "选择合适关系词（which / as / that）：______ is widely acknowledged, public trust takes years to build.",
+          "answer": "As",
+          "explanation": "从句置于句首且有逗号隔开，表示“正如大家公认的那样”，只能用 as；which 不能放句首指代后面整件事，that 不能用于非限制性定语从句。"
+        },
+        {
+          "prompt": "改错并说明理由：The firm postponed the launch, that puzzled analysts.",
+          "answer": "The firm postponed the launch, which puzzled analysts.",
+          "explanation": "逗号后的非限制性定语从句且指代前面整个主句事件时，绝不能用 that，必须改用 which。"
+        },
+        {
+          "prompt": "判断句中 which 指代对象并说明依据：The council approved two measures, which signals a clear shift in policy.",
+          "answer": "which 指代“委员会批准了两项措施”这整件事，而非 measures。",
+          "explanation": "依据是谓语动词为单数 signals，若指代复数名词 measures 则应使用复数动词 signal。"
+        }
+      ],
+      "summary_tip": "逗号后出现 which 时先看谓语单复数来判断它是指某个名词还是整件事；句首见到 As + be + 过去分词 + 逗号时，直接按“正如……”处理，主干在逗号后面。",
+      "added_in_batch": null
+    },
+    {
+      "id": "prep_plus_relative_pronoun",
+      "title": "介词 + 关系代词定语从句",
+      "category": "从句",
+      "formula": "先行词 + 介词（in/on/at/for/to/by/through/with 等） + which（指物）/ whom（指人） + 完整主谓宾",
+      "core_rules": [
+        "【介词后的关系代词铁律】介词提前时，关系代词指物只能用 which，指人只能用 whom；绝不能用 that 或 who（❌ the way in that... / ❌ the colleague with who...）。",
+        "【介词来源三大依据】① 与从句中动词/形容词的固定搭配（depend on → on which；be committed to → to which）；② 与先行词本身的习惯搭配（the extent to which / the degree to which / the manner in which / the reason for which）；③ 语义逻辑需要（a lens through which we view history）。",
+        "【短语动词不可拆开】若从句谓语为不可拆分的固定短语动词（look after / take care of / put up with / deal with），介词应留在原动词后，不得提前（❌ the child after whom she looked → ✅ the child whom she looked after）。",
+        "【不定代词/数词 + of + which/whom】如 many of which / most of whom / none of which / each of which，属于非限制性定语从句高频结构；注意若句中连接词是 and，则需改用人称代词（..., and most of them...），无连词则必须用关系代词（..., most of whom...）。"
+      ],
+      "pitfalls": [
+        "看到介词 + which 就译成“在其中”，忽略考研高频抽象搭配，如 the extent to which（在……程度上）、the ease with which（以……的轻松程度）、by which（借此）。",
+        "混淆“逗号 + most of whom”与“逗号 + and most of them”：无并列连词 and 时误填 them，造成两个独立分句用逗号直接拼接（逗号拼接错误）。",
+        "在“in which”与“where”之间盲目互换或误配介词：须将先行词还原到从句中核对介词搭配——① 仅当从句缺“in + 先行词”地点/抽象语境状语时二者才可互换（the city in which / where he grew up ✔）；② 介词搭配须随先行词或从句动词而定（the reason for which he resigned ✔，而非 the reason in which... ❌；the extent to which it matters ✔，不可盲目改成 where ❌）。"
+      ],
+      "comparison_table": {
+        "headers": [
+          "结构",
+          "连接词",
+          "从句谓语特点",
+          "常见高频搭配示例"
+        ],
+        "rows": [
+          [
+            "介词 + which / whom",
+            "无并列连词，靠关系代词连接",
+            "介词与 which/whom 整体在从句中作状语",
+            "the extent to which / the means by which / the context in which"
+          ],
+          [
+            "代词/数词 + of + which/whom",
+            "无 and/but，纯非限制性定从",
+            "代词/数词作从句主语，单复数随该代词/数词本身定（如 one/each of which 用单数；仅 most/some/all 等分数/比例词随先行词定）",
+            "several proposals, two of which were rejected"
+          ],
+          [
+            "and + 代词/数词 + of + them",
+            "有并列连词 and，构成并列句",
+            "两个独立主句并列，不可再用 which/whom",
+            "several proposals, and two of them were rejected"
+          ]
+        ]
+      },
+      "mnemonic": "介后禁 that 与 who，指物 which 指人 whom；无 and 用 of which，有 and 换 of them。",
+      "mini_exercises": [
+        {
+          "prompt": "填入恰当的“介词 + 关系代词”：The study measures the extent ______ automation reshapes entry-level jobs.",
+          "answer": "to which",
+          "explanation": "先行词 extent 与介词 to 构成固定搭配 to an extent（在某种程度上），且指物，故填 to which。"
+        },
+        {
+          "prompt": "二选一并说明理由：The panel interviewed ten candidates, most of ______ (them / whom) lacked field experience.",
+          "answer": "whom",
+          "explanation": "逗号前后无并列连词 and，不能用人称代词 them 造成逗号拼接错误；需用关系代词 whom 引导非限制性定语从句。"
+        },
+        {
+          "prompt": "改错：The framework in that researchers classify risk has been updated.",
+          "answer": "The framework in which researchers classify risk has been updated.",
+          "explanation": "关系代词紧跟在介词 in 之后且指代事物 framework 时，不能用 that，必须改用 which。"
+        }
+      ],
+      "summary_tip": "阅读长难句见到“抽象名词 + 介词 + which”时，立刻把“介词 + 先行词”代入从句末尾或动词后理解，如 the ease with which X happens 直接读作“X 发生得有多容易”。",
+      "added_in_batch": null
+    },
+    {
+      "id": "appositive_clause",
+      "title": "同位语从句（与定语从句辨析）",
+      "category": "从句",
+      "formula": "抽象名词（fact / idea / belief / assumption / claim / evidence / notion / view） + that + 完整陈述句",
+      "core_rules": [
+        "【核心功能】同位语从句用来直接“解释、揭示前面抽象名词的具体内容”，二者是等号关系（名词 = 从句内容）；因此 that 在同位语从句中只起连接作用，不充当任何成分，且原则上不能省略、不能换成 which。",
+        "【核心判断试金石】在名词和 that 之间尝试补入“be 动词（is/are/was）”，若能构成通顺完整的句子，就是同位语从句：✅ The fact that demand fell worried investors. → 试读：The fact is that demand fell.（通顺 ✔ = 同位语从句）。",
+        "【典型抽象先行词清单】常见于考研论证文：fact, idea, belief, assumption, notion, claim, view, evidence, doubt, hope, possibility, promise, suggestion, news, conclusion, fear 等；若前面是 doubt（肯定句用 whether，否定/疑问句用 that）。",
+        "【警惕分隔式同位语从句】为避免头重脚轻，同位语从句常与前面的抽象名词被主句谓语或短状语隔开：✅ Evidence has emerged that the policy lowers costs.（that 从句仍解释 Evidence 的具体内容，而非修饰 emerged）。"
+      ],
+      "pitfalls": [
+        "误把同位语从句里的 that 当成定语从句关系代词去回找先行词成分，或者写作时误用 which 引导同位语从句（❌ the belief which hard work pays off）。",
+        "遇到“抽象名词 + 主句谓语 + that 从句”的分隔结构时，误把 that 从句当成宾语从句或结果状语从句（如 Word came that... / The possibility remains that...）。",
+        "混淆“the doubt whether...”与“no doubt that...”：肯定语境下表“是否”须用 whether，不能用 if 或 that。"
+      ],
+      "comparison_table": {
+        "headers": [
+          "对比维度",
+          "同位语从句",
+          "定语从句（限制性）"
+        ],
+        "rows": [
+          [
+            "先行词特征",
+            "特定抽象名词（fact / belief / notion / claim 等）",
+            "任何具体或抽象名词、代词"
+          ],
+          [
+            "语义关系",
+            "名词 = 从句（解释具体内容是什么）",
+            "从句修饰/限定名词的特征"
+          ],
+          [
+            "that 的成分与省略",
+            "不作任何成分，通常不可省略，不可换成 which",
+            "在从句中作主语/宾语/表语；作宾语时可省略；指物可换 which"
+          ],
+          [
+            "从句本身完整性",
+            "必须结构完整（不缺主宾表）",
+            "关系词填回后才完整（缺主宾表等）"
+          ],
+          [
+            "试金石例句",
+            "The claim [that fees will drop] is false.（claim 的内容是“费用将下降”）",
+            "The claim [that he made] is false.（made 缺宾语，claim 作宾语）"
+          ]
+        ]
+      },
+      "mnemonic": "抽象名词后跟 that，缺成分是定从，完整句是同位从；名词等于那句话，which 不能来顶替。",
+      "mini_exercises": [
+        {
+          "prompt": "判断划线/括号部分是同位语从句还是定语从句：1) The view (that regulation stifles growth) is widely debated. 2) The view (that the senator expressed) is widely debated.",
+          "answer": "1) 同位语从句；2) 定语从句。",
+          "explanation": "1) 中 regulation stifles growth 结构完整，解释 view 的具体内容；2) 中 expressed 缺少宾语，that 指代 view 在从句中作宾语，故为定语从句。"
+        },
+        {
+          "prompt": "改错：Many scholars reject the assumption which technology automatically guarantees fairness.",
+          "answer": "Many scholars reject the assumption that technology automatically guarantees fairness.",
+          "explanation": "从句完整说明 assumption 的内容，为同位语从句，引导词不能用 which，只能用 that。"
+        },
+        {
+          "prompt": "找出下列分隔句中 that 从句修饰的名词：The likelihood has steadily risen that coastal cities will face heavier floods.",
+          "answer": "that 从句为 The likelihood 的同位语从句。",
+          "explanation": "谓语 has steadily risen 插入其间避免主语过长，还原后为 The likelihood that coastal cities will face heavier floods has steadily risen."
+        }
+      ],
+      "summary_tip": "阅读中见到 fact / idea / notion / claim / possibility 等抽象词后面（或谓语后）出现 that + 完整句时，立即用“……这一事实/观点/假设，即……”顺畅切入理解。",
+      "added_in_batch": null
+    },
+    {
+      "id": "nominal_clauses_subject_object",
+      "title": "主语从句与宾语从句（及表语从句）",
+      "category": "从句",
+      "formula": "连接词（that / whether / what / who / how / why / whatever） + 从句 → 作主语 / 宾语 / 表语",
+      "core_rules": [
+        "【三大类连接词按“是否缺成分 + 词义”选择】① 从属连词 that（不缺成分、无词义，仅宾从单个时常可省，主从/表从/并列第二宾从不可省）；② whether/if（不缺成分、意为“是否”；主从句首、表从、介词后、接 or not 时只能用 whether）；③ 连接代词/副词 what/who/which/how/why/when/where（缺成分或含特定疑问义，如 what = the thing that）。",
+        "【主语从句谓语单复数与语序】单个主语从句作主语时，主句谓语通常用单数（What matters is...）；但若 what 从句作主语而表语是复数，系动词也可用复数（What we need are reliable tools.）。所有名词性从句一律用陈述语序（❌ Why did he leave is unclear. → ✅ Why he left is unclear.）。",
+        "【宾语从句双宾并列陷阱】动词后若出现两个并列 that 宾语从句，第一个 that 可省，第二个 that 绝对不能省，否则读者会误以为后面的句子是独立新分句：✅ Experts argue (that) prices will cool and that wages will stabilize.",
+        "【what vs that 黄金判定】看从句本身是否缺主语、宾语或表语：缺成分且指物/内容用 what；结构完整不缺成分用 that。✅ What the chart reveals is clear.（reveals 缺宾语）vs ✅ That the chart shows a decline is clear.（shows 有宾语 a decline）。"
+      ],
+      "pitfalls": [
+        "在主语从句或表语从句中误删 that，或者在句首主语从句中误用 if 替代 whether（❌ If the plan works remains uncertain.）。",
+        "误用疑问句倒装语序写宾语/主语从句（如 ❌ Do you know where does the trend come from?）。",
+        "把 whoever / whatever / whichever（引导名词性从句，意为“无论谁/什么”）与 no matter who/what（只能引导让步状语从句，不能作主宾语）混用：✅ Whoever breaks the rule will be fined. ❌ No matter who breaks the rule will be fined."
+      ],
+      "comparison_table": {
+        "headers": [
+          "易混引导词",
+          "从句是否缺成分",
+          "核心使用限制",
+          "对比示例"
+        ],
+        "rows": [
+          [
+            "that",
+            "不缺成分",
+            "主从/表从/第二个并列宾从不可省略",
+            "That costs rose is beyond dispute."
+          ],
+          [
+            "what",
+            "缺主语 / 宾语 / 表语",
+            "等价于 the thing(s) that，不可再接先行词",
+            "What drives growth is innovation."
+          ],
+          [
+            "whether vs if",
+            "不缺成分",
+            "主从句首、表从、介词后、紧接 or not 仅用 whether",
+            "Whether it succeeds depends on execution."
+          ],
+          [
+            "whoever vs no matter who",
+            "缺主语 / 宾语",
+            "主语/宾语从句只能用 whoever，状从两者皆可",
+            "Whoever signs up gets access."
+          ]
+        ]
+      },
+      "mnemonic": "名词从句陈述序，缺啥补 what 全用 that；句首介后选 whether，双宾第二 that 必留。",
+      "mini_exercises": [
+        {
+          "prompt": "选词填空（that / what）：______ distinguishes resilient economies is ______ they adapt swiftly to external shocks.",
+          "answer": "What；that",
+          "explanation": "第一空所在主语从句缺主语（distinguishes 的主语），故填 What；第二空所在表语从句成分完整（主谓宾齐全），故填 that 且不可省。"
+        },
+        {
+          "prompt": "改错：If the measure can curb inflation remains to be seen.",
+          "answer": "Whether the measure can curb inflation remains to be seen.",
+          "explanation": "if 不能引导位于句首的主语从句，表示“是否”必须改用 whether。"
+        },
+        {
+          "prompt": "判断正误并说明理由：The report concluded the market would rebound and consumer confidence would improve.",
+          "answer": "应补出第二个 that：The report concluded (that) the market would rebound and that consumer confidence would improve.",
+          "explanation": "并列两个宾语从句时，第二个 that 必须保留，以明确后者仍受 concluded 支配，防止歧义。"
+        }
+      ],
+      "summary_tip": "长难句开头出现 What / Whether / That 时，不要急着把里面的动词当主句谓语；一直往后扫到从句外的第二个谓语动词（常为 is / means / remains），那里才是整句的主干心脏。",
+      "added_in_batch": null
+    },
+    {
+      "id": "adverbial_clause_concession_condition",
+      "title": "让步与条件状语从句",
+      "category": "从句",
+      "formula": "让步：although/though/while/even if/as(倒装)/no matter wh- + 从句, 主句；条件：if/unless/as long as/provided that/in case + 从句, 主句",
+      "core_rules": [
+        "【as / though 让步倒装】as 引导让步状语从句必须部分倒装（形容词/副词/无冠词单数名词/动词原形 + as + 主语 + 谓语）：✅ Child as he is, he argues logically.（单数可数名词提前不加 a/an）✅ Try as they might, they failed to reach consensus.（though 可倒装也可不倒装；although 绝不能倒装）。",
+        "【while 的高频让步义】while 放句首常译为“虽然、尽管”（= although），放句中常表对比“而、然而”；切勿一律译成“当……时”：✅ While the theory is elegant, its evidence remains thin.",
+        "【英语禁用成对关联词】although / though 不能与 but 连用（但可与 yet / still 连用）；because 不能与 so 连用。✅ Although costs surged, (yet) sales remained firm. ❌ Although costs surged, but sales remained firm.",
+        "【条件连词精准语义与主将从现】unless = if ... not（除非）；as long as / so long as / provided (that) / providing (that)（只要，前提是）；in case（以防，万一，表预防）；given (that)（考虑到）；条件状从通常用一般现在时表将来：✅ Unless funding improves, the clinic will close next month."
+      ],
+      "pitfalls": [
+        "看到句首 as 就只会译“因为/当……时”，遇到“形容词/名词 + as + 主语 + 动词”结构完全看不懂让步含义（如 Difficult as the task is, ...）。",
+        "把 while 句首的让步逻辑错读成时间先后，导致阅读理解主旨题或作者态度题把让步句（非作者立场）误认为核心观点（作者核心观点在主句）。",
+        "混淆 in case（以防/万一）与 in case of（接名词短语，万一发生）以及 in that case（副词短语，既然那样）。",
+        "把“whether ... or ...”（无论……还是……，引导让步状从）误当成宾语从句中的“是否”。"
+      ],
+      "comparison_table": {
+        "headers": [
+          "连词 / 结构",
+          "逻辑功能",
+          "语序 / 语法限制",
+          "考研阅读信号"
+        ],
+        "rows": [
+          [
+            "although / though / while(句首)",
+            "让步（虽然……）",
+            "不可与 but 连用；可配 yet/still",
+            "从句多为次要信息或反方观点，主句才是作者重心"
+          ],
+          [
+            "adj./adv./n.(无冠词) + as + 主 + 谓",
+            "让步倒装（尽管……）",
+            "as 必须倒装，单数可数名词前去 a/an",
+            "强烈转折铺垫，常见于论证开头或段间过渡"
+          ],
+          [
+            "unless / provided that / as long as",
+            "条件（除非 / 只要 / 倘若）",
+            "主将从现，unless 自带否定勿重复用 not",
+            "限定结论成立的边界条件，细节题高频设坑"
+          ],
+          [
+            "even if vs even though",
+            "让步（即使 / 尽管）",
+            "even if 偏假设，even though 偏既成事实",
+            "区分作者是在做假设推理还是承认现实"
+          ]
+        ]
+      },
+      "mnemonic": "虽不配 but 却可 yet，while 句首多“尽管”；as 让步抢前面，单数名词脱冠帽；主句才是真立场。",
+      "mini_exercises": [
+        {
+          "prompt": "改写为 as 引导的让步倒装句：Although he is a novice, he identified the flaw immediately.",
+          "answer": "Novice as he is, he identified the flaw immediately.",
+          "explanation": "as 让步倒装把表语名词提前时，单数可数名词前必须去掉不定冠词 a/an，不能写成 A novice as he is。"
+        },
+        {
+          "prompt": "翻译并指出作者观点重心所在：While short-term subsidies relieve pressure on consumers, they rarely solve the underlying shortage of supply.",
+          "answer": "译文：虽然短期补贴能缓解消费者的压力，但它们很少能解决底层的供给短缺问题。重心在主句（subsidies rarely solve supply shortage）。",
+          "explanation": "句首 while 引出让步信息（承认短期积极面），真正的作者评价落在主句的否定性判断上。"
+        },
+        {
+          "prompt": "选词填空（unless / as long as / in case）：The team archived raw copies ______ the primary server fails during peak traffic.",
+          "answer": "in case",
+          "explanation": "存档备份的目的在于“以防、万一”主服务器崩溃，表预防含义用 in case；unless 表“除非”，as long as 表“只要”，均不合逻辑。"
+        }
+      ],
+      "summary_tip": "阅读中见到 although / though / while / even though / adj.+as 引出的让步状语从句，要立刻把注意力压向逗号后的主句——让步往往只是先礼后兵，主句才是考点重心。",
+      "added_in_batch": null
+    },
+    {
+      "id": "participle_adverbial",
+      "title": "分词作状语（逻辑主语与语态）",
+      "category": "非谓语",
+      "formula": "V-ing / V-ed / Having done / Having been done, + 主句主语 + 主句谓语（逻辑主语 = 主句主语）",
+      "core_rules": [
+        "【逻辑主语一致性铁律】分词短语作状语时，其逻辑主语必须与主句主语保持严格一致；否则构成悬垂分词错误：✅ Examining the records, analysts spotted an error.（analysts 执行 examine）❌ Examining the records, an error was spotted.",
+        "【主动 vs 被动选择】逻辑主语与分词动作是主动关系用 doing / having done；被动关系用 done / having been done：✅ Driven by curiosity, researchers tested the hypothesis.（researchers 被驱动）✅ Facing steep debts, the agency cut staff.（the agency 主动面对）。",
+        "【时间先后选择】若分词动作明确“先于”主句谓语完成，用完成式 having done（主动）/ having been done（被动）；同时发生或紧接着发生用一般式 doing / done：✅ Having verified the sample, the lab published its findings.（先核验，后发表）。",
+        "【句尾 doing 作结果/伴随】主句后跟逗号 + doing 常表顺理成章的自然结果（“从而导致……”）或伴随动作（“同时……”）：✅ The policy lowered barriers, sparking fierce competition.；表“出乎意料的结果”则常用 only to do。"
+      ],
+      "pitfalls": [
+        "只背“V-ed 表完成被动”而忽视情感/状态类过去分词（如 absorbed in / faced with / seated / equipped with / engaged in）作状语时其实等同于系表状态省略 be，译成主动中文即可。",
+        "写作时写出逻辑主语不一致的悬垂分词（如 ❌ Seeing from the top, the city looks vast. → 应为 Seen from the top, the city looks vast.）。",
+        "把句尾逗号后的 doing 误翻译成修饰前面最近名词的定语，忽略它常修饰前面整件事或表示主句动作的自然结果/伴随。",
+        "混淆“连词 + 分词”（如 Although exhausted, ... / When asked, ...）与普通分词状语：加连词能让逻辑关系更明确。"
+      ],
+      "comparison_table": {
+        "headers": [
+          "分词形式",
+          "语态关系（相对主句主语）",
+          "时间关系（相对主句谓语）",
+          "典型例句"
+        ],
+        "rows": [
+          [
+            "doing",
+            "主动",
+            "同时发生、紧随或表自然结果",
+            "Entering the market, the startup undercut incumbents."
+          ],
+          [
+            "done",
+            "被动（或既成状态）",
+            "被动发生或动作已完成",
+            "Viewed objectively, the outcome is modest."
+          ],
+          [
+            "having done",
+            "主动",
+            "明确先于主句谓语完成",
+            "Having analyzed three cohorts, she revised the model."
+          ],
+          [
+            "having been done",
+            "被动",
+            "明确先于主句谓语且被动完成",
+            "Having been warned twice, the firm halted exports."
+          ],
+          [
+            "only to do（对比项）",
+            "主动（不定式）",
+            "后发生，表出乎意料的坏结果",
+            "They cut prices, only to lose profit margins."
+          ]
+        ]
+      },
+      "mnemonic": "分词状语找主语，主句主语必一致；主动 ing 被动 ed，明显先做加 having。",
+      "mini_exercises": [
+        {
+          "prompt": "改错并说明理由：Reading the proposal carefully, several flaws became obvious.",
+          "answer": "Reading the proposal carefully, we/analysts noticed several flaws.（或：When the proposal was read carefully, several flaws became obvious.）",
+          "explanation": "原句主句主语是 several flaws，flaws 不可能执行 reading 动作，属典型悬垂分词错误。"
+        },
+        {
+          "prompt": "用括号内动词正确形式填空：______ (publish) in 2018, the study was cited widely, ______ (prompt) fresh inquiries into urban heat.",
+          "answer": "Published；prompting",
+          "explanation": "study 与 publish 为被动关系且动作在被引用之前，用过去分词 Published；后半句逗号接主动自然结果，用现在分词 prompting。"
+        },
+        {
+          "prompt": "选择合适形式（Finishing / Having finished）：______ the preliminary audit, the panel moved directly to policy recommendations.",
+          "answer": "Having finished",
+          "explanation": "“完成初步审计”明显先于“进入政策建议”，且为主动关系，完成式 Having finished 更精准体现先后顺序。"
+        }
+      ],
+      "summary_tip": "长难句开头出现 V-ing / V-ed 且后有逗号时，直接跳过修饰语先锁住逗号后的主句主语，再判断它是“主动做 / 被动被做”，可瞬间理清因果、时间或让步关系。",
+      "added_in_batch": null
+    },
+    {
+      "id": "participle_attribute",
+      "title": "分词作定语（与定语从句转换）",
+      "category": "非谓语",
+      "formula": "前置：doing/done + N；后置：N + doing（主动/进行）/ done（被动/完成）/ being done（正在被动）",
+      "core_rules": [
+        "【前置 vs 后置位置】单个分词通常放名词前（a rising trend / a revised draft）；一旦分词带有宾语、介词短语或副词修饰成分变成“分词短语”，则必须后置修饰名词：✅ policies aimed at curbing debt ✅ consumers seeking cheaper alternatives。",
+        "【三种核心后置分词与定从转换】① N + doing = N + that/which + 主动动词（表主动/习惯/进行）：factors contributing to turnover（= factors that contribute to turnover）；② N + done = N + that/which + be done（表被动/完成）：resources allocated to education（= resources that are allocated...）；③ N + being done = N + that/which + is/are being done（表此刻正在被……）：the bridge being repaired（正在修的桥）。",
+        "【to be done 表将来被动】若表示尚未发生、即将被实施的动作，用不定式被动 to be done 而非 being done 或 done：✅ the reform to be enacted next year（明年将实施的改革）。",
+        "【区分 V-ed 后置定语与句子的谓语动词】考研阅读极易误判：先看句中是否已有一个完整时态谓语或助动词，再结合及物动词后面有没有宾语、前面有没有 by/in/to 等介词。✅ The data collected by the team support the claim.（collected 是后置定语，真谓语是 support）。"
+      ],
+      "pitfalls": [
+        "把后置过去分词定语（如 The bill proposed last spring died in committee.）误当成句子主谓结构，看到后面又冒出动词 died 时彻底读崩。",
+        "混淆“N + doing / being done / done / to be done”四种时间与语态组合（尤其 being done 与 to be done）。",
+        "对不及物动词误用 done 作被动定语（如发展中国家是 developing countries，发达国家才是 developed countries，此处 done 表已完成而非被动）。"
+      ],
+      "comparison_table": {
+        "headers": [
+          "后置修饰形式",
+          "等价定语从句",
+          "语态 / 时间",
+          "例句对比"
+        ],
+        "rows": [
+          [
+            "N + doing",
+            "N + that/which + V（主动）",
+            "主动 / 进行 / 一般属性",
+            "the trend shaping global trade"
+          ],
+          [
+            "N + done",
+            "N + that/which + be done",
+            "被动 / 已完成",
+            "the standards set by the agency"
+          ],
+          [
+            "N + being done",
+            "N + that/which + is/are being done",
+            "正在被……",
+            "the bill being debated today"
+          ],
+          [
+            "N + to be done",
+            "N + that/which + will be done",
+            "将来将被……",
+            "the site to be inspected tomorrow"
+          ]
+        ]
+      },
+      "mnemonic": "短前长后修饰名，主动 ing 被动 ed；正在被做 being done，将要被做 to be done；先找真谓别看花。",
+      "mini_exercises": [
+        {
+          "prompt": "找出下列句子中的后置分词定语及真正的主句谓语：The measures designed to curb emissions and outlined in the draft have drawn mixed reactions.",
+          "answer": "后置分词定语有两个：designed to curb emissions 和 outlined in the draft（由 and 并列，均修饰 The measures）；主句真正谓语是 have drawn。",
+          "explanation": "measures 后由 and 并列挂了两个过去分词短语做后置定语，跳过它们直接接主句谓语 have drawn，主干是 The measures have drawn mixed reactions。"
+        },
+        {
+          "prompt": "选词填空（discussed / being discussed / to be discussed）：The proposal ______ in Parliament right now could alter tax credits.",
+          "answer": "being discussed",
+          "explanation": "right now 提示动作正在进行，proposal 与 discuss 为被动关系，故用正在被动的 being discussed。"
+        },
+        {
+          "prompt": "将括号部分改为等价定语从句：Scholars relying on small samples risk overgeneralizing results.",
+          "answer": "Scholars who/that rely on small samples risk overgeneralizing results.",
+          "explanation": "relying on small samples 为主动后置分词短语，还原为定语从句时补出关系代词 who/that 和谓语动词 rely。"
+        }
+      ],
+      "summary_tip": "遇到“名词 + 动词过去式/ed 形态 + 介词/时间词 + 另一个动词”时，优先怀疑第一个 ed 词是后置被动定语，把它括起来后第二个动词才是整句真正的谓语。",
+      "added_in_batch": null
+    },
+    {
+      "id": "absolute_construction",
+      "title": "独立主格结构（含 with 复合结构）",
+      "category": "非谓语",
+      "formula": "(with / without) + 名词/代词（独立逻辑主语） + doing / done / to do / adj. / adv. / 介词短语",
+      "core_rules": [
+        "【与普通分词状语的本质区别】独立主格自带一个“不同于主句主语”的名词或代词作为自己的逻辑主语，因此绝不是悬垂分词，也不构成完整句子（不能用连词，也不含时态谓语）：✅ Weather permitting, the survey will resume tomorrow.（Weather 与 the survey 不同）。",
+        "【with / without 复合结构（考研高频）】结构为 with/without + 宾语 + 宾补（doing 主动进行 / done 被动完成 / to do 将要发生 / 形容词 / 介词短语）：✅ With budgets tightening, museums rely more on donors. ✅ With the issue resolved, talks moved forward. ✅ With three deadlines to meet, staff worked late.",
+        "【宾补形式判定只看独立名词与动作的关系】只分析“独立名词 ↔ 非谓语”是主动还是被动、已发生还是将来，完全不管主句主语是谁：✅ The meeting adjourned, many questions remaining unanswered.（questions 主动 remain，而 remain 后面 unanswered 为表语）。",
+        "【译法灵活性】根据上下文逻辑将独立主格或 with 复合结构灵活译为伴随（“随着……”）、原因（“由于……”）、条件（“如果……”）或时间（“在……之后”），不必生硬直译“带着……”。"
+      ],
+      "pitfalls": [
+        "在无连词的情况下，把独立主格误写成完整主谓宾分句（如 ❌ Weather permits, we will start. 或 ❌ With costs rose, profits shrank.），导致逗号拼接错误或介词后接完整句。",
+        "忽视 with 结构里动词的非谓语形态误用（如 ❌ with the task finishing 当 task 与 finish 其实是被动关系，应为 finished）。",
+        "见到句尾逗号 + 名词 + 分词（如 ... a fragile balance, one side pushing while the other resists）时误判为同位语或定语，未能识别出补充说明状态的独立主格。"
+      ],
+      "comparison_table": {
+        "headers": [
+          "结构",
+          "逻辑主语",
+          "是否含时态谓语",
+          "例句"
+        ],
+        "rows": [
+          [
+            "普通分词状语",
+            "与主句主语相同",
+            "否",
+            "Facing budget cuts, the lab reduced hires."
+          ],
+          [
+            "无 with 独立主格",
+            "自带独立名词/代词（异于主句）",
+            "否",
+            "Funding exhausted, the project stalled."
+          ],
+          [
+            "with 复合结构",
+            "with 后的宾语（常异于主句）",
+            "否",
+            "With funding exhausted, the project stalled."
+          ],
+          [
+            "正常状语从句（对比）",
+            "自有主语",
+            "是（有连词 + 时态动词）",
+            "Because funding was exhausted, the project stalled."
+          ]
+        ]
+      },
+      "mnemonic": "主语不同叫独立，with 引出更常见；无连词就无谓语，主 ing 被 ed 将 to do。",
+      "mini_exercises": [
+        {
+          "prompt": "用括号内动词正确形式填空：With more households ______ (adopt) solar panels, peak demand is shifting, with several utilities ______ (force) to rethink pricing.",
+          "answer": "adopting；forced",
+          "explanation": "households 主动 adopt，用现在分词 adopting；utilities 与 force 为被动关系（电力公司被迫重新考虑定价），用过去分词 forced。"
+        },
+        {
+          "prompt": "改错：With consumer spending declined sharply, retailers slashed inventories.",
+          "answer": "With consumer spending declining sharply, retailers slashed inventories.（或改用从句：Because consumer spending declined sharply, ...）",
+          "explanation": "with 是介词，后面不能接含时态谓语 declined 的完整句子；应把动词改为非谓语 declining。"
+        },
+        {
+          "prompt": "说明逻辑关系并翻译：The pilot ended, its core hypotheses largely validated by independent reviewers.",
+          "answer": "逗号后为独立主格结构，补充说明试点结束时的结果状态。译文：试点结束了，其核心假设在很大程度上得到了独立评审人员的验证。",
+          "explanation": "its core hypotheses 与主句主语 The pilot 不同，与 validate 为被动关系，构成“名词 + done”独立主格。"
+        }
+      ],
+      "summary_tip": "阅读中见到“With + 名词 + doing/done/to do”或句首/句尾“名词 + 分词（无连词）”，按上下文迅速还原为“随着 / 由于 / 如果……”引导的伴随或背景分句。",
+      "added_in_batch": null
+    },
+    {
+      "id": "infinitive_purpose_result_adj",
+      "title": "不定式作目的 / 结果 / 修饰形容词",
+      "category": "非谓语",
+      "formula": "目的：(in order/so as) to do；结果：too ... to / enough to / only to do；形容词后：adj. + to do",
+      "core_rules": [
+        "【目的状语】句首或谓语后的 to do / in order to do / so as to do 常表目的（“为了……”）；注意 so as to do 不能置于句首：✅ To curb speculation, regulators raised margin requirements. ✅ In order to ensure accuracy, samples were double-checked.",
+        "【结果状语与意外转折】① too ... to ...（太……而不能……）；② adj./adv. + enough to do（足够……以至于……）；③ only to do（意料之外的遗憾/反转结果，区别于 doing 自然结果）：✅ The team chased speed, only to overlook a fatal bug.",
+        "【“形容词 + to do”主动表被动（考研高频）】在 easy / difficult / hard / tough / impossible / safe / pleasant / fit 等描述事物性质的形容词后，若主语是该不定式动作的承受者，通常用主动形式表被动意义（不要加宾语 it）：✅ This regulation is difficult to enforce.（❌ ...difficult to enforce it. ❌ ...difficult to be enforced.）。",
+        "【名词 + to do 后置修饰】常修饰抽象名词（ability / tendency / attempt / effort / refusal / incentive / opportunity to do）或序数词/最高级后的名词（the first scholar to propose...）。"
+      ],
+      "pitfalls": [
+        "把句尾 only to do 顺读成目的“只是为了……”，漏掉了出乎意料的“结果却……”转折语义（阅读情感题与因果题高频陷阱）。",
+        "在“be + adj. + to do”句型中画蛇添足地在末尾加上代词 it（如 ❌ The policy is hard to predict it.）。",
+        "忽视“too ready/eager/glad/willing + to do”是肯定增强含义（“太乐意/非常渴望……”），并非“太……而不能”否定含义。"
+      ],
+      "comparison_table": {
+        "headers": [
+          "不定式结构",
+          "语义功能",
+          "语态 / 否定注意点",
+          "例句"
+        ],
+        "rows": [
+          [
+            "to do / in order to do",
+            "目的（为了……）",
+            "in order to 可放句首，so as to 不可",
+            "To boost output, firms upgraded plants."
+          ],
+          [
+            "only to do",
+            "意外结果（结果却……）",
+            "多含失望/反转意味，非目的",
+            "He rushed to the station, only to miss the train."
+          ],
+          [
+            "too + adj. + to do",
+            "否定结果（太……而不能）",
+            "例外：too eager/willing/glad to do 表“非常乐意”",
+            "The sample is too small to generalize."
+          ],
+          [
+            "S + be + easy/hard/safe + to do",
+            "性质评判（做……很……）",
+            "主动形式表被动，末尾勿加重复宾语",
+            "Complex incentives are hard to design."
+          ]
+        ]
+      },
+      "mnemonic": "目的 to do “为了”，only to do “结果却”；easy/hard 后面接，主动表被不加 it。",
+      "mini_exercises": [
+        {
+          "prompt": "判断下列句中 only to find 的语义并翻译：Investors poured billions into the venture, only to find its core patent unenforceable.",
+          "answer": "表出乎意料的负面结果（“结果却发现”），并非目的。译文：投资者向该企业投入了数十亿美元，结果却发现其核心专利无法强制执行。",
+          "explanation": "逗号后 only to do 表示与主句预期相反的意外结果，绝不能译作“只是为了发现”。"
+        },
+        {
+          "prompt": "改错：Long-term climate effects are notoriously difficult to quantify them accurately.",
+          "answer": "Long-term climate effects are notoriously difficult to quantify accurately.",
+          "explanation": "difficult to do 属于“形容词 + 不定式”主动表被动结构，逻辑宾语就是主语 Long-term climate effects，末尾不能再重复加 them。"
+        },
+        {
+          "prompt": "判断下列句子是否表否定含义：The director was only too glad to endorse the revised timeline.",
+          "answer": "不表否定，而是强烈肯定含义（“非常乐意/再高兴不过”）。",
+          "explanation": "only too / all too + 情感形容词（glad/willing/eager/happy）+ to do 是常见固定肯定用法，表示“极其……”而非“太……而不能”。"
+        }
+      ],
+      "summary_tip": "阅读时遇到句尾逗号后接 only to do 立刻警觉“预期落空/局势反转”；遇到 difficult/easy/impossible + to do 时直接把主语读成该动作的宾语（“……很难被……”）。",
+      "added_in_batch": null
+    },
+    {
+      "id": "subjunctive_if_mixed",
+      "title": "if 非真实条件句与错综时间虚拟",
+      "category": "虚拟与情态",
+      "formula": "与现在相反：did/were → would/could/might do；与过去相反：had done → would/could/might have done；错综时间：两边各按自身时间配公式",
+      "core_rules": [
+        "【三大基础时间对应】① 与现在事实相反：从句 did/were，主句 would/could/should/might + do；② 与过去事实相反：从句 had done，主句 would/could/should/might + have done；③ 与将来事实相反（极少发生）：从句 did / were to do / should do，主句 would/could/should/might + do。",
+        "【错综时间条件句（混合虚拟）】若从句和主句各有不同时间标志（如从句指过去、主句指现在），各自独立套用对应时间公式：✅ If the city had invested earlier (过去), residents would face fewer outages today (现在).",
+        "【含蓄虚拟条件词】阅读中常不用 if，而用 without / but for（要不是）/ otherwise（否则）/ or（否则）暗含虚拟假设：✅ Without rigorous peer review, flawed claims would dominate journals. ✅ But for the intervention, the bank would have collapsed.",
+        "【真实条件 vs 虚拟条件的语义判断】虚拟语气传达的核心是“现实恰恰相反”或“事实并非如此”——If it had rained, the launch would have been delayed 隐含事实是“当时没下雨，发射也没推迟”。"
+      ],
+      "pitfalls": [
+        "在虚拟条件句的 if 从句里误加 would（❌ If I would have known earlier, ... → ✅ If I had known earlier, ...；注：could 表假设能力“要是我能够……”时可出现在虚拟 if 从句中，如 If I could fly, ... / If he could have attended, ...）。",
+        "忽视错综时间标志（yesterday / earlier vs now / today），把过去和现在的时间强行套进同一组公式。",
+        "忽略 without / but for / otherwise 引发的虚拟含义，把“would have done”（本会……但实际没……）错读成过去真实发生的事实，直接做反推理题。"
+      ],
+      "comparison_table": {
+        "headers": [
+          "假设时间",
+          "if 从句谓语",
+          "主句谓语",
+          "隐含真实事实"
+        ],
+        "rows": [
+          [
+            "与现在相反",
+            "did / were",
+            "would/could/might + do",
+            "现在并非如此"
+          ],
+          [
+            "与过去相反",
+            "had done",
+            "would/could/might + have done",
+            "过去并未发生（或已经发生）"
+          ],
+          [
+            "与将来相反",
+            "did / were to do / should do",
+            "would/could/might + do",
+            "将来极不大可能发生"
+          ],
+          [
+            "错综时间（例：过→现）",
+            "had done（过去词）",
+            "would/could/might + do（现在词）",
+            "过去没那样做，导致现在结果不同"
+          ]
+        ]
+      },
+      "mnemonic": "现 did 配 would do，过 had done 配 have done；错综各看各时间，but for/otherwise 暗藏虚拟。",
+      "mini_exercises": [
+        {
+          "prompt": "用括号内动词正确形式填空：If policymakers ______ (heed) early warnings in 2015, the debt burden ______ (be) far lighter today.",
+          "answer": "had heeded；would be（或 could/might be）",
+          "explanation": "从句时间状语 in 2015 表与过去事实相反用 had heeded；主句时间状语 today 表与现在事实相反用 would be，属于典型错综时间虚拟。"
+        },
+        {
+          "prompt": "推断句子隐含的真实事实：But for emergency liquidity, the regional lender would have gone bankrupt last quarter.",
+          "answer": "上季度提供了紧急流动性救助，且该地区银行最终没有破产。",
+          "explanation": "But for（要不是）构成含蓄虚拟，主句 would have done 暗示相反结果——事实上救助发生且避免了破产。"
+        },
+        {
+          "prompt": "改错：If the firm would have tested the prototype longer, the recall could have been avoided.",
+          "answer": "If the firm had tested the prototype longer, the recall could have been avoided.",
+          "explanation": "非真实条件句中与过去相反的 if 从句必须使用过去完成时 had done，不能使用 would have done。"
+        }
+      ],
+      "summary_tip": "阅读中一看到 would have done / could have done / had ... been / without / but for，立刻在脑中标出“现实与字面相反”，防止被事实细节题绕反。",
+      "added_in_batch": null
+    },
+    {
+      "id": "subjunctive_wish_should",
+      "title": "wish 与 (should) do 建议/命令虚拟",
+      "category": "虚拟与情态",
+      "formula": "wish/if only + 退一步时态；suggest/insist/require/demand + (that) S + (should) do；It is essential/vital + that S + (should) do",
+      "core_rules": [
+        "【“建议/命令/要求”类一坚持二命令三建议四要求】insist / order, command / advise, suggest, propose, recommend / demand, request, require, urge 及其对应名词/形容词（essential, vital, imperative, crucial, urgent, necessary），其后 that 从句用“(should) + 动词原形”，且 should 常省略（注意被动形式为 (should) be done）。",
+        "【“暗示/坚持说”陈述语气例外】当 suggest 意为“表明、暗示”（主语常为数据/事实/研究）或 insist 意为“坚持认为某事实为真”时，绝不用虚拟语气，正常按时态用陈述语气：✅ Evidence suggests that sleep boosts memory.（事实表明，不用 boost）。",
+        "【wish / if only / would rather / as if 时态退一格】wish 后从句：与现在相反用 did/were，与过去相反用 had done，表将来愿望用 would/could + do；would rather + 从句：现在/将来用 did/were，过去用 had done；It is (high/about) time that + 主语 + did/should do（should 不可省）。",
+        "【as if / as though】表示不符合事实的比喻用虚拟（did/were 或 had done）；表示很可能为真实情况则用陈述语气。"
+      ],
+      "pitfalls": [
+        "在“The survey suggests that X improves...”中误把 suggest 当“建议”，强行选动词原形 improve。",
+        "见到名词性变形（a demand that... / a proposal that... / the requirement that...）后面仍按第三人称单数加 -s（如 ❌ the requirement that the firm submits... → ✅ ...submit...）。",
+        "在 It is high time that ... 结构中漏掉过去时或错误省略 should（❌ It is high time that we act. → ✅ ...we acted / should act.）。"
+      ],
+      "comparison_table": {
+        "headers": [
+          "触发词 / 句型",
+          "虚拟语气规则",
+          "陈述语气例外 / 辨析"
+        ],
+        "rows": [
+          [
+            "suggest / propose / recommend",
+            "表“建议”：+ (should) do（可省 should）",
+            "表“表明/暗示”（The data suggest...）用陈述语气"
+          ],
+          [
+            "insist / demand / require / vital",
+            "表“坚持要求/必要”：+ (should) do / be done",
+            "insist 表“坚持说某事实”用陈述语气"
+          ],
+          [
+            "wish / if only / would rather",
+            "现：did/were；过：had done；将（wish）：would/could do",
+            "无陈述例外，固定表达遗憾或愿望"
+          ],
+          [
+            "It is (high) time (that) ...",
+            "did 或 should do（此处 should 不可省）",
+            "后接不定式时为 It is time (for sb) to do"
+          ]
+        ]
+      },
+      "mnemonic": "建议命令坚持要，should 可省用原形；suggest“表明”不虚拟，wish 退格 high time 过。",
+      "mini_exercises": [
+        {
+          "prompt": "用括号内动词正确形式填空（解释差异）：1) The data suggest that early reading ______ (strengthen) vocabulary. 2) The committee suggested that the budget ______ (review) annually.",
+          "answer": "1) strengthens（陈述语气）；2) (should) be reviewed（虚拟语气被动）。",
+          "explanation": "1) 中 suggest 意为“表明”，陈述客观研究发现；2) 中 suggest 意为“建议”，且 budget 与 review 为被动，须用 (should) be reviewed。"
+        },
+        {
+          "prompt": "改错：It is imperative that every applicant submits original transcripts prior to review.",
+          "answer": "It is imperative that every applicant (should) submit original transcripts prior to review.",
+          "explanation": "It is imperative that ... 属必要性虚拟句型，从句动词须用原形 submit（或 should submit），不可加第三人称单数 -s。"
+        },
+        {
+          "prompt": "用 wish 的虚拟规则填空：The firm now wishes it ______ (diversify) its supply chain before the disruption occurred.",
+          "answer": "had diversified",
+          "explanation": "“在中断发生前”指向过去，表达对过去未做之事的懊悔，wish 从句须退格用过去完成时 had diversified。"
+        }
+      ],
+      "summary_tip": "阅读中见到“The evidence suggests that...”读作客观“表明”，遇到“essential/vital/demand/require that S + 动词原形（或 be done）”读作强制性建议或规范要求。",
+      "added_in_batch": null
+    },
+    {
+      "id": "modal_have_done_hedging",
+      "title": "情态动词 + have done 与委婉表达（hedging）",
+      "category": "虚拟与情态",
+      "formula": "must / may / might / can't / could / should / needn't + have done；may / might / could / seem / appear / tend to",
+      "core_rules": [
+        "【对过去事实的推测】must have done（过去一定做了，只用于肯定句）；can't / couldn't have done（过去不可能做了，否定最强）；may / might / could have done（过去可能做了，主观推测语气较弱，考研阅读高频）。",
+        "【对过去行为的评价/遗憾】should / ought to have done（本该做却没做）；shouldn't have done（本不该做却做了）；could have done（① 反事实未实现能力：本来能够做到却未做；② 亦可表过去推测：当时也许……，与 may/might have done 相近，需结合语境区分）；needn't have done（本没必要做却还是做了，区别于 didn't need to do 过去没必要且通常没做）。",
+        "【学术阅读中的委婉表达（hedging，极其重要）】考研议论文与说明文作者常使用 may / might / could / can be / seem / appear / tend to / be likely to / arguably 来避免武断、体现科学审慎：✅ The gap may stem from unequal access.（客观审慎推测，并非毫无依据）。",
+        "【can be vs may be】can be 侧重“客观可能性/往往会”（说明文高频：Finding reliable talent can be difficult.）；may be 侧重“主观推测也许是”（He may be hesitant.）。且情态动词后不能直接接形容词，必须加 be（情态动词 + be + adj.）。"
+      ],
+      "pitfalls": [
+        "把“should have done”错译成“应该已经做了”（误作推测），忽视它最核心的遗憾批评义：“本应该做（但没做）”。",
+        "做阅读细节题或推断题时忽视作者句中的 may / might / tend to / likely（留余地），误选含有 must / always / completely / definitely 的绝对化干扰项（too_absolute）。",
+        "把 needn't have done（做了但其实没必要）与 didn't need to do（没必要，一般也没做）混为一谈。",
+        "写作时漏掉情态动词后面的 be 动词（如 ❌ It may inefficient. → ✅ It may be inefficient.）。"
+      ],
+      "comparison_table": {
+        "headers": [
+          "结构",
+          "功能类别",
+          "真实含义",
+          "例句"
+        ],
+        "rows": [
+          [
+            "must have done",
+            "过去肯定推测",
+            "当时一定……",
+            "The leak must have started before midnight."
+          ],
+          [
+            "can't / couldn't have done",
+            "过去否定推测",
+            "当时绝不可能……",
+            "She couldn't have signed the order alone."
+          ],
+          [
+            "may / might have done",
+            "过去弱推测",
+            "当时也许……",
+            "Early bias may have skewed the results."
+          ],
+          [
+            "should (not) have done",
+            "过去评价/责备",
+            "本（不）应该……（实际相反）",
+            "The agency should have audited the data sooner."
+          ],
+          [
+            "could have done",
+            "过去未实现能力 / 过去可能性推测",
+            "① 本来可以……（实际没……）；② 当时也许……（与 may/might have done 相近）",
+            "① Swift action could have halved the losses. ② A coding error could have skewed the results."
+          ],
+          [
+            "needn't have done",
+            "过去不必要动作",
+            "本没必要……（实际却做了）",
+            "We needn't have printed every appendix."
+          ]
+        ]
+      },
+      "mnemonic": "must/can't/may 表推测，should/could/needn't 责悔“本”；学术留余用 may/tend，选项绝对多是坑。",
+      "mini_exercises": [
+        {
+          "prompt": "对比语义差异：1) The team should have disclosed the conflict earlier. 2) The team may have disclosed the conflict earlier.",
+          "answer": "1) 含批评/遗憾：团队本应该更早披露冲突（但实际上没有）；2) 含不确定推测：团队也许已经更早披露了冲突。",
+          "explanation": "should have done 对过去应做未做之事表示评价，may have done 则表达对过去事实的谨慎推测。"
+        },
+        {
+          "prompt": "改错并说明理由：Hunting for reliable jobs on huge platforms may extremely inefficient.",
+          "answer": "Hunting for reliable jobs on huge platforms may be extremely inefficient.",
+          "explanation": "情态动词 may / can / must 后面不能直接接形容词 inefficient，必须补出系动词原形 be。"
+        },
+        {
+          "prompt": "阅读排错判断：原文称“Automation could reshape certain routine roles.”，选项称“Automation will inevitably eliminate all routine jobs.”为何错误？",
+          "answer": "选项犯了绝对化（too_absolute）与偷换情态的错误。",
+          "explanation": "原文用 hedging 情态词 could 和限定词 certain 表示“可能重塑某些岗位”，选项篡改为 will inevitably 与 all，语气强加了确定性和全称范围。"
+        }
+      ],
+      "summary_tip": "阅读中把 may / might / could / tend to / seem / appear 视作作者留余地的“安全气囊”，凡选项去掉这些限定并改成 must / always / never 时，极大概率是干扰项。",
+      "added_in_batch": null
+    },
+    {
+      "id": "cleft_sentence_it_is",
+      "title": "It is ... that/who 强调句",
+      "category": "特殊句型",
+      "formula": "It is / was + 被强调成分（主语/宾语/状语） + that / who + 句子其余部分",
+      "core_rules": [
+        "【黄金检验法——删除还原测试】判断是否为强调句，只需把“It is/was”和“that/who”同时删去：若剩下的词能拼成语法完整、语义通顺的独立句子，则是强调句；否则不是（多为形式主语 + 主语从句或定语从句）。",
+        "【不能强调谓语动词】强调句可强调主语、宾语、时间/地点/原因/方式状语，不能直接强调谓语动词；要强调谓语动词需用助动词 do / does / did（✅ He did warn the board.）。",
+        "【not ... until 强调句型】将“主句否定 + until 时间状语”放进强调句时，否定词 not 必须和 until 一起前移：✅ It was not until the audit closed that the flaw surfaced.（= The flaw did not surface until the audit closed.）。",
+        "【主谓一致与引导词限制】被强调成分指人时可用 who 或 that，指物或状语时只能用 that（❌ It was in 2020 when he resigned. → ✅ ...that he resigned.）；强调主语时，that/who 后的谓语单复数与被强调主语一致：✅ It is the managers who bear the blame."
+      ],
+      "pitfalls": [
+        "误把强调句中的时间/地点状语后面的连接词写成 when / where（正确一律用 that：It was during the recession that demand fell.）。",
+        "混淆“It is + adj./n. + that ...”（主语从句，删去 It is...that 后句子不完整，如 It is clear that...）和强调句（如 It is the policy that matters. 删去后为 The policy matters. ✔）。",
+        "在强调句中“It was not until ... that ...”后面错用部分倒装语序（❌ It was not until 2020 that did sales rebound. → ✅ ...that sales rebounded.）。"
+      ],
+      "comparison_table": {
+        "headers": [
+          "句型",
+          "It is/was 后成分",
+          "删去 It is/was 和 that 后",
+          "典型例句"
+        ],
+        "rows": [
+          [
+            "强调句（Cleft）",
+            "名词/代词/介词短语/状从（不能是孤立 adj.）",
+            "剩余部分可构成完整句子 ✅",
+            "It was through reform that costs fell.（→ Through reform costs fell.）"
+          ],
+          [
+            "it 形式主语 + 主语从句",
+            "形容词/过去分词/抽象名词（clear/likely/said/a pity）",
+            "剩余部分缺主干，不完整 ❌",
+            "It is clear that costs fell.（× clear costs fell）"
+          ],
+          [
+            "it 指示代词 + 定语从句",
+            "被修饰的名词短语（可指具体时间点）",
+            "剩余部分不完整或逻辑变样 ❌",
+            "It is the very day when/that I arrived."
+          ]
+        ]
+      },
+      "mnemonic": "删去 It be 与 that，句意完整是强调；时间地点禁 when/where，强调 not until 不倒装。",
+      "mini_exercises": [
+        {
+          "prompt": "用“删除还原测试”判断哪句是强调句：1) It was surprising that the bill passed so quickly. 2) It was the rural vote that decided the election.",
+          "answer": "第 2 句是强调句；第 1 句是 it 作形式主语的主语从句。",
+          "explanation": "删去 It was 和 that：第 2 句还原为 The rural vote decided the election.（完整 ✔）；第 1 句变成 surprising the bill passed so quickly（不完整 ❌）。"
+        },
+        {
+          "prompt": "改错：It was in late autumn when the researchers detected the anomaly.",
+          "answer": "It was in late autumn that the researchers detected the anomaly.",
+          "explanation": "强调时间状语 in late autumn 时，强调句固定使用 that，不可受 autumn 干扰误用 when。"
+        },
+        {
+          "prompt": "将原句改写为强调 not until 的强调句：The company did not revise its policy until regulators imposed fines.",
+          "answer": "It was not until regulators imposed fines that the company revised its policy.",
+          "explanation": "not 需随 until 从句一并移至 It was 后，且 that 后主句改用肯定陈述语序 revised（不加 did 倒装）。"
+        }
+      ],
+      "summary_tip": "阅读长难句见到 It is/was ... that ...，先默删“It is/was...that”——若是强调句，直接把焦点锁定在被强调的那一块，它往往就是作者回答“真正原因/真正主体”的题眼。",
+      "added_in_batch": null
+    },
+    {
+      "id": "there_be_variants",
+      "title": "there be 变体结构",
+      "category": "特殊句型",
+      "formula": "There + be（/seem to be/remain/exist/appear/occur/arise） + 名词主语 + 修饰语（定语/分词/不定式）",
+      "core_rules": [
+        "【谓语替代词扩展】正式书面语中 there 后面除 be 外，常接表“存在、出现、保持、看似”的不及物动词：remain / exist / emerge / arise / occur / follow / lie / stand / seem to be / appear to be / happen to be / be likely to be。",
+        "【就近原则】当 there be 后接并列主语时，动词单复数通常与紧邻的第一个名词保持一致：✅ There is a summary and three charts in the appendix. ✅ There are three charts and a summary in the appendix.",
+        "【非谓语形态 there being / there to be】作介词宾语或独立主格时，there be 可变为非谓语形态：✅ With there being little evidence, the case was closed. ✅ We expect there to be stronger oversight.",
+        "【固定高分衔接句型】There is no doubt that... / There is little point (in) doing... / There is no denying that... / There is no need to do... / There is a tendency for sb to do...（其中 that 引导同位语从句或固定句式）。"
+      ],
+      "pitfalls": [
+        "把 There have/has 错当成“有”（受中文迁移影响，❌ There have many reasons. → ✅ There are many reasons.；但在完成时 There have been many reasons 则完全正确）。",
+        "在 There is a reason why... / There exists evidence that... 后面接另一个谓语动词而未用关系词或非谓语连接（❌ There are many factors lead to crime. → ✅ ...leading to / that lead to crime.）。",
+        "忽视“There is no + V-ing”固定结构（意为“不可能…… / 无法……”；如 There is no telling what... / There is no escaping the fact that...），译不通顺。"
+      ],
+      "comparison_table": {
+        "headers": [
+          "there 变体结构",
+          "常见谓语 / 形态",
+          "核心语义",
+          "例句"
+        ],
+        "rows": [
+          [
+            "存在动词变体",
+            "remain / exist / emerge / arise / lie",
+            "仍存在 / 出现 / 产生",
+            "There remains a wide gap in funding."
+          ],
+          [
+            "情态/趋向变体",
+            "seem to be / appear to be / be likely to be",
+            "似乎有 / 可能有",
+            "There seems to be little consensus."
+          ],
+          [
+            "非谓语变体",
+            "there being / there to be",
+            "由于有…… / 期待存在……",
+            "We hope for there to be clearer rules."
+          ],
+          [
+            "否定惯用变体",
+            "There is no denying / telling / point in",
+            "无可否认 / 难以预料 / 毫无意义",
+            "There is no denying that trade boosts efficiency."
+          ]
+        ]
+      },
+      "mnemonic": "there 后禁接实义 have，就近一致看头名；seem/remain 都可代，后跟动词必变形。",
+      "mini_exercises": [
+        {
+          "prompt": "改错：There have several structural barriers weaken local entrepreneurship.",
+          "answer": "There are several structural barriers weakening (或 that weaken) local entrepreneurship.",
+          "explanation": "there be 不能直接用实义动词 have 表示“存在”，须改为 are；且一个简单句不能出现两个谓语动词，weaken 应改为非谓语 weakening 或定语从句 that weaken。"
+        },
+        {
+          "prompt": "用括号内词的正确形态填空：There ______ (remain) ample room for improvement, despite recent gains.",
+          "answer": "remains",
+          "explanation": "真正主语 ample room 为不可数名词单数概念，故存在变体动词 remain 用第三人称单数 remains。"
+        },
+        {
+          "prompt": "翻译下列非谓语变体句：Analysts see little chance of there being a swift recovery before autumn.",
+          "answer": "分析师认为秋季之前迅速复苏的可能性很小。",
+          "explanation": "介词 of 后面接动名词形式的 there being 结构，相当于 “there will be a swift recovery”。"
+        }
+      ],
+      "summary_tip": "看到 There + 非 be 动词（如 remain / seem to be / exist）时不要停顿困惑，直接按“有 / 仍然存在 / 似乎有”切入，并检查后面是否挂着分词定语或同位语从句。",
+      "added_in_batch": null
+    },
+    {
+      "id": "parenthetical_insertion",
+      "title": "插入语（破折号/双逗号/括号与主干识别）",
+      "category": "特殊句型",
+      "formula": "主语 + , / — / ( 插入语成分 ) , / — / ) + 谓语 + 宾语",
+      "core_rules": [
+        "【插入语剥离法（跳读主干）】考研长难句极爱在“主语与谓语”或“谓语与宾语”之间插入双逗号、双破折号或括号补充解释；阅读第一遍必须先整体跳过插入成分，把两侧的主干直接拼接还原。",
+        "【常见插入语类型】① 评注副词/连接词（however / therefore / nevertheless / indeed / in fact / for example / namely）；② 主谓短句（I believe / critics say / it is argued / as we know）；③ 补充解释性的同位语、非限制性定从、介词短语或分词（especially / including / like ...）。",
+        "【however 的标点铁律】however 是副词而非连词，不能用单个逗号连接两个独立句子（❌ Sales fell, however, costs rose. → ✅ Sales fell; however, costs rose. 或 Sales fell. Costs, however, rose.）。",
+        "【双破折号 vs 单破折号】双破折号（— ... —）等同于括号，中间多为补充举例或强评价；单破折号（— ... 句末）常引出总结、定义、反转结论或核心态度，往往是解题线索所在。"
+      ],
+      "pitfalls": [
+        "主谓之间插入复数名词短语（如 The proposal, along with three related drafts, ...）时，误把插入语里的复数名词当主语，导致主谓一致判断错误（真正主语是单数 The proposal）。",
+        "被逗号隔开的长同位语打断思路，找不到主句的真正谓语动词。",
+        "在阅读时忽视单破折号后面带反转或精确定义的解释句（如 ...the real cost—far higher than official tallies—），漏掉关键信息。"
+      ],
+      "comparison_table": {
+        "headers": [
+          "插入标记 / 形式",
+          "常见作用",
+          "读句策略"
+        ],
+        "rows": [
+          [
+            "双逗号 , ... ,",
+            "连接副词、短评注、同位语、非限制性定从",
+            "先整体遮住读主干，需要细节再回看"
+          ],
+          [
+            "双破折号 — ... —",
+            "强调补充、列举例子、作者顺带点评",
+            "优先级低于主干，但常藏作者语气词（attitude）"
+          ],
+          [
+            "单破折号 — （至句尾）",
+            "揭晓答案、同义重述、戏剧性转折",
+            "重点必读！常对应题干的“本质/真正原因”"
+          ],
+          [
+            "括号 ( ... )",
+            "术语解释、年代数据、附带例子",
+            "先跳过保流畅，做细节定位题时再核查"
+          ]
+        ]
+      },
+      "mnemonic": "双逗双破先跳过，主谓隔开看前头；however 不可逗连句，单破句尾常藏宝。",
+      "mini_exercises": [
+        {
+          "prompt": "剥离插入语，写出句子的极简主干并选择正确谓语：The director, along with two senior advisors who backed the merger, ______ (insist / insists) that transparency comes first.",
+          "answer": "主干：The director insists that transparency comes first.（填 insists）",
+          "explanation": "along with ... 置于双逗号内作插入伴随修饰，不影响单数主语 The director 的主谓一致，故谓语填 insists。"
+        },
+        {
+          "prompt": "改错：Many analysts praised the draft, however, several lawmakers demanded revisions.",
+          "answer": "Many analysts praised the draft; however, several lawmakers demanded revisions.（或用句号拆开两句。）",
+          "explanation": "however 是副词，不能充当连词连接两个独立主句；必须使用分号或句号分隔（或改为连词 but/yet）。"
+        },
+        {
+          "prompt": "识别单破折号作用并翻译：Success in the market depends on one rare asset—the willingness to revise wrong assumptions quickly.",
+          "answer": "单破折号起解释/揭晓核心定义的作用。译文：在市场上取得成功取决于一项稀缺资产——愿意迅速修正错误假设。",
+          "explanation": "单破折号后是对 one rare asset 的具体阐释，在阅读中往往是同义替换考点。"
+        }
+      ],
+      "summary_tip": "长难句主语后面紧跟逗号、破折号或括号时，用手指/视线直接跳到成对标点之后寻找真正的谓语动词，再回头消化补充信息。",
+      "added_in_batch": null
+    },
+    {
+      "id": "it_formal_subject_object",
+      "title": "it 作形式主语与形式宾语",
+      "category": "特殊句型",
+      "formula": "形式主语：It + be/谓语 + adj./n./done + (for/of sb) to do / that 从句；形式宾语：S + find/make/consider/think/take + it + adj./n. + to do / that 从句",
+      "core_rules": [
+        "【形式主语三大高频句型】① It is + adj./n. + to do sth（真正主语是不定式）；② It is + adj./done + that 从句（如 It is clear / likely / widely believed / reported / argued that...）；③ It is no use / no good / worthwhile + doing sth（真正主语是动名词）。",
+        "【for sb vs of sb 辨析】说明“事情难度/性质”（important / necessary / difficult / possible）或给出一般性建议时用 for sb to do；针对某件已发生或具体的行为评价行为人的品质（kind / wise / careless / foolish / generous）时用 of sb to do：✅ It is vital for firms to audit data. ✅ It was wise of the firm to diversify early.（泛指建议仍用 for：It is wise for firms to diversify early.）",
+        "【形式宾语“6123”结构】主语 + find / make / consider / think / deem / feel + it（形式宾语） + adj./n.（宾补） + to do / doing / that 从句（真正宾语）：✅ The shift makes it harder to retain skilled workers. ❌ ...makes harder to retain...",
+        "【固定“动词 + it + that 从句”】部分动词不直接接 that 从句，必须先借用 it 作形式宾语：take it for granted that...（认为……理所当然）、see to it that...（确保）、owe it to sb that...（多亏）、appreciate it if...（如果……将不胜感激）。"
+      ],
+      "pitfalls": [
+        "在 find/make/consider 后面漏掉形式宾语 it，受中文影响直接写成 ❌ makes difficult to obtain。",
+        "遇到 It is argued / believed / assumed that... 时误把它当成作者自己的观点（事实上这常引出“大众/他人看法”，接下来常出现 However/But 表达作者反驳！）。",
+        "把形式主语 it 与指代上文某名词的代词 it 混淆，导致代词指代题或翻译出错。"
+      ],
+      "comparison_table": {
+        "headers": [
+          "it 用法类型",
+          "典型公式",
+          "真正指代对象",
+          "例句"
+        ],
+        "rows": [
+          [
+            "形式主语",
+            "It is + adj./done + to do / that...",
+            "后置的不定式 / that 从句 / doing",
+            "It is unlikely that costs will stabilize soon."
+          ],
+          [
+            "形式宾语",
+            "make/find/consider + it + adj./n. + to do/that",
+            "后置的真正宾语（不定式或从句）",
+            "New tools make it easier to verify sources."
+          ],
+          [
+            "固定介/动搭配 it",
+            "take it for granted / owe it to sb / appreciate it if",
+            "后面的 that / if 从句",
+            "Many take it for granted that growth never halts."
+          ]
+        ]
+      },
+      "mnemonic": "形主避头重，形宾不可少；make/find/consider 后，it + 宾补 + 真宾语；It is believed 常靶子。",
+      "mini_exercises": [
+        {
+          "prompt": "改错：Rising unemployment makes gainful employment increasingly difficult to obtain it, and makes harder for youth to launch careers.",
+          "answer": "Rising unemployment makes gainful employment increasingly difficult to obtain, and makes it harder for youth to launch careers.",
+          "explanation": "前半句 difficult to obtain 主动表被动不加重复宾语 it；后半句 makes 后真正宾语 to launch careers 被后置，必须补出形式宾语 it。"
+        },
+        {
+          "prompt": "选择 for 或 of 并说明理由：It was careless ______ the analyst to omit the baseline data from yesterday's brief.",
+          "answer": "of",
+          "explanation": "句子针对“昨天简报里漏掉基准数据”这一已发生的具体行为评价分析员的品质（careless），故用 of；若是一般性/规范性建议（如 It is prudent for policymakers to preserve fiscal buffers during booms.），英语中通常优先用 for。"
+        },
+        {
+          "prompt": "阅读逻辑判断：文章开头写“It is widely assumed that larger datasets automatically yield better decisions.”，后文最可能出现什么逻辑走向？",
+          "answer": "极大可能出现转折（However / Yet / In fact），反驳“数据越大决策越准确”这一普遍假设。",
+          "explanation": "It is widely assumed/believed/commonly thought that... 是考研议论文最典型的“竖靶子”句型，通常不是作者最终立场。"
+        }
+      ],
+      "summary_tip": "见到 It is believed/assumed/reported that... 先警惕它可能是作者要反驳的“大众靶子”；见到 make/find/consider + it + adj. 直接往后找 to do / that 从句才是真正的宾语。",
+      "added_in_batch": null
+    },
+    {
+      "id": "comparison_structures",
+      "title": "比较级、倍数与 as...as 结构",
+      "category": "比较与否定",
+      "formula": "A + be/V + 比较级 + than + B；the + 比较级..., the + 比较级...；A + 倍数 + as + 原级 + as / 比较级 + than / the + 名词 + of + B",
+      "core_rules": [
+        "【核心比较句型与“越……越……”】① A + 比较级 + than + B（修饰比较级可用 much/far/even/still/rather/a bit，不可用 very）；② the + 比较级 + (主谓), the + 比较级 + (主谓)（前句表条件、后句表结果：The tighter the supply, the higher the price.）。",
+        "【三大倍数表达（翻译与写作必考）】① 倍数 + as + adj./adv.原级 + as + B（three times as large as B / twice as wide as B）；② 倍数 + 比较级 + than + B（three times wider than B；注意正式英语与考研中表达两倍时通常用 twice as wide as B，避免将 twice 直接置于比较级前）；③ 倍数 + the + size/length/width/amount/height/number + of + B（three times the size of B）。",
+        "【比较级 + than + any other + 单数名词】同范围比较时必须加 other 排除自身（✅ China invests more in solar than any other country.）；不同范围比较则不加 other（✅ ...more than any country in Europe.）。",
+        "【no + 比较级 + than 与 not + 比较级 + than 辨析】no + 比较级 + than 往往表达“二者都同样不……”（no better than = as bad as 同样糟糕；no wiser than = as foolish as）；not + 比较级 + than 则仅做客观范围对比（not better than = 至多不比……强）。"
+      ],
+      "pitfalls": [
+        "比较对象不对等（如 ❌ The climate of Beijing is drier than Shanghai. → 应补出替代词 than that of Shanghai.）。",
+        "混淆“three times as large as”（是……的三倍，或按中文习惯核对语义）和“three times larger than”（英文现代习惯中常与“是……三倍”等价或严格字面“大三倍”，需结合语境确认避免失分）。",
+        "误把“no more than”（仅仅、只不过 = only）与“not more than”（至多、不超过 = at most）翻译颠倒。"
+      ],
+      "comparison_table": {
+        "headers": [
+          "易混比较短语",
+          "准确中文含义",
+          "情感/语气倾向",
+          "例句"
+        ],
+        "rows": [
+          [
+            "no more than + 数字",
+            "仅仅、只不过（= only）",
+            "嫌少",
+            "The fund holds no more than five stocks."
+          ],
+          [
+            "not more than + 数字",
+            "至多、不超过（= at most）",
+            "中性上限",
+            "The audit takes not more than ten days."
+          ],
+          [
+            "no less than + 数字",
+            "多达、足足（= as much as）",
+            "惊叹其多",
+            "No less than 40% backed the shift."
+          ],
+          [
+            "not less than + 数字",
+            "至少、不少于（= at least）",
+            "中性下限",
+            "Allow not less than two weeks."
+          ],
+          [
+            "no better than",
+            "简直不比……强 / 同样糟糕",
+            "强烈否定",
+            "The draft is no better than guesswork."
+          ]
+        ]
+      },
+      "mnemonic": "no 表情感嫌多少，not 表边界至多少；倍数三种任你挑，比较对象必对等。",
+      "mini_exercises": [
+        {
+          "prompt": "改错：The average commute time in major capitals is far longer than smaller towns.",
+          "answer": "The average commute time in major capitals is far longer than that in smaller towns.",
+          "explanation": "比较对象必须一致：是“时间”与“时间”相比，而非“时间”与“小城镇”相比，必须补出指代单数/不可数名词的替代词 that。"
+        },
+        {
+          "prompt": "区分两句语义：1) The reform reached no more than 10% of households. 2) The reform reached not more than 10% of households.",
+          "answer": "1) 该改革仅仅覆盖了 10% 的家庭（强调比例低、嫌少）；2) 该改革最多覆盖了 10% 的家庭（客观说明上限不超过 10%）。",
+          "explanation": "no more than 带强烈主观“仅仅”意味，not more than 则为中性数量上限“不超过”。"
+        },
+        {
+          "prompt": "用“倍数 + the + 名词 + of”改写：The new facility processes four times as much data as the old one.",
+          "answer": "The new facility processes four times the data (volume/amount) of the old one.",
+          "explanation": "as much data as 可等价转为“the + 抽象度量名词 + of”，表达更凝练。"
+        }
+      ],
+      "summary_tip": "阅读中见到 no more/less/better than 时，不要只按字面翻成“不比……更……”，它常带有作者强烈的情感立场（“只不过 / 足足 / 同样糟”），是态度题的隐蔽信号。",
+      "added_in_batch": null
+    },
+    {
+      "id": "more_than_not_so_much",
+      "title": "more...than 与 not so much...as 结构",
+      "category": "比较与否定",
+      "formula": "A is more B than C（与其说 C 不如说 B）；A is not so much B as C（与其说 B 不如说 C）；more than + 数词/adj./can（超过/非常/简直难以）",
+      "core_rules": [
+        "【“与其说……不如说……”方向铁律】① more A than B：肯定 A、弱化或否定 B（= 与其说 B，不如说 A）：✅ The dispute is more ideological than economic.（重在 ideological，而非 economic）；② not so much A as B：否定 A、强调 B（= 与其说 A，不如说 B）：✅ Progress is not so much a sprint as a marathon.（重在 marathon，而非 sprint）。",
+        "【more than 的四大高频语义】① 后接数词：超过、多于（more than 50 studies）；② 后接名词：不仅仅是、不止是（She is more than a critic.）；③ 后接形容词/分词：非常、十分（more than willing / more than happy）；④ 后接含 can/could 的从句：简直不能、难以（The pain was more than words could capture.）。",
+        "【cannot ... too / over-】not/never ... too + adj. 表示“再……也不为过”：✅ Oversight cannot be too rigorous.（监管再严格也不为过）。",
+        "【比较级形式表最高级/否定】more than anyone else（比其他任何人都……）；cannot be more evident（再明显不过了）。"
+      ],
+      "pitfalls": [
+        "把“more A than B”和“not so much A as B”的肯定侧重完全弄反，在主旨题或作者观点题里选成被否定的那个选项（最惨烈的失分点！）。",
+        "把“He is more lucky than clever.”直译成“他比聪明更幸运”，忽略英语对同一主语两种特质作比较时“more + 原级 + than + 原级”表达的是“与其说……不如说……”（且即使单音节词也用 more lucky 而不用 luckier）。",
+        "看到“more than we can afford”时误当成字面比较“比我们能负担的更多”，没顺畅译出“超出我们的承受能力”。"
+      ],
+      "comparison_table": {
+        "headers": [
+          "结构",
+          "肯定/强调哪一项",
+          "弱化/否定哪一项",
+          "顺口译法",
+          "例句"
+        ],
+        "rows": [
+          [
+            "more A than B",
+            "强调 A",
+            "弱化/否定 B",
+            "与其说 B，不如说 A",
+            "The setback is more political than technical.（重在政治）"
+          ],
+          [
+            "not so much A as B",
+            "强调 B",
+            "弱化/否定 A",
+            "与其说 A，不如说 B",
+            "He is not so much a theorist as a practitioner.（重在实践者）"
+          ],
+          [
+            "rather than（对比）",
+            "强调前项（主项）",
+            "否定后项",
+            "是……而不是……",
+            "They sought reform rather than upheaval.（重在改革）"
+          ],
+          [
+            "more than + adj.",
+            "高度肯定该形容词",
+            "无对比项",
+            "非常 / 十分",
+            "The board was more than eager to approve."
+          ],
+          [
+            "more than + N",
+            "超越字面身份/含义",
+            "不止于该名词",
+            "不仅仅是……",
+            "Privacy is more than a legal checkbox."
+          ]
+        ]
+      },
+      "mnemonic": "more A than B 保前面，not so much A as B 保后面；翻译统统“与其说被否，不如说被保”。",
+      "mini_exercises": [
+        {
+          "prompt": "判断两句话各自真正强调的核心原因：1) The crisis is more regulatory than financial. 2) The crisis is not so much financial as regulatory.",
+          "answer": "两句话语义等价，真正强调的核心原因都是 regulatory（监管），弱化/否定 financial（金融）。",
+          "explanation": "more A than B 强调 A（regulatory）；not so much A as B 强调 B（regulatory），方向相反但最终落点一致。"
+        },
+        {
+          "prompt": "翻译下列句子中的 more than：The long-term damage proved far more than local budgets could absorb.",
+          "answer": "长期损害证明远远超出了地方预算所能承受的范围。",
+          "explanation": "more than 后接含 could 的从句表示“超出……所能；简直无法……”，译出否定/超限意味更地道。"
+        },
+        {
+          "prompt": "改错：He is luckier than clever.",
+          "answer": "He is more lucky than clever.（与其说他聪明，不如说他幸运。）",
+          "explanation": "对同一对象的两种属性作“与其说……不如说……”比较时，即使单音节/双音节词也必须用 more + 原级 + than + 原级，不能用 -er 形式。"
+        }
+      ],
+      "summary_tip": "阅读里碰到 more A than B 或 not so much A as B，拿笔立刻圈出被保留的那一端（前者圈 A，后者圈 B），它往往直接对应正确选项的同义改写。",
+      "added_in_batch": null
+    },
+    {
+      "id": "partial_and_double_negation",
+      "title": "部分否定、双重否定与隐性否定",
+      "category": "比较与否定",
+      "formula": "部分否定：all/both/every/always/entirely + not（或 not + all/both/every...）；双重否定：no/not/never + un-/in-/without/fail；隐性否定词：rarely/hardly/fail to/refuse/far from/anything but",
+      "core_rules": [
+        "【部分否定铁律】凡是全称词（all / both / every / everyone / everything / always / entirely / completely / wholly）与 not 同现——无论 not 在前还是在后——绝大多数情况下都表达“并非都 / 不全是 / 不总是”，而非全部否定：✅ All growth is not beneficial.（= Not all growth is beneficial. 并非所有增长都有益）。",
+        "【全部否定的正确表达】要表达“全都不 / 一个也没有”，必须使用 none / neither / no / nobody / nothing / never：✅ None of the proposals passed.（所有提案都没通过）；对比：All of the proposals did not pass.（语法合法，但含义是部分否定“并非所有提案都通过”）。",
+        "【双重否定表强烈肯定】两个否定因素叠加产生强肯定语气（“无不 / 非……不可 / 没有……不……”）：✅ No innovation goes without critics.（每项创新都会引来批评者）✅ Not a few scholars disagreed.（相当不少学者反对）。",
+        "【高频隐性否定词与短语（易漏读！）】far from（远非、绝不）、anything but（绝不是）、free from（免受）、short of（缺乏）、immune to（不受……影响）、fail to / fall short of（未能）、prevent/keep/stop/deter/discourage ... from（阻止）、too ... to（太……而不能）、blind to / reluctant to / skeptical of。"
+      ],
+      "pitfalls": [
+        "把“Not all firms benefit from deregulation.”读成“所有企业都没受益”（错将部分否定读成全部否定）。",
+        "混淆“anything but”（绝不是 = certainly not）与“nothing but”（仅仅、只不过 = only）。",
+        "忽视“cannot help but do / cannot help doing”（禁不住做）、“no less ... than”（同样/不亚于）等叠加或固定结构。",
+        "阅读中把远隔的否定词（never / hardly / far from）漏看，导致细节题正反颠倒（reversed_logic）。"
+      ],
+      "comparison_table": {
+        "headers": [
+          "表达形式",
+          "否定性质",
+          "准确含义",
+          "易混对比"
+        ],
+        "rows": [
+          [
+            "not all / all ... not / not always",
+            "部分否定",
+            "并非都…… / 不总是……",
+            "全部否定须用 none / never / neither"
+          ],
+          [
+            "none / neither / no one",
+            "全部否定",
+            "没有一个 / 两者都不",
+            "not both 是“并非两者都”，neither 才是“两者都不”"
+          ],
+          [
+            "anything but + adj./n.",
+            "隐性强否定",
+            "绝不是 / 一点也不",
+            "nothing but 意为“仅仅、只不过”"
+          ],
+          [
+            "far from + adj./doing",
+            "隐性否定",
+            "远非…… / 绝不……",
+            "far from settled = 远未解决"
+          ],
+          [
+            "no/not + un-/without/fail",
+            "双重否定→强肯定",
+            "必然 / 无一不 / 并非没有",
+            "not uncommon = 相当常见"
+          ]
+        ]
+      },
+      "mnemonic": "全称碰 not 是部分，全否要用 none/never；anything but 是绝不，nothing but 仅不过；双重否定变强肯。",
+      "mini_exercises": [
+        {
+          "prompt": "对比两句语义差异：1) Both remedies did not work. 2) Neither remedy worked.",
+          "answer": "1) 并非两种补救措施都奏效（可能有一种有效、一种无效，部分否定）；2) 两种补救措施都没奏效（全部否定）。",
+          "explanation": "both 与 not 共现时表达部分否定，若要表达“两者都不”必须使用 neither。"
+        },
+        {
+          "prompt": "选择正确含义（绝不是 / 仅仅）：The negotiation was anything but smooth, and the final compromise is nothing but a temporary truce.",
+          "answer": "anything but = 绝不是（远非顺利）；nothing but = 仅仅（不过是一次临时休战）。",
+          "explanation": "anything but 强调绝对否定，nothing but 强调“除了……什么也没有”，即“只不过”。"
+        },
+        {
+          "prompt": "改写为简单肯定句（保持语义等价）：It is far from uncommon for ambitious startups to fail before achieving profitability.",
+          "answer": "It is quite common for ambitious startups to fail before achieving profitability.",
+          "explanation": "far from（远非）叠加否定前缀 un-（uncommon 不常见），构成双重否定，实际表达强烈肯定“相当常见”。"
+        }
+      ],
+      "summary_tip": "阅读里用笔圈出所有隐性否定词（far from / anything but / barely / fail to）和“全称 + not”，凡碰到双重否定先抵消两个负号译成简单肯定再核对选项。",
+      "added_in_batch": null
+    },
+    {
+      "id": "ellipsis_in_clauses",
+      "title": "状语/定语从句中的省略",
+      "category": "省略与替代",
+      "formula": "状语从句连词（when/while/if/unless/although/once/as）+ doing / done / adj. / 介词短语（省略了“主语 + be”）",
+      "core_rules": [
+        "【状语从句省略双条件】同时满足：① 从句主语与主句主语一致（或从句主语是 it）；② 从句谓语含 be 动词。满足后可一并省去“从句主语 + be”：✅ Although (he was) happily employed, he kept monitoring job openings. ✅ If (it is) implemented properly, the rule lowers risk.",
+        "【高频固定省略搭配】if possible（如果可能）、if necessary（如有必要）、if any（如果有的话）、if ever（如果曾经有）、when in doubt（如有疑问）、as expected / as noted（如预期/如前所述）。",
+        "【定语从句省略关系词】关系代词（that/which/whom）在限制性定语从句中作宾语（动词宾语或后置介词宾语）时可以省略：✅ The criteria (that) the board adopted proved strict.；但作主语或紧跟在介词后时绝不能省（❌ The policy in the firm invested...）。",
+        "【不定式符号 to 后的动词省略】为避免重复，承前动词短语时常保留 to 而省去其后动词（但若前文含 be / have，需保留 be / have）：✅ He could have quit, though he chose not to (quit). ✅ She isn't happy yet, though she hopes to be (happy)."
+      ],
+      "pitfalls": [
+        "误把省略主语 + be 的状语从句（如 While studying the trend, ... / Unless corrected, ...）里的 doing / done 判错为悬垂或残缺句。",
+        "忽视“if any / if ever”在阅读中表达的谨慎保留语义（如 Few errors, if any, escaped detection. = 即使有错误，也很少漏网）。",
+        "定语从句中遇到“名词 + 名词 + 谓语”连续碰撞（省略了宾语关系代词），读错主谓边界。"
+      ],
+      "comparison_table": {
+        "headers": [
+          "省略类型",
+          "省略条件",
+          "还原方式示例",
+          "禁省场景"
+        ],
+        "rows": [
+          [
+            "状语从句“主 + be”省略",
+            "主语一致或为 it，且含 be",
+            "Once ratified, ... → Once [it is] ratified, ...",
+            "主语不一致或无 be 动词（除固定习语外）"
+          ],
+          [
+            "定语从句关系代词省略",
+            "限制性定从，作动词/后置介词宾语",
+            "the data we cited → the data [that] we cited",
+            "关系代词作主语，或紧跟介词后，或非限制性定从"
+          ],
+          [
+            "不定式动词省略（留 to）",
+            "承前重复同一动词短语",
+            "invited to attend, he refused to → refused to [attend]",
+            "原短语为系表/完成时时不可省掉 be/have"
+          ]
+        ]
+      },
+      "mnemonic": "主同含 be 省状从，作宾可省定关词；不定式留 to 省重复，补回括号句自通。",
+      "mini_exercises": [
+        {
+          "prompt": "补全括号中被省略的成分：Unless ______ revised, the draft will fail to pass review, even though ______ broadly welcomed by novices.",
+          "answer": "it is；it is（或 the draft is）",
+          "explanation": "两处状语从句主语均与主句主语 the draft 一致且谓语含系动词 be，故省略了 it is。"
+        },
+        {
+          "prompt": "判断正误并说明理由：The firm did not raise wages, although it had promised to.",
+          "answer": "正确（to 后省略了 raise wages）。",
+          "explanation": "承前动词短语时，不定式保留标记词 to 即可，避免重复。"
+        },
+        {
+          "prompt": "翻译下列带固定省略语的句子：There are few exceptions, if any, to this market cycle.",
+          "answer": "这一市场周期即使有例外，也寥寥无几。",
+          "explanation": "if any 相当于 if there are any exceptions，用来表达极度严谨的“即便有的话”。"
+        }
+      ],
+      "summary_tip": "阅读中见到“连词 + 分词/形容词/介词短语”时，大脑瞬间自动补上“主句主语 + be”，并把句中的 if any / if possible 看作作者严谨限定的缩略语。",
+      "added_in_batch": null
+    },
+    {
+      "id": "substitution_that_those_do",
+      "title": "替代词 that / those / one / do / so",
+      "category": "省略与替代",
+      "formula": "同类异物：that（单数/不可数特指）/ those（复数特指）/ one（单数泛指）/ ones（复数泛指）；动词替代：do / does / did；命题替代：so / not",
+      "core_rules": [
+        "【名词替代四剑客】① that 替代前面已提到的“单数可数或不可数名词”（特指，常带 of 等后置定语）：✅ The cost of living in Tokyo exceeds that in smaller cities.；② those 替代“复数名词”（特指，常带 of / who 定语，如 those who... 那些……的人）；③ one / ones 替代“同类异物的可数名词”（one 前可加 a / this / 形容词；有前置修饰或后置特指时可用 the ones，如 the red ones / the ones on the desk；但裸用的 ones 前既无修饰语也无特指时不可单独表泛指，须改用 some）；④ it 替代“同一个事物”（同类同物）。",
+        "【动词替代 do / does / did】为避免重复前面的实义动词短语，用对应时态与人称的 do / does / did 替代（✅ Job hunters revisit the site—and they do. = and they revisit the site.）。",
+        "【整句/宾语从句替代 so / not】在 think / believe / hope / fear / expect / suppose / assume / be afraid 等动词后，用 so 代替前文肯定命题，用 not 代替否定命题（✅ —Will inflation cool? —Economists hope so / fear not.）。",
+        "【so 置于句首表强调“确实如此”】主谓不倒装：✅ The rule seems rigid, and so it is.（确实如此）；区别于倒装表“也一样”（and so is its rival）。"
+      ],
+      "pitfalls": [
+        "在比较级句型中混淆 that / those 与 it（❌ The demand for oil is higher than it for coal. → 必须是 than that for coal，因为是两个不同的“需求”）。",
+        "误把 those who... 译成“那些谁……”，忽略 those 是替代 people 的复数代词，后面 who 引导定语从句（“那些……的人”）。",
+        "看到句尾“—and they do”或“if so / if not”时不知其回指内容，导致理解断链。"
+      ],
+      "comparison_table": {
+        "headers": [
+          "替代词",
+          "指代对象",
+          "同类同物 / 同类异物",
+          "典型搭配示例"
+        ],
+        "rows": [
+          [
+            "it",
+            "前文单数/不可数具体对象",
+            "同类同物（就是那一个）",
+            "I bought a report and read it twice."
+          ],
+          [
+            "that",
+            "单数/不可数名词（常特指）",
+            "同类异物（另一个同类事物）",
+            "the income of urban workers vs that of rural ones"
+          ],
+          [
+            "those",
+            "复数名词（常特指）",
+            "同类异物（另一批同类事物/人）",
+            "those who signed up / habits similar to those of experts"
+          ],
+          [
+            "one / ones",
+            "泛指可数名词（单/复数）",
+            "同类异物（某一个/一些）",
+            "a reliable model rather than an outdated one"
+          ],
+          [
+            "do / does / did",
+            "实义动词短语",
+            "替代动作",
+            "They claimed output would rise, and it did."
+          ],
+          [
+            "so / not",
+            "前文完整分句/命题",
+            "替代“确实/不会……”",
+            "If so, amend the contract; if not, proceed."
+          ]
+        ]
+      },
+      "mnemonic": "同物用 it 异物分：单不 that 复 those，泛指单复 one/ones；动词借 do 整句 so。",
+      "mini_exercises": [
+        {
+          "prompt": "选词填空（it / that / those / one）：1) The productivity of automated plants exceeds ______ of traditional ______. 2) The team launched a new survey after the old ______ proved flawed.",
+          "answer": "1) that；ones；2) one",
+          "explanation": "1) productivity 为不可数名词特指，用 that；后接复数可数名词泛指用 ones（不可填 those，因为指示代词 those 不能接受前置形容词 traditional 修饰）；2) old 前修饰单数可数名词 survey，用 one。"
+        },
+        {
+          "prompt": "还原句中划线替代词所指代的完整内容：Regulators warned firms to disclose risks immediately, and most of them did, though those who delayed faced steep penalties.",
+          "answer": "did = disclosed risks immediately；those = the firms。",
+          "explanation": "did 替代前文实义动词短语；those 替代复数名词 firms（后接 who delayed 构成特指）。"
+        },
+        {
+          "prompt": "说明语义并还原：Will funding continue next year? If not, the lab must scale back operations.",
+          "answer": "If not = If funding does not continue next year.（如果明年资金不再继续，实验室必须缩减运营规模。）",
+          "explanation": "if not 为常见命题否定替代结构，承接上一句的是非判断。"
+        }
+      ],
+      "summary_tip": "阅读和翻译中每逢单独出现的 that / those / one / do / so，务必用笔连线回指它替代的原始名词或动作，切忌模糊译作“那个/那些/这样做”丢掉核心得分词。",
+      "added_in_batch": null
+    },
+    {
+      "id": "parallel_structure_ellipsis",
+      "title": "并列结构与承前省略",
+      "category": "省略与替代",
+      "formula": "A + 并列连词（and / or / but / rather than / as well as / not only...but also / either...or） + B（词性、句法角色对称，共享主语/助动词/介词）",
+      "core_rules": [
+        "【对称铁律】并列连词两侧成分的语法形态与角色必须严格对等：名词配名词，动名词配动名词，不定式配不定式，从句配从句，主动配主动，被动配被动：✅ They aim to trim waste and (to) boost efficiency. ❌ They aim to trim waste and boosting efficiency.",
+        "【并列谓语共享主语，被动 be 动词绝不能漏】在 “A did sth but was done...” 结构中，主语可承前省略，但被动语态的系动词 be 必须保留，否则变成主动过去式或语法残缺：✅ He searched with no success but was attracted by the feature. ❌ ...but attracted by the feature.",
+        "【并列从句引导词不可随意省第二个】两个并列宾语从句时，第一个 that 可省，第二个 that 必须保留；两个并列时间/条件状从亦建议保留清晰结构标志，以防阅读切分错误。",
+        "【利用并列结构秒破长难句（平行切分法）】遇到超长句时，先圈出 and / or / but / not ... but ...，往后看“紧跟在连词后的第一个词的词性”，再往前倒推寻找第一个与之同词性、同形态的兄弟成分，瞬间拆清整句骨架。"
+      ],
+      "pitfalls": [
+        "看到 and 就机械认为连接了两个完整句子，忽略它可能只是连接两个很长的后置分词、两个介词短语或两个宾语从句。",
+        "在“A as well as B”或“A rather than B”作主语时判错主谓一致：主语以 A（前面那一项）为准，而不是就近看 B（✅ The policy, as well as several incentives, aims to...）。",
+        "写作时漏掉被动并列谓语的 be 动词，或出现“名词 and 动名词”混搭。"
+      ],
+      "comparison_table": {
+        "headers": [
+          "并列连接结构",
+          "主谓一致规则（作主语时）",
+          "省略/对称注意事项"
+        ],
+        "rows": [
+          [
+            "both A and B",
+            "复数谓语",
+            "A/B 形态必须一致，共享介词或单独重复均可"
+          ],
+          [
+            "either A or B / neither A nor B / not only A but also B",
+            "就近原则（随 B）",
+            "注意 A/B 后是否均为完整分句（not only 放句首需倒装）"
+          ],
+          [
+            "A as well as B / A rather than B / A along with B",
+            "就前原则（随 A）",
+            "常作修饰性并列或插入，不改变核心主语单复数"
+          ],
+          [
+            "A did sth and/but was done",
+            "共享主语 A",
+            "第二个谓语为被动时，be 动词绝对不可省略"
+          ]
+        ]
+      },
+      "mnemonic": "并列连词像天平，左右词性必对称；先看连词后第一词，前找兄弟拆长句；被动切记留 be 词。",
+      "mini_exercises": [
+        {
+          "prompt": "改错：The program helps firms reducing costs, expand outreach, and to safeguard data.",
+          "answer": "The program helps firms reduce costs, expand outreach, and safeguard data.（或统一加 to：to reduce..., (to) expand..., and (to) safeguard...）",
+          "explanation": "三项并列宾补形态不一致（动名词 + 原形 + 不定式），必须统一为对称结构。"
+        },
+        {
+          "prompt": "利用平行结构找出句子中的并列对象：Scholars argue that early exposure fosters empathy, that structured feedback sharpens reasoning, and that peer review curbs bias.",
+          "answer": "三个并列的 that 宾语从句，共同作 argue 的宾语（均保留了引导词 that）。",
+          "explanation": "从 and that 倒推，往前找到同形态的 that 结构，即可清楚拆出 argue 后的三层平行论点。"
+        },
+        {
+          "prompt": "选词填空并说明理由：The core algorithm, rather than the minor interface updates, ______ (drive / drives) the leap in accuracy.",
+          "answer": "drives",
+          "explanation": "rather than 连接主语时遵循就前原则，谓语单复数与前面的单数主语 The core algorithm 保持一致。"
+        }
+      ],
+      "summary_tip": "拆解超长句卡壳时，盯住并列连词 and/or/but/rather than 右侧的第一个词，往前找语法形态一模一样的“孪生兄弟”，长句立刻对称解体。",
+      "added_in_batch": null
+    },
+    {
+      "id": "cohesion_reference_chain",
+      "title": "指代链与衔接（完形/新题型/阅读）",
+      "category": "衔接与逻辑",
+      "formula": "前文核心名词（概念 A） → 代词回指（it/they/this/that/these/such + 同义/上义概括名词） → 形成跨句指代链",
+      "core_rules": [
+        "【三大指代回指手段】① 人称/指示代词：it / its（单数名词或整件事）、they / their（复数名词）、this / that / these / those（前句事实/复数概念）；② 指示词 + 概括/同义名词（考研新题型核心钥匙）：such a shift / this dilemma / these obstacles / the former ... the latter；③ 定冠词 the + 复现名词：首次出现用 a/an，再次回指必用 the。",
+        "【the former ... the latter 精确回指】前文先后提到 A 与 B 两个对象时，the former 指代先提到的 A，the latter 指代后提到的 B（不可搞反）：✅ Theories focus on individuals or society; the latter may blame poverty.",
+        "【同义复现与上下义词衔接】英语写作忌讳机械重复原词，常用同义词/上下义词保持指代链连贯（如 juvenile delinquency → criminal behavior → misdeeds → offensive acts），读完形/新题型必须抓住这种语义等价网。",
+        "【段落衔接验证法】新题型（七选五/排序）中见到段首出现 This / Such / These / The + 名词 时，它在上一段末尾或上一句中必须有精确匹配的先行对象，找不到就是错位（misplaced_cohesion）。"
+      ],
+      "pitfalls": [
+        "忽略“this/that/these + 抽象概括名词”（如 this paradox / these findings / such optimism）前面的隐含正负情感极性，把褒贬词接反。",
+        "把 the former / the latter 或 it / they 的单复数配错，造成阅读指代题和完形逻辑题张冠李戴。",
+        "做段落排序题时只看局部同词复现，而未核验冠词（a → the）与指示代词（首次引入 → 再次回指）的先后方向。"
+      ],
+      "comparison_table": {
+        "headers": [
+          "衔接信号",
+          "对前文的要求",
+          "常见考法",
+          "示例"
+        ],
+        "rows": [
+          [
+            "a/an + N → the + N",
+            "前文先泛指引入，后文方可特指回指",
+            "新题型排序（定前后）",
+            "a search agent → the agent"
+          ],
+          [
+            "such / this / these + 概括词",
+            "前文须有匹配的数量、概念和情感极性",
+            "完形词汇选择 / 新题型匹配",
+            "stalled wages → such stagnation"
+          ],
+          [
+            "the former / the latter",
+            "前文须刚并列出现两个明确对象",
+            "阅读代词指代 / 完形逻辑",
+            "cost vs quality; the latter matters more"
+          ],
+          [
+            "同义词 / 上下义复现",
+            "同一语义场逐句推进",
+            "完形复现线索 / 主旨词追踪",
+            "firms → companies → enterprises"
+          ]
+        ]
+      },
+      "mnemonic": "先 a 后 the 排顺序，such/this/these 必回指；单复正负核清楚，former/latter 别颠倒。",
+      "mini_exercises": [
+        {
+          "prompt": "新题型衔接判断：若某选项开头为“Such setbacks rarely deter resilient founders.”，则其紧邻的上一段末尾最可能包含什么信息？",
+          "answer": "复数形式的负面挫折/失败事件（例如资金断裂、产品推迟、监管受阻等）。",
+          "explanation": "Such setbacks 要求前文必须存在“复数”且情感极性为“负面”的受挫事件，单数或正面事件均构成衔接错位。"
+        },
+        {
+          "prompt": "指代还原：Some theories emphasize innate traits while others highlight social environment; the latter often cite school failure and household stress.",
+          "answer": "the latter 指代“强调社会环境的理论（those highlighting social environment）”。",
+          "explanation": "句中并列了 innate traits 理论与 social environment 理论，后者（the latter）回指第二个对象。"
+        },
+        {
+          "prompt": "排错判断：两句话顺序为 A) “The model quickly reduced forecasting errors.” B) “Researchers introduced a probabilistic model last spring.” 哪句在前，依据是什么？",
+          "answer": "B 在前，A 在后。",
+          "explanation": "B 用不定冠词 a probabilistic model 首次引入新概念，A 用定冠词 The model 特指回指前文已引入的对象，故 B → A。"
+        }
+      ],
+      "summary_tip": "做完形、新题型和阅读指代题时，把每个“this/that/these/such/the + 名词”当成一枚带箭头的磁铁——往回找不到单复数与情感都匹配的对象，就绝不能拼在一起。",
+      "added_in_batch": null
+    },
+    {
+      "id": "discourse_transition_markers",
+      "title": "篇章转折与逻辑路标词",
+      "category": "衔接与逻辑",
+      "formula": "转折对比（however/yet/nevertheless/instead/conversely）| 因果（therefore/consequently/hence/thus）| 递进（moreover/furthermore/indeed）| 让步（admittedly/granted）| 举例（for instance/namely）",
+      "core_rules": [
+        "【转折/对比路标（作者重心切换器）】however / yet / nevertheless / nonetheless / still / whereas / while / by contrast / on the contrary / instead；其中 however / nevertheless 需用句号或分号隔开；instead / on the contrary 表示“否定前者，取而代之”（常与前文否定句配合）。",
+        "【因果路标】therefore / thus / hence / consequently / accordingly / as a result / for this reason；注意因果链必须符合“前因后果”，与 because / since / owing to / stem from / attribute to（后接原因）方向严格相反。",
+        "【递进与强调路标】moreover / furthermore / in addition / besides / what is more（同向叠加，前后情感极性一致）；indeed / in fact / actually（常既可表进一步证实强化，也可带轻微修正转折，务必读完后句内容再判方向）。",
+        "【让步转折双拍结构】先用 admittedly / granted / to be sure / certainly / of course / while 承认对方部分合理性，紧接着下一拍用 but / yet / however 抛出作者真正的核心论点。"
+      ],
+      "pitfalls": [
+        "见到 in fact / indeed 就死板以为是“同向强调”，忽略考研文章常把它用在“纠正大众误解”的温和转折处。",
+        "混淆 instead（副词，接独立句：A did not happen; instead, B happened.）与 instead of（介词短语，接名词/动名词：B happened instead of A.）。",
+        "在完形填空中只凭单词中文意思做题，不先判断前后分句的逻辑极性（同向“+→+ / -→-”还是反向“+→- / -→+”）。"
+      ],
+      "comparison_table": {
+        "headers": [
+          "逻辑类别",
+          "高频标志词 / 短语",
+          "前后极性 / 方向",
+          "典型考点"
+        ],
+        "rows": [
+          [
+            "转折 / 对比",
+            "however / yet / nevertheless / whereas / by contrast",
+            "反向（+ ↔ -）或对照",
+            "完形必考、阅读主旨/态度重心"
+          ],
+          [
+            "替代 / 相反",
+            "instead / on the contrary / rather",
+            "否定前者，提出正确替代",
+            "辨析是否承接前句否定词"
+          ],
+          [
+            "结果 / 推论",
+            "therefore / thus / hence / consequently / accordingly",
+            "同向（前因 → 后果）",
+            "完形因果、阅读推断结论"
+          ],
+          [
+            "递进 / 证实",
+            "moreover / furthermore / indeed / in addition",
+            "同向累加或层层深化",
+            "新题型段落续写、观点强化"
+          ],
+          [
+            "让步铺垫",
+            "admittedly / granted / to be sure / of course",
+            "先退一步，后文常接转折",
+            "防把让步信息误当作者观点"
+          ]
+        ]
+      },
+      "mnemonic": "转折对比正反切，因果递进同向接；instead 否前换新招，admittedly 后面藏真话。",
+      "mini_exercises": [
+        {
+          "prompt": "选词填空（instead / instead of / nevertheless）：The agency did not abolish the fee; ______, it introduced income-based waivers.",
+          "answer": "instead",
+          "explanation": "前句否定“废除费用”，后句为独立完整分句且用分号隔开，引出替代方案“推出减免措施”，应填副词 instead；instead of 是介词短语不可接完整句。"
+        },
+        {
+          "prompt": "完形极性判断：前句“Urban transit cuts emissions.”（+），后句“______, rural commuters still depend heavily on private cars.”（-），可选 Consequently / By contrast / Moreover / Admittedly。",
+          "answer": "By contrast",
+          "explanation": "前后句构成“城市减排（+）vs 农村仍依赖私家车（-）”的对照转折关系，应选表对比的副词短语 By contrast，绝不可选同向的 Consequently / Moreover 或让步铺垫的 Admittedly。"
+        },
+        {
+          "prompt": "识别双拍让步后的重心：Granted, short-term audits impose administrative burdens; yet they remain the surest safeguard against systemic fraud.",
+          "answer": "作者真正观点在 yet 之后：短期审计仍是防范系统性舞弊最可靠的保障。",
+          "explanation": "Granted 只是先承认审计带来行政负担（退一步），真正的立场落在转折词 yet 后的主句。"
+        }
+      ],
+      "summary_tip": "通读文章时养成圈出每段转折/让步/因果路标词的习惯——考研 80% 的观点题与段落大意，就藏在 however / yet / therefore / instead / granted...but 背后的那句话里。",
+      "added_in_batch": null
+    }
+  ]
+}

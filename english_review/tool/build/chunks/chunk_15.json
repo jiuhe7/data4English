@@ -1,0 +1,412 @@
+{
+ "unit_vocabulary": {
+  "6-1": [
+   "daunting | daunt | daunted",
+   "impact | impactful | impacted",
+   "density | dense | densely",
+   "recipient | receive | reception",
+   "carriage | carry | carried",
+   "contagious | contagion | contagiously",
+   "seminar | seminarian | seminarist",
+   "refugee | refuge | take refuge",
+   "huddle | huddled | huddling",
+   "formation | form | formative",
+   "map | mapping | mapped",
+   "velvet | velvety",
+   "harassment | harass | harassed",
+   "surname | ",
+   "suspicious | suspicion | suspiciously",
+   "neutral | neutrality | neutrally",
+   "block | blockage | blocked",
+   "convention | conventional | conventionally",
+   "assure | assurance | assured",
+   "introduce | introduction | introductory",
+   "emit | emission | emitted",
+   "bare | bare | barely",
+   "furnace | ",
+   "calcium | ",
+   "equip | equipment | equipped",
+   "whip | whipping | whipped",
+   "jurisdiction | jurisdictional",
+   "hover | hovering | hovered",
+   "dew | dewy",
+   "exclusive | exclusion | exclusively",
+   "offset | offsetting | offset",
+   "evoke | evocation | evocative",
+   "culprit | culpability | culpable",
+   "roundabout | roundaboutness | roundaboutly",
+   "rectangle | rectangular | rectangularly",
+   "feeble | feebleness | feebly",
+   "grind | grinder | ground"
+  ],
+  "6-2": [
+   "divine | divinity | divinely",
+   "persecute | persecution | persecuted",
+   "hostage | ",
+   "nerve | nervous | nervously",
+   "hasty | hastiness | hastily",
+   "aspect | ",
+   "indignation | indignant | indignantly",
+   "formula | formulate | formulaic",
+   "hint | hinting | hinted",
+   "adverse | adversity | adversely",
+   "anecdote | anecdotal | anecdotally",
+   "gear | geared | gearing",
+   "scrap | scrappy | scrapped",
+   "compile | compilation | compiled",
+   "curtain | curtained",
+   "lapse | lapsing | lapsed",
+   "intuition | intuitive | intuitively",
+   "institute | institution | institutional",
+   "fore | forefront",
+   "aftermath | ",
+   "outskirts | ",
+   "enquire | enquiry | enquiring",
+   "vanish | vanishing | vanished",
+   "commemorate | commemoration | commemorative",
+   "bargain | bargaining | bargained",
+   "subtract | subtraction | subtractive",
+   "zeal | zealous | zealously",
+   "doctrine | doctrinal | doctrinally",
+   "viable | viability | viably",
+   "doom | doomed | doomsday",
+   "mechanic | mechanical | mechanically",
+   "reel | reeling | reeled",
+   "cylinder | cylindrical | cylindrically",
+   "grim | grimness | grimly",
+   "clasp | clasping | clasped"
+  ],
+  "6-3": [
+   "toxic | toxicity | toxically",
+   "mock | mockery | mockingly",
+   "generalize | generalization | generalized",
+   "concise | conciseness | concisely",
+   "overhaul | overhauled",
+   "myth | mythical | mythically",
+   "petroleum | ",
+   "sting | stinging | stung",
+   "patron | patronage | patronize",
+   "linen | ",
+   "quilt | quilted | quilting",
+   "thread | threaded | threading",
+   "agenda | ",
+   "rat | ratted | ratting",
+   "stalk | stalker | stalked",
+   "crew | crewed",
+   "porter | portering",
+   "compulsory | compulsion | compulsorily",
+   "pneumonia | ",
+   "welfare | ",
+   "riot | rioter | rioting",
+   "wagon | ",
+   "modify | modification | modified",
+   "domain | domestic | domestically",
+   "census | ",
+   "compose | composition | composed",
+   "shiver | shivery | shivering",
+   "bureau | ",
+   "plausible | plausibility | plausibly",
+   "presence | present | presently"
+  ],
+  "6-4": [
+   "refine | refinement | refined",
+   "dissipate | dissipation | dissipated",
+   "opt | option | optional",
+   "explicit | explicitly | explicitness",
+   "balcony | ",
+   "ingenious | ingenuity | ingeniously",
+   "enclose | enclosure | enclosed",
+   "mob | mobster | mobbing",
+   "rifle | rifling | rifled",
+   "discern | discernment | discerning",
+   "sensible | sensibility | sensibly",
+   "swarm | swarming | swarmed",
+   "niece | ",
+   "impetus | ",
+   "famine | ",
+   "tension | tense | tensely",
+   "concurrent | concurrently | concurrence",
+   "threshold | ",
+   "distinct | distinction | distinctly",
+   "psychology | psychologist | psychological",
+   "overthrow | overthrown | overthrowing",
+   "ethic | ethical | ethically",
+   "shade | shady | shading",
+   "territory | territorial | territorially",
+   "evacuate | evacuation | evacuated",
+   "excess | excessively | excessive",
+   "radius | radiate | radial",
+   "concession | concede | concessional",
+   "successor | succeed | successive",
+   "authentic | authenticity | authentically",
+   "notable | notably | notability",
+   "patrol | patrolling | patrolled",
+   "eternal | eternally | eternity",
+   "hospitality | hospitable | hospitably",
+   "relay | relayed | relaying",
+   "thesis | "
+  ],
+  "6-5": [
+   "conspicuous | conspicuity | conspicuously",
+   "abolish | abolition | abolished",
+   "weapon | ",
+   "dealer | deal | dealing",
+   "siege | besiege",
+   "shutter | shuttered | shuttering",
+   "exemplify | exemplification | exemplary",
+   "proceedings | proceed | procedural",
+   "envisage | envisagement | envisaged",
+   "sacred | sacredness | sacredly",
+   "column | columnar",
+   "kit | kitbag",
+   "exit | exiting | exited",
+   "reluctant | reluctance | reluctantly",
+   "generator | generate | generation",
+   "outset | ",
+   "client | clientele",
+   "retreat | retreating | retreated",
+   "disposal | dispose | disposable",
+   "batch | batching | batched",
+   "extract | extraction | extracted",
+   "incline | inclination | inclined",
+   "deceive | deception | deceptive",
+   "steep | steepness | steeply",
+   "infrastructure | ",
+   "custom | customary | customarily",
+   "naval | navy",
+   "toil | toiler",
+   "censorship | censor | censored",
+   "versus | ",
+   "freelance | freelancer | freelancing",
+   "idle | idleness | idly",
+   "distort | distortion | distorted"
+  ]
+ },
+ "sentences": [
+  {
+   "id": 676,
+   "unit": "6-1",
+   "en": "The carriage moved slowly through the snow, its wheels barely turning, while villagers huddled near the furnace for warmth."
+  },
+  {
+   "id": 677,
+   "unit": "6-1",
+   "en": "A sudden emission of smoke from the factory caused suspicion among inspectors, who had recently mapped the area for environmental risk."
+  },
+  {
+   "id": 678,
+   "unit": "6-1",
+   "en": "Harassment reports were especially high in densely populated blocks where neutrality was difficult to maintain."
+  },
+  {
+   "id": 679,
+   "unit": "6-1",
+   "en": "He felt oddly velvety paper under his hand as he opened the introductory pamphlet on calcium-rich diets."
+  },
+  {
+   "id": 680,
+   "unit": "6-1",
+   "en": "Flames emitted from the old furnace, but emergency crews were well-equipped and quickly blocked off the affected area."
+  },
+  {
+   "id": 681,
+   "unit": "6-1",
+   "en": "She glanced at the surname list with a suspicious frown, noting that one key seminarian had failed to take refuge as planned."
+  },
+  {
+   "id": 682,
+   "unit": "6-1",
+   "en": "The culprit hovered near the scene, feebly denying his culpability even as evidence began to evoke suspicion."
+  },
+  {
+   "id": 683,
+   "unit": "6-1",
+   "en": "Morning dew clung to the grass in neat rectangular patches, shining under the dewy light of dawn."
+  },
+  {
+   "id": 684,
+   "unit": "6-1",
+   "en": "The exclusive report covered a jurisdictional dispute that had been grinding on for years without resolution."
+  },
+  {
+   "id": 685,
+   "unit": "6-1",
+   "en": "He whipped the horse gently, urging it around the roundabout as fog hovered above the wet ground."
+  },
+  {
+   "id": 686,
+   "unit": "6-1",
+   "en": "Her voice was so evocative it offset the otherwise dull seminar, leaving a lingering emotional impact."
+  },
+  {
+   "id": 687,
+   "unit": "6-1",
+   "en": "The boy received a whipping for trespassing, though his culpability seemed minor and his protests were feebly made."
+  },
+  {
+   "id": 688,
+   "unit": "6-1",
+   "en": "An offset in power between the two regions led to exclusion from certain jurisdictional rights."
+  },
+  {
+   "id": 689,
+   "unit": "6-1",
+   "en": "They spent hours grinding spices with an old grinder, the scent evoking memories of childhood kitchens."
+  },
+  {
+   "id": 690,
+   "unit": "6-2",
+   "en": "The divine prophecy foretold the persecuted hostage's escape, though the nervous captors hastily dismissed it as mere intuition."
+  },
+  {
+   "id": 691,
+   "unit": "6-2",
+   "en": "In the aftermath of the siege, survivors commemorated those who had vanished from the city's outskirts with grim ceremonies."
+  },
+  {
+   "id": 692,
+   "unit": "6-2",
+   "en": "The mechanical engineer's doctrine emphasized viable solutions, rejecting scrapped designs that might doom the project."
+  },
+  {
+   "id": 693,
+   "unit": "6-2",
+   "en": "\"Subtract all anecdotal evidence from your compiled report,\" the institute director advised, clasping the thick dossier with zealous determination."
+  },
+  {
+   "id": 694,
+   "unit": "6-2",
+   "en": "The adverse political climate forced reformers to operate behind curtained windows, where they formulated strategies in hushed tones."
+  },
+  {
+   "id": 695,
+   "unit": "6-2",
+   "en": "A lapse in security allowed the reel of classified blueprints to vanish from the cylindrical storage case overnight."
+  },
+  {
+   "id": 696,
+   "unit": "6-2",
+   "en": "The bargain struck between warring factions included commemorative medals but failed to address deeper aspects of their doctrinal conflict."
+  },
+  {
+   "id": 697,
+   "unit": "6-2",
+   "en": "With indignant zeal, the mechanic pointed out how the grim state of the gears adversely affected the entire machine's viability."
+  },
+  {
+   "id": 698,
+   "unit": "6-2",
+   "en": "The divine aspect of the ritual became apparent when intuitive predictions about the hostage's fate proved accurate."
+  },
+  {
+   "id": 699,
+   "unit": "6-2",
+   "en": "On the fore deck, sailors reeled from the hasty news that their compiled navigation charts contained critical errors."
+  },
+  {
+   "id": 700,
+   "unit": "6-3",
+   "en": "The toxic chemicals leaked into the soil, causing severe toxicity that endangered the local wildlife and stung anyone who came into contact with the polluted water."
+  },
+  {
+   "id": 701,
+   "unit": "6-3",
+   "en": "Critics mockingly dismissed the new theory as a myth, but the scientist argued that the generalized claims lacked concise evidence and needed a thorough overhaul."
+  },
+  {
+   "id": 702,
+   "unit": "6-3",
+   "en": "The patron of the arts provided generous patronage, ensuring the crew could complete the quilted linen curtains with precise threading before the exhibition."
+  },
+  {
+   "id": 703,
+   "unit": "6-3",
+   "en": "The agenda for the meeting included compulsory modifications to domestic policies after the latest census revealed alarming welfare disparities."
+  },
+  {
+   "id": 704,
+   "unit": "6-3",
+   "en": "During the riot, porters struggled to protect the wagon while the police dealt with rioters who stalked the streets, escalating tensions in the urban domain."
+  },
+  {
+   "id": 705,
+   "unit": "6-3",
+   "en": "The composer remained composed despite the shivering cold in the bureau, where plausible explanations for the recent pneumonia outbreak were being discussed."
+  },
+  {
+   "id": 706,
+   "unit": "6-3",
+   "en": "Environmentalists warned that continued reliance on petroleum would toxically impact the planet, urging a shift toward cleaner energy sources."
+  },
+  {
+   "id": 707,
+   "unit": "6-3",
+   "en": "The detective suspected the rat within the agency had been stalking confidential communications, prompting an immediate investigation into possible leaks."
+  },
+  {
+   "id": 708,
+   "unit": "6-3",
+   "en": "After the comprehensive overhaul of the factory, the machinery operated smoothly, but some workers still shivered from the harsh winter conditions outside."
+  },
+  {
+   "id": 709,
+   "unit": "6-3",
+   "en": "Her concise report on the company’s performance was well-received because it clearly composed the complex data into understandable insights presented to the board."
+  },
+  {
+   "id": 710,
+   "unit": "6-4",
+   "en": "The ingenious engineer refined the design of the balcony enclosure to withstand the tension caused by radial winds, demonstrating both his sensibility and technical prowess."
+  },
+  {
+   "id": 711,
+   "unit": "6-4",
+   "en": "During the famine, the mob swarmed the relief center, forcing authorities to evacuate the surrounding territory to prevent excessive chaos."
+  },
+  {
+   "id": 712,
+   "unit": "6-4",
+   "en": "The psychologist’s thesis argued that psychological distress can be distinctly discerned in patients who experience concurrent stressors above a certain threshold."
+  },
+  {
+   "id": 713,
+   "unit": "6-4",
+   "en": "The overthrow of the corrupt regime was seen as an impetus for ethical reforms, though some concessions had to be made to secure a peaceful transition."
+  },
+  {
+   "id": 714,
+   "unit": "6-4",
+   "en": "The official patrol relayed reports that a mobster had rifled through the warehouse, stealing crucial documents that explicitly outlined concession agreements."
+  },
+  {
+   "id": 715,
+   "unit": "6-4",
+   "en": "The successor to the CEO opted to overhaul the company’s policies, explicitly emphasizing authentic hospitality and ethical business practices."
+  },
+  {
+   "id": 716,
+   "unit": "6-4",
+   "en": "The refugees were hastily evacuated from the shaded outskirts, where excessive heat and lack of water threatened their survival."
+  },
+  {
+   "id": 717,
+   "unit": "6-4",
+   "en": "The concise report included a notable analysis of the radius of influence exerted by the new security measures, highlighting their effectiveness in patrolling the area."
+  },
+  {
+   "id": 718,
+   "unit": "6-4",
+   "en": "The scholar ingeniously enclosed his study with data to support his thesis, explicitly stating the limitations while acknowledging possible refinements."
+  },
+  {
+   "id": 719,
+   "unit": "6-4",
+   "en": "Over time, the dissipated fog gave way to clear skies, and the sense of tension among the crowd began to dissipate as authorities reassured the public."
+  },
+  {
+   "id": 720,
+   "unit": "6-5",
+   "en": "The conspicuous column at the outset of the proceedings exemplified the sacred traditions that the community sought to preserve, despite the reluctance of some clients to embrace change."
+  }
+ ]
+}

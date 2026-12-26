@@ -1,0 +1,326 @@
+{
+ "unit_vocabulary": {
+  "5-10": [
+   "buffer | buffered | bufferless",
+   "aspire | aspiration | aspiring",
+   "consensus | consensual | consensually",
+   "oxygen | oxygenate | oxygenless",
+   "presumably | presume | presumed",
+   "clutch | clutched | clutchless",
+   "medieval | medievalism | medievally",
+   "grip | gripper | gripping",
+   "inaugurate | inauguration | inaugural",
+   "creep | creeper | creepy",
+   "statement | state | stated",
+   "drastic | drastically | drasticness",
+   "flexible | flexibility | flexibly",
+   "company | companion | companionless",
+   "exceed | excess | exceeding",
+   "fork | forked | forkless",
+   "taboo | tabooed | tabooism",
+   "typhoon | typhonic | typhoonless",
+   "calorie | caloric | calorically",
+   "haul | hauler | hauling",
+   "interval | intervallic | intervalless",
+   "pierce | piercing | piercer",
+   "punch | puncher | punched",
+   "mystery | mysterious | mysteriously",
+   "dye | dyer | dyed",
+   "pipe | piped | pipeless",
+   "plain | plainly | plainness",
+   "majesty | majestic | majestically",
+   "rail | railing | railless",
+   "plate | plated | plateless",
+   "rational | rationality | rationally",
+   "former | formerly | formerness",
+   "handy | handiness | handily",
+   "disgust | disgusting | disgustedly",
+   "grant | granted | grantless"
+  ],
+  "5-11": [
+   "gauge | gauged | gaugeless",
+   "bake | baker | baked",
+   "undermine | underminer | undermined",
+   "oath | oathless | oathtaking",
+   "thrift | thrifty | thriftily",
+   "scarf | scarfed | scarfless",
+   "bold | boldness | boldly",
+   "artistic | artist | artistically",
+   "inventory | inventoried | inventoryless",
+   "redundant | redundancy | redundantly",
+   "bottle | bottled | bottleless",
+   "bacterium | bacterial | bacterially",
+   "hatred | hate | hateful",
+   "prosper | prosperity | prosperous",
+   "troublesome | trouble | troublesomely",
+   "incidence | incident | incidental",
+   "preclude | preclusion | preclusive",
+   "solidarity | solidary | solidarize",
+   "blaze | blazing | blazer",
+   "odor | odorous | odorless",
+   "awe | awesome | aweless",
+   "credential | credentialed | credentialism"
+  ],
+  "5-9": [
+   "agitate | agitation | agitated",
+   "temperament | temperamental | temperamentally",
+   "virus | viral | virally",
+   "denote | denotation | denotative",
+   "reserve | reserved | reservation",
+   "stagnate | stagnation | stagnant",
+   "gang | ganged | gangless",
+   "advent | adventless | adventive",
+   "pretext | pretextual | pretextless",
+   "membership | member | memberless",
+   "sneak | sneaky | sneakily",
+   "persevere | perseverance | persevering",
+   "uphold | upholder | upheld",
+   "discharge | discharger | discharged",
+   "superstition | superstitious | superstitiously",
+   "humble | humility | humbly",
+   "oven | ovened | ovenless",
+   "accustom | accustomed | accustomation",
+   "convenience | convenient | conveniently",
+   "lunar | luna | lunarly",
+   "offend | offense | offensive",
+   "arbitrary | arbitrariness | arbitrarily",
+   "monarch | monarchic | monarchless",
+   "attendant | attendance | attended",
+   "fraud | fraudulent | fraudulently",
+   "advocate | advocacy | advocated",
+   "kneel | kneeler | kneeling",
+   "execute | execution | executed",
+   "petition | petitioner | petitioned",
+   "abdomen | abdominal | abdominally",
+   "dioxide | dioxide | dioxideless",
+   "approximate | approximation | approximately"
+  ]
+ },
+ "sentences": [
+  {
+   "id": 586,
+   "unit": "5-9",
+   "en": "The advent of viral infections agitated the normally reserved monarch, whose temperamental outbursts offended even his most humble attendants."
+  },
+  {
+   "id": 587,
+   "unit": "5-9",
+   "en": "\"Superstition denotes a stagnant mind,\" the advocate declared, kneeling before the petitioned council to uphold scientific education reforms."
+  },
+  {
+   "id": 588,
+   "unit": "5-9",
+   "en": "Carbon dioxide levels approximately doubled in the abdominal chambers where gang members were arbitrarily detained without membership privileges."
+  },
+  {
+   "id": 589,
+   "unit": "5-9",
+   "en": "The fraudulent pretext for discharging factory waste conveniently ignored how it would virally contaminate lunar-cycle-dependent fishing grounds."
+  },
+  {
+   "id": 590,
+   "unit": "5-9",
+   "en": "Monarchic rule had accustomed people to kneel in attendance, though a persevering group now advocated for more convenient petition methods."
+  },
+  {
+   "id": 591,
+   "unit": "5-9",
+   "en": "The oven's approximate temperature gauge and the attendant's superstitious rituals offended the scientist's precise temperament."
+  },
+  {
+   "id": 592,
+   "unit": "5-9",
+   "en": "Viral outbreaks in the prison denotated systemic failures, with arbitrarily executed discharges further agitating the incarcerated population."
+  },
+  {
+   "id": 593,
+   "unit": "5-9",
+   "en": "The advent of fraudulent banking practices stagnated small businesses, leaving many members humbly petitioning for loan forgiveness."
+  },
+  {
+   "id": 594,
+   "unit": "5-9",
+   "en": "Carbon dioxide monitors were conveniently absent in the abdominal surgery ward, denoting a troubling oversight in hospital safety protocols."
+  },
+  {
+   "id": 595,
+   "unit": "5-9",
+   "en": "The monarch's temperamental refusal to uphold justice offended advocates who had persevered for years on behalf of discharged soldiers."
+  },
+  {
+   "id": 596,
+   "unit": "5-9",
+   "en": "Approximately seventy percent of gang members showed abdominal injuries, denoting the violent nature of their initiation rituals."
+  },
+  {
+   "id": 597,
+   "unit": "5-9",
+   "en": "The humble petitioner's knees ached from kneeling, but she persevered in advocating against the arbitrary discharge policies."
+  },
+  {
+   "id": 598,
+   "unit": "5-9",
+   "en": "Viral videos of the monarch's offensive remarks agitated the population, leading to unprecedented attendance at protest petitions."
+  },
+  {
+   "id": 599,
+   "unit": "5-9",
+   "en": "Superstitious beliefs about lunar cycles conveniently coincided with the advent of fraudulent investment schemes in the region."
+  },
+  {
+   "id": 600,
+   "unit": "5-9",
+   "en": "The abdominal pain persisted approximately three days after eating the oven-discharged food, denoting possible food poisoning."
+  },
+  {
+   "id": 601,
+   "unit": "5-10",
+   "en": "The aspiring entrepreneur clutched the company's inaugural statement, hoping to exceed expectations despite the typhoon's drastic impact on their hauling operations."
+  },
+  {
+   "id": 602,
+   "unit": "5-10",
+   "en": "Medieval taboos about piercing one's body contrasted sharply with modern flexibility in self-expression, as evidenced by the plainly visible dyed hair among the crowd."
+  },
+  {
+   "id": 603,
+   "unit": "5-10",
+   "en": "Oxygen levels dropped drastically in the pipe chamber, creating a gripping mystery that even the most rational scientists couldn't immediately solve."
+  },
+  {
+   "id": 604,
+   "unit": "5-10",
+   "en": "\"The former majesty of these plains,\" the historian stated, \"has been pierced by modern railings and plateless dining habits that would disgust our ancestors.\""
+  },
+  {
+   "id": 605,
+   "unit": "5-10",
+   "en": "The creepy crawler's forked tongue and punched exoskeleton made it a majestic yet disgusting subject for the biologist's research grant application."
+  },
+  {
+   "id": 606,
+   "unit": "5-10",
+   "en": "Presumably, the buffer zone would prevent typhoon damage, but the exceeding wind speeds clutched at the building's railings with medieval force."
+  },
+  {
+   "id": 607,
+   "unit": "5-10",
+   "en": "The company's flexible work intervals were granted only after a piercing analysis of their caloric expenditure policies during hauling operations."
+  },
+  {
+   "id": 608,
+   "unit": "5-10",
+   "en": "Mysterious dyed patterns on the plain pottery shards suggested medieval artisans had exceeded their contemporaries' technical abilities."
+  },
+  {
+   "id": 609,
+   "unit": "5-10",
+   "en": "The disgusted environmentalist watched as pipes discharged waste into formerly majestic waters, creating an oxygenless dead zone."
+  },
+  {
+   "id": 610,
+   "unit": "5-10",
+   "en": "During the typhoon's most drastic moments, the rational decision was to clutch the railing, though this provided little buffer against the pounding waves."
+  },
+  {
+   "id": 611,
+   "unit": "5-10",
+   "en": "The aspiring dyer's work exceeded expectations, transforming plain fabrics into majestic creations that pierced through conventional color taboos."
+  },
+  {
+   "id": 612,
+   "unit": "5-10",
+   "en": "Medieval plumbing's lack of flexible piping created mysterious intervals where waste would back up, disgustingly overflowing into living quarters."
+  },
+  {
+   "id": 613,
+   "unit": "5-10",
+   "en": "The inaugural speech plainly stated the company's aspirations to exceed environmental standards, granting hope to previously disgusted activists."
+  },
+  {
+   "id": 614,
+   "unit": "5-10",
+   "en": "A gripping mystery unfolded when the rational detective noticed the punched time cards didn't correspond with the hauling company's stated work intervals."
+  },
+  {
+   "id": 615,
+   "unit": "5-10",
+   "en": "The majestic castle's former glory was pierced by modern additions - plastic plates and forkless dining sets that would have been taboo in medieval times."
+  },
+  {
+   "id": 616,
+   "unit": "5-11",
+   "en": "The baker's artistic scarves fluttered in the blazing oven's heat as she boldly gauged temperatures without modern instruments, her thrifty methods undermining commercial baking standards."
+  },
+  {
+   "id": 617,
+   "unit": "5-11",
+   "en": "\"This oath of solidarity precludes any hatred among our members,\" declared the credentialed leader, though troublesome incidents of bacterial contamination in bottled drinks undermined his authority."
+  },
+  {
+   "id": 618,
+   "unit": "5-11",
+   "en": "The prosperous artist's inventory of odorless paints stood in awesome contrast to the hateful graffiti that blazed across the thrift shop's walls last winter."
+  },
+  {
+   "id": 619,
+   "unit": "5-11",
+   "en": "Bacterial growth in the bakery's bottled ingredients caused troublesome health incidents, undermining what was once a prosperous small business."
+  },
+  {
+   "id": 620,
+   "unit": "5-11",
+   "en": "With bold artistic strokes, the scarfless painter captured the blazing sunset, though the odor of his oil paints precluded any prolonged awe from nearby viewers."
+  },
+  {
+   "id": 621,
+   "unit": "5-11",
+   "en": "The thrifty baker's oath to use only gauged measurements was undermined when prosperous competitors began selling bottled dough at half the price."
+  },
+  {
+   "id": 622,
+   "unit": "5-11",
+   "en": "\"Solidarity in our profession precludes such hateful competition,\" remarked the credentialed chef, while troublesomely adjusting his artistic scarf near the blazing stove."
+  },
+  {
+   "id": 623,
+   "unit": "5-11",
+   "en": "The awesome incidence of bacterial resistance has led medical professionals to boldly advocate for more stringent credentialing in pharmaceutical manufacturing."
+  },
+  {
+   "id": 624,
+   "unit": "5-11",
+   "en": "Prosperous despite wartime shortages, the thrifty household kept an artistic inventory of bottled preserves that emitted no odor when opened."
+  },
+  {
+   "id": 625,
+   "unit": "5-11",
+   "en": "The blazing furnace's heat gauges failed, causing troublesome incidents that undermined workers' solidarity with management."
+  },
+  {
+   "id": 626,
+   "unit": "5-11",
+   "en": "With bold disregard for credentials, the scarfless inventor created an odorless fuel that burned without blaze, potentially precluding future fire-related incidents."
+  },
+  {
+   "id": 627,
+   "unit": "5-11",
+   "en": "The baker's hateful remarks about competitors undermined the oath of solidarity taken by all members of the prosperous merchants' guild."
+  },
+  {
+   "id": 628,
+   "unit": "5-11",
+   "en": "Artistic but thrifty, the chef's bottled sauces became awesome bestsellers despite initial troublesome incidents with bacterial contamination."
+  },
+  {
+   "id": 629,
+   "unit": "5-11",
+   "en": "The blazing protest signs bore bold messages of solidarity, their odor of fresh paint precluding any subtlety in their political statement."
+  },
+  {
+   "id": 630,
+   "unit": "5-11",
+   "en": "\"Proper credentialing precludes such dangerous incidents,\" remarked the fire chief, surveying the blazing bakery where ungauged oven temperatures had caused the disaster."
+  }
+ ]
+}

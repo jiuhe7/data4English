@@ -1,0 +1,359 @@
+{
+ "unit_vocabulary": {
+  "4-11": [
+   "latitude | latitudinal | latitudinally",
+   "celebrity | celebrate | celebrated",
+   "liability | liable | liableness",
+   "missing | miss | missable",
+   "penetrate | penetration | penetrative",
+   "catalog | cataloger | catalogued",
+   "arch | arched | archless",
+   "jam | jammed | jammy",
+   "confer | conference | conferrable",
+   "lease | leasable | leased",
+   "graze | grazer | grazing",
+   "litre | litric | litrically",
+   "graceful | grace | gracefully",
+   "concede | concession | conceding",
+   "rhetoric | rhetorical | rhetorically",
+   "forum | forumer | forumless",
+   "insult | insulting | insultingly",
+   "basement | baseless | basemented",
+   "retention | retain | retentive",
+   "zigzag | zigzagged | zigzaggingly",
+   "constitution | constitutional | constitutionally",
+   "sink | sinkable | sinking",
+   "portfolio | portfolioc | portfolioless",
+   "composition | compose | compositional",
+   "unanimous | unanimity | unanimously",
+   "rouse | rouser | rousing",
+   "imagination | imagine | imaginative",
+   "testimony | testify | testimonial",
+   "courtesy | courteous | courteously",
+   "redeem | redemption | redeemable",
+   "religion | religious | religiously",
+   "fling | flinger | flinging",
+   "assembly | assemble | assembled"
+  ],
+  "4-12": [
+   "cable | cabling | cableless",
+   "label | labeled | labeler",
+   "flag | flagged | flagless",
+   "union | unionize | unionized",
+   "ornament | ornamental | ornamentally",
+   "heir | heiress | heirless",
+   "sleeve | sleeved | sleeveless",
+   "oriental | orient | orientalize",
+   "perish | perishable | perishing",
+   "prescribe | prescription | prescriptive",
+   "parcel | parceled | parceling",
+   "pattern | patterned | patternless",
+   "cream | creamy | creamless",
+   "lamb | lamblike | lambless",
+   "deter | deterrent | deterring",
+   "porcelain | porcelaneous | porcelainize",
+   "cling | clingy | clinger",
+   "gadget | gadgetry | gadgetless",
+   "enthusiasm | enthusiastic | enthusiastically",
+   "radiate | radiation | radiative",
+   "stretch | stretchable | stretched",
+   "trademark | trademarked | trademarkless",
+   "premium | premium | premiumize",
+   "shrewd | shrewdness | shrewdly",
+   "cast | casting | castable",
+   "plentiful | plenty | plentifully",
+   "lobby | lobbyist | lobbied"
+  ],
+  "4-13": [
+   "underground | undergrounder | undergroundly",
+   "manuscript | manuscriptal | manuscriptally",
+   "spicy | spice | spicily",
+   "racket | rackety | racketless",
+   "comb | combed | combless",
+   "tactic | tactical | tactically",
+   "fuss | fussy | fussily",
+   "ebb | ebbing | ebbless",
+   "gigantic | giant | gigantically",
+   "wary | wariness | warily",
+   "indispensable | indispensability | indispensably",
+   "clock | clocked | clockless",
+   "fashion | fashionable | fashionably",
+   "heel | heeled | heelless",
+   "pronoun | pronominal | pronominally",
+   "proportion | proportional | proportionally",
+   "escort | escorted | escortless",
+   "lame | lameness | lamely",
+   "wholesome | wholesomeness | wholesomely",
+   "region | regional | regionally",
+   "equation | equate | equational",
+   "stale | staleness | stalely",
+   "transit | transition | transitory",
+   "pastime | pastimer | pastimeless",
+   "masterpiece | masterwork | masterpieceful",
+   "spiral | spiraled | spirally",
+   "grave | gravely | graveness",
+   "typist | type | typistic",
+   "cripple | crippled | crippling",
+   "vibrate | vibration | vibratory",
+   "air | aired | airless"
+  ],
+  "4-14": [
+   "lump | lumpy | lumpish",
+   "swallow | swallower | swallowable",
+   "envy | envious | enviously",
+   "invert | inversion | inverted",
+   "assemble | assembly | assembled",
+   "cellar | cellared | cellarless",
+   "contend | contender | contending",
+   "beloved | love | belovedly",
+   "fasten | fastener | fastened",
+   "radiant | radiance | radiantly",
+   "rigid | rigidity | rigidly",
+   "prisoner | prison | prisonerless",
+   "kidnap | kidnapper | kidnapped",
+   "hypothesis | hypothesize | hypothetical",
+   "knot | knotted | knotless",
+   "orient | oriental | orientation",
+   "appliance | apply | appliance",
+   "remote | remoteness | remotely",
+   "highway | highwayman | highwayless",
+   "futile | futility | futilely",
+   "faculty | facultative | facultatively",
+   "hoist | hoister | hoisted",
+   "chancellor | chancellery | chancellorless",
+   "revolve | revolution | revolving",
+   "sword | swordsman | swordless",
+   "review | reviewer | reviewed",
+   "interfere | interference | interfering",
+   "overt | overtness | overtly",
+   "swan | swanlike | swanless"
+  ]
+ },
+ "sentences": [
+  {
+   "id": 406,
+   "unit": "4-11",
+   "en": "Penetrating analysis of litric measurements in leased basements revealed missing data that could sink the entire architectural portfolio without constitutional protection."
+  },
+  {
+   "id": 407,
+   "unit": "4-11",
+   "en": "The celebrity's imaginative rhetoric about zigzagging through jammed traffic grazed the truth, though assembled experts conceded its retention value for future forums."
+  },
+  {
+   "id": 408,
+   "unit": "4-11",
+   "en": "At the latitude conference, gracious speakers catalogued penetrating insights about leased properties, redeeming what some had insultingly called a sinking investment."
+  },
+  {
+   "id": 409,
+   "unit": "4-11",
+   "en": "The unanimously celebrated architect retained creative latitude when composing testimony about the basement's arched structure, redeeming its jammed reputation."
+  },
+  {
+   "id": 410,
+   "unit": "4-11",
+   "en": "Religious courtesy graced the forum as imaginative speakers catalogued penetrating insights about leased properties, redeeming what some had flinging insults at earlier."
+  },
+  {
+   "id": 411,
+   "unit": "4-12",
+   "en": "The unionized workers successfully lobbied for improved safety standards in cable manufacturing after several perishable shipments were damaged due to improper handling."
+  },
+  {
+   "id": 412,
+   "unit": "4-12",
+   "en": "The laboratory required all chemical parcels to be clearly labeled with radiation warnings and stored in porcelain containers to prevent contamination."
+  },
+  {
+   "id": 413,
+   "unit": "4-12",
+   "en": "With shrewd business acumen, the heiress invested heavily in oriental porcelain ornaments, recognizing their potential as premium collectibles in international markets."
+  },
+  {
+   "id": 414,
+   "unit": "4-12",
+   "en": "The new prescription guidelines aimed to deter unnecessary medication use while ensuring perishable drugs were properly stored in climate-controlled facilities."
+  },
+  {
+   "id": 415,
+   "unit": "4-12",
+   "en": "The architect designed a modern lobby featuring sleek, sleeveless sofas with ornamental patterns inspired by traditional eastern designs."
+  },
+  {
+   "id": 416,
+   "unit": "4-12",
+   "en": "Researchers developed a stretchable, radiation-resistant material that could potentially replace conventional cabling in high-temperature environments."
+  },
+  {
+   "id": 417,
+   "unit": "4-12",
+   "en": "The enthusiastic collector carefully arranged his porcelain display, paying particular attention to the delicate ornamental pieces from the Ming dynasty."
+  },
+  {
+   "id": 418,
+   "unit": "4-12",
+   "en": "The shipping company implemented a new labeling system to track parcels containing perishable goods more efficiently during international transport."
+  },
+  {
+   "id": 419,
+   "unit": "4-12",
+   "en": "The union representatives cast doubt on the company's proposal, arguing it would deter future investment in worker safety improvements."
+  },
+  {
+   "id": 420,
+   "unit": "4-12",
+   "en": "The premium line of kitchen gadgets featured porcelain handles and radiation-safe materials, making them popular among health-conscious consumers."
+  },
+  {
+   "id": 421,
+   "unit": "4-12",
+   "en": "The shrewd investor recognized the potential in the new stretchable electronic technology and immediately sought to trademark several applications."
+  },
+  {
+   "id": 422,
+   "unit": "4-12",
+   "en": "The museum's oriental collection included numerous perishable artifacts that required specialized climate-controlled display cases."
+  },
+  {
+   "id": 423,
+   "unit": "4-12",
+   "en": "The pharmaceutical company faced criticism when several prescribed medications were found to have inadequate radiation protection in their packaging."
+  },
+  {
+   "id": 424,
+   "unit": "4-12",
+   "en": "The enthusiastic young entrepreneur developed a line of union-made, porcelain tableware with intricate ornamental designs."
+  },
+  {
+   "id": 425,
+   "unit": "4-12",
+   "en": "The research team's findings cast new light on how certain materials can deter radiation penetration while remaining lightweight and stretchable."
+  },
+  {
+   "id": 426,
+   "unit": "4-13",
+   "en": "The underground manuscript collection contained spicy culinary recipes from regional monasteries, carefully combed through by wary scholars."
+  },
+  {
+   "id": 427,
+   "unit": "4-13",
+   "en": "During the ebbing tide, fishermen discovered a gigantic spiral fossil that would later become the museum's masterpiece."
+  },
+  {
+   "id": 428,
+   "unit": "4-13",
+   "en": "The tactical team escorted the manuscriptal documents through transit routes, maintaining proportional security measures at each checkpoint."
+  },
+  {
+   "id": 429,
+   "unit": "4-13",
+   "en": "Fashionable heels clicked on the pavement as typists hurried past rackety construction sites to their airless offices."
+  },
+  {
+   "id": 430,
+   "unit": "4-13",
+   "en": "His wholesome pastime of collecting pronominal references in medieval texts seemed lame to outsiders, but proved indispensable for linguistic research."
+  },
+  {
+   "id": 431,
+   "unit": "4-13",
+   "en": "The equation for calculating vibration frequencies in clock mechanisms was scribbled hastily on stale notebook paper."
+  },
+  {
+   "id": 432,
+   "unit": "4-13",
+   "en": "Undergroundly circulated manuscripts revealed the gigantically proportioned statues that once guarded the ancient city's regional borders."
+  },
+  {
+   "id": 433,
+   "unit": "4-13",
+   "en": "The crippled veteran spoke gravely about wartime tactics while absently combing through his masterwork collection of military medals."
+  },
+  {
+   "id": 434,
+   "unit": "4-13",
+   "en": "Transitory workers fashioned makeshift shelters from whatever materials they could find during their escorted journey through the mountainous region."
+  },
+  {
+   "id": 435,
+   "unit": "4-13",
+   "en": "The vibratory hum of the underground machinery created a rackety disturbance that made the typists work fussily with their pronominal references."
+  },
+  {
+   "id": 436,
+   "unit": "4-14",
+   "en": "The lumpy dough proved difficult to swallow, making the baker envious of his competitor's perfectly assembled loaves."
+  },
+  {
+   "id": 437,
+   "unit": "4-14",
+   "en": "In the inverted cellar, researchers contended with rigid hypotheses about the radiant properties of certain minerals."
+  },
+  {
+   "id": 438,
+   "unit": "4-14",
+   "en": "The beloved chancellor's kidnapper remained at large, though investigators fastened their attention on a knotty piece of evidence found near the highway."
+  },
+  {
+   "id": 439,
+   "unit": "4-14",
+   "en": "During orientation, new faculty members learned to operate the hoisting appliances while avoiding futile interference with ongoing experiments."
+  },
+  {
+   "id": 440,
+   "unit": "4-14",
+   "en": "The prisoner's swanlike movements belied his rigid posture as he reviewed his overturned conviction in the revolving courtroom."
+  },
+  {
+   "id": 441,
+   "unit": "4-14",
+   "en": "Highwaymen of old would often overtly display their swords while contending with remote travelers along cellared passageways."
+  },
+  {
+   "id": 442,
+   "unit": "4-14",
+   "en": "The swallowable capsules contained a hypothetical remedy that had been radiantly promoted by medical reviewers."
+  },
+  {
+   "id": 443,
+   "unit": "4-14",
+   "en": "Assembled in the chancellery, the knot of advisors debated how to fasten the country's economic policies without appearing rigid."
+  },
+  {
+   "id": 444,
+   "unit": "4-14",
+   "en": "Her envious gaze followed the swan gliding across the pond, its movements utterly unlike her own lumpish attempts at swimming."
+  },
+  {
+   "id": 445,
+   "unit": "4-14",
+   "en": "The kidnapper's futile attempt to remain overt while hoisting the ransom money resulted in immediate interference from authorities."
+  },
+  {
+   "id": 446,
+   "unit": "4-14",
+   "en": "Researchers hypothesized that the remote island's swordless inhabitants had developed unique knotting techniques for fastening their assemblies."
+  },
+  {
+   "id": 447,
+   "unit": "4-14",
+   "en": "The revolving door of the prison presented a rigid barrier to the contending lawyers rushing to review their client's case."
+  },
+  {
+   "id": 448,
+   "unit": "4-14",
+   "en": "Ancient manuscripts revealed how oriental merchants would swallow lumps of precious metals when traveling dangerous highways."
+  },
+  {
+   "id": 449,
+   "unit": "4-14",
+   "en": "The radiant beauty of the beloved queen made her subjects envious of the chancellor who could overtly express his admiration."
+  },
+  {
+   "id": 450,
+   "unit": "4-14",
+   "en": "In the cellar's dim light, the assembled scholars examined the inverted text with rigid attention to its knotty philosophical propositions."
+  }
+ ]
+}

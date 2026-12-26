@@ -1,0 +1,413 @@
+{
+ "unit_vocabulary": {
+  "3-10": [
+   "loyal | loyalty | loyally",
+   "thrust | thruster | thrusting",
+   "estate | estates | estate",
+   "coronavirus | coronaviruses | coronavirus",
+   "saint | sainthood | saintly",
+   "refer | reference | referable",
+   "amiable | amiability | amiably",
+   "watt | wattage",
+   "tangible | tangibility | tangibly",
+   "sulfur | sulfuric | sulfurous",
+   "nostalgic | nostalgia | nostalgically",
+   "entity | entities",
+   "concrete | concretion | concretely",
+   "switch | switcher | switchable",
+   "traffic | trafficker | trafficless",
+   "barber | barbershop | barbered",
+   "memorial | memorialize",
+   "opaque | opacity | opaquely",
+   "snobbish | snob | snobbishly",
+   "ship | shipment | shippable",
+   "dilute | dilution | dilutable",
+   "save | saving | savable",
+   "critic | criticism | critical",
+   "cordial | cordiality | cordially",
+   "melon | melonlike",
+   "undergo | undergoing | undergone",
+   "spider | spiderlike | spiderweb",
+   "eccentric | eccentricity | eccentrically",
+   "feast | feasting | feastful",
+   "alloy | alloyed",
+   "ferry | ferryboat | ferryman",
+   "pigeon | pigeonhole | pigeonlike"
+  ],
+  "3-11": [
+   "verbal | verbally | verbality",
+   "load | loader | loaded",
+   "asset | assets | assetless",
+   "chest | chestful | chestlike",
+   "appal | appalling | appallingly",
+   "defy | defiance | defiant",
+   "feudal | feudalism | feudally",
+   "vapour | vapourise | vaporous",
+   "auto | automatic | auto",
+   "avenue | avenues",
+   "cassette | cassettes",
+   "overlap | overlapping | overlapped",
+   "mosaic | mosaics | mosaic",
+   "therapy | therapies | therapeutic",
+   "presently | present",
+   "obedient | obedience | obediently",
+   "mercury | mercurial",
+   "dictate | dictation | dictatorial",
+   "suspect | suspicion | suspicious",
+   "institution | institutional | institutionally",
+   "fax | faxes | faxable",
+   "pile | piles | piled",
+   "veil | veiled | veiling",
+   "immune | immunity | immunize",
+   "corrode | corrosion | corrosive",
+   "console | consolation | consolatory",
+   "gross | grossness | grossly",
+   "apparent | apparently | appearance",
+   "vigorous | vigor | vigorously",
+   "expedition | expeditions | expeditionary",
+   "adolescent | adolescence",
+   "ingredient | ingredients",
+   "curriculum | curricula | curricular",
+   "scope | scopes",
+   "supplement | supplementary | supplementation",
+   "household | households",
+   "entrepreneur | entrepreneurship | entrepreneurial",
+   "closet | closeted",
+   "lens | lenses",
+   "attorney | attorneys",
+   "milk | milky | milking",
+   "revive | revival | revivable",
+   "patent | patentee | patentable",
+   "sphere | spherical | spherelike",
+   "aisle | aisleless",
+   "spine | spinal | spineless",
+   "acre | acreage",
+   "influenza | ",
+   "transient | transience | transiently",
+   "delete | deletion | deletable",
+   "stride | strider | striding",
+   "acquaint | acquaintance | acquainted",
+   "worm | wormy | wormlike",
+   "originate | origin | original",
+   "cart | cartful | cartlike",
+   "accountant | accountancy | accounting",
+   "unload | unloader | unloaded",
+   "cater | caterer | catering",
+   "fairy | fairylike | fairyland",
+   "collision | collide | collisional",
+   "assert | assertion | assertive",
+   "dissolve | dissolution | dissolvable",
+   "studio | studios",
+   "parachute | parachutist | parachuted",
+   "rake | raker | raking",
+   "owe | owing | owed",
+   "visa | visas",
+   "equator | equatorial",
+   "galaxy | galactic",
+   "audit | auditor | auditable",
+   "fare | fareless",
+   "specify | specification | specified",
+   "garment | garments",
+   "command | commander | commanding"
+  ],
+  "3-12": [
+   "epidemic | epidemiology | epidemic",
+   "regarding | regard",
+   "mill | miller | milled",
+   "empathy | empathetic | empathize",
+   "penalty | penal | penalize",
+   "poke | poker | poky",
+   "dumb | dumbness | dumbly",
+   "miniature | miniaturization | miniaturized",
+   "archive | archivist | archival",
+   "plead | plea | pleading",
+   "whirl | whirlpool | whirling",
+   "postpone | postponement | postponable",
+   "princess | princesses | princely",
+   "integral | integration | integrally",
+   "limp | limpness | limply",
+   "palace | palaces | palatial",
+   "alternative | alternation | alternatively",
+   "starve | starvation | starving",
+   "instance | instances",
+   "drown | drowning | drowned",
+   "barn | barns",
+   "underlie | underlying",
+   "button | buttons | buttoned",
+   "laptop | laptops",
+   "refute | refutation | refutable",
+   "stair | stairs",
+   "cotton | cottony",
+   "greet | greeting | greeted",
+   "empirical | empiricism | empirically",
+   "liver | liverish",
+   "orientation | orient | orientational",
+   "imminent | imminence | imminently",
+   "diminish | diminishment | diminishing"
+  ],
+  "3-9": [
+   "likelihood | likely | unlikely",
+   "canoe | canoeing | canoeist",
+   "prolong | prolongation | prolonged",
+   "title | titled | subtitle",
+   "perplex | perplexity | perplexed",
+   "bump | bumper | bumpy",
+   "rib | ribbed | ribbing",
+   "blanket | blanketly | blanketed",
+   "dessert | dessertspoon | dessertlike",
+   "notorious | notoriety | notoriously",
+   "vacuum | vacuumize | vacuumpacked",
+   "heroine | heroism | heroic",
+   "crab | crabbed | crablike",
+   "nonetheless | ",
+   "minus | minuscule | minusing",
+   "slope | sloped | sloping",
+   "palm | palmar | palmful",
+   "commend | commendation | commendable",
+   "basin | basinal | basinful",
+   "drip | drippy | dripping",
+   "municipal | municipality | municipally",
+   "endeavor | endeavoring",
+   "sceptical | scepticism | sceptically",
+   "swift | swiftness | swiftly",
+   "vessel | vesseled | vessellike",
+   "setback | ",
+   "meadow | meadowy | meadowland",
+   "vicious | viciousness | viciously",
+   "stock | stocking | stocky",
+   "banner | bannered | bannerlike",
+   "phase | phased | phasic",
+   "subscribe | subscription | subscriber",
+   "mend | mending | mendable",
+   "impression | impress | impressive",
+   "aboard | "
+  ]
+ },
+ "sentences": [
+  {
+   "id": 226,
+   "unit": "3-9",
+   "en": "The phased municipal project to improve drainage in the basin area encountered perplexing delays, nonetheless engineers remained determined to complete this worthwhile endeavor."
+  },
+  {
+   "id": 227,
+   "unit": "3-9",
+   "en": "As dessert was served, the conversation turned to the minuscule but measurable effects of prolonged exposure to dripping water on ribbed metal surfaces."
+  },
+  {
+   "id": 228,
+   "unit": "3-9",
+   "en": "The stocky sailor aboard the fishing vessel remained sceptical about the weather forecast, having learned through experience how swiftly conditions could change on these waters."
+  },
+  {
+   "id": 229,
+   "unit": "3-9",
+   "en": "Blanketed by darkness, the canoeists paddled swiftly through the bumpy waters, their endeavor to reach the municipal dock before sunrise becoming increasingly unlikely."
+  },
+  {
+   "id": 230,
+   "unit": "3-9",
+   "en": "The vicious criticism of the research methodology failed to make an impression on the titled scientist, who remained commendably focused on her prolonged study of crab migration patterns."
+  },
+  {
+   "id": 231,
+   "unit": "3-10",
+   "en": "The loyal estate manager referred cordially to the memorial service while discussing concrete plans for the property's future development."
+  },
+  {
+   "id": 232,
+   "unit": "3-10",
+   "en": "Scientists studying the coronavirus noted tangible differences in how it affects various entities within the population, publishing their findings in reference journals."
+  },
+  {
+   "id": 233,
+   "unit": "3-10",
+   "en": "The amiable barber, known for his eccentric collection of ship models, nostalgically recalled when the ferry traffic was much heavier on the river."
+  },
+  {
+   "id": 234,
+   "unit": "3-10",
+   "en": "During the feast, the saintly old woman spoke critically about how modern society has diluted traditional values while serving melon slices."
+  },
+  {
+   "id": 235,
+   "unit": "3-10",
+   "en": "The thruster mechanism underwent rigorous testing, with engineers switching between different alloy components to achieve optimal wattage output."
+  },
+  {
+   "id": 236,
+   "unit": "3-10",
+   "en": "Snobbish critics dismissed the artist's opaque paintings, unaware they memorialized his nostalgic childhood memories of watching spiders build webs."
+  },
+  {
+   "id": 237,
+   "unit": "3-10",
+   "en": "Sulfur deposits found on the estate created a traffic problem as trucks shipped the valuable mineral to processing plants."
+  },
+  {
+   "id": 238,
+   "unit": "3-10",
+   "en": "The eccentric inventor proudly displayed his pigeon-shaped alloy sculpture while discussing how to save energy by switching to more efficient lighting."
+  },
+  {
+   "id": 239,
+   "unit": "3-10",
+   "en": "Cordial negotiations between the ferry company and local authorities resulted in concrete plans to upgrade the memorial pier."
+  },
+  {
+   "id": 240,
+   "unit": "3-10",
+   "en": "The barber shop's nostalgic decor featured vintage ship memorabilia alongside modern electrical switches and wattage meters."
+  },
+  {
+   "id": 241,
+   "unit": "3-11",
+   "en": "The attorney verbally dictated the legal documents while the clerk loaded them into the fax machine, creating piles of paperwork that overlapped on the desk."
+  },
+  {
+   "id": 242,
+   "unit": "3-11",
+   "en": "During the therapy session, the adolescent described how corrosive family conflicts had gradually eroded his immune system's vigor."
+  },
+  {
+   "id": 243,
+   "unit": "3-11",
+   "en": "The entrepreneur's gross miscalculation about household expenses became apparent when reviewing his financial assets at year's end."
+  },
+  {
+   "id": 244,
+   "unit": "3-11",
+   "en": "Scientists conducted an expedition to study the mercurial vapours rising from the volcanic chest-like formations in the region."
+  },
+  {
+   "id": 245,
+   "unit": "3-11",
+   "en": "The institution's curriculum supplemented traditional learning with vigorous physical activities to boost students' immune systems."
+  },
+  {
+   "id": 246,
+   "unit": "3-11",
+   "en": "Behind veiled doors, the feudal lord suspiciously monitored his apparently obedient servants through the lens of a hidden camera."
+  },
+  {
+   "id": 247,
+   "unit": "3-11",
+   "en": "The therapeutic ingredients in the milky solution helped console patients suffering from appalling skin corrosion."
+  },
+  {
+   "id": 248,
+   "unit": "3-11",
+   "en": "Automatic cassette players lined the avenue outside the music store, their overlapping melodies creating a mosaic of sound."
+  },
+  {
+   "id": 249,
+   "unit": "3-11",
+   "en": "The defiant young man challenged the dictatorial rules of his household, claiming they corroded his personal freedom."
+  },
+  {
+   "id": 250,
+   "unit": "3-11",
+   "en": "Through the lens of modern medicine, doctors now view vigorous exercise as a crucial supplement to traditional therapy."
+  },
+  {
+   "id": 251,
+   "unit": "3-11",
+   "en": "The accountant asserted that all financial documents should be properly audited before being deleted from the system, as transient records could lead to legal complications."
+  },
+  {
+   "id": 252,
+   "unit": "3-11",
+   "en": "During the revival of traditional garment manufacturing, the entrepreneur patented a spherical design for clothing storage that originated from studying galactic formations."
+  },
+  {
+   "id": 253,
+   "unit": "3-11",
+   "en": "The fairylike parachutist made a graceful stride down the aircraft aisle before her collision with the cargo cart caused her to dissolve into laughter."
+  },
+  {
+   "id": 254,
+   "unit": "3-11",
+   "en": "Scientists studying influenza at the equatorial research station needed to unload delicate equipment carefully to avoid damage to their spinal support systems."
+  },
+  {
+   "id": 255,
+   "unit": "3-11",
+   "en": "The commanding officer's assertion about the transient nature of the conflict didn't console families who had lost loved ones in the recent collision."
+  },
+  {
+   "id": 256,
+   "unit": "3-11",
+   "en": "As the catering service prepared meals for the galactic symposium, they specified using only dissolvable utensils to minimize waste in the fragile ecosystem."
+  },
+  {
+   "id": 257,
+   "unit": "3-11",
+   "en": "The auditor's acquaintance with patent law proved vital when reviewing the revived company's financial statements and accounting practices."
+  },
+  {
+   "id": 258,
+   "unit": "3-11",
+   "en": "Wormlike patterns in the soil caught the farmer's attention as he raked the acreage, reminding him of the fairy tales his grandmother used to tell."
+  },
+  {
+   "id": 259,
+   "unit": "3-11",
+   "en": "The visa application process required applicants to assert they had no owing debts to the government before their documents could be processed."
+  },
+  {
+   "id": 260,
+   "unit": "3-11",
+   "en": "During the studio's revival period, artists created spherical sculptures that seemed to dissolve into the gallery space, playing with viewers' perceptions of dimension."
+  },
+  {
+   "id": 261,
+   "unit": "3-12",
+   "en": "The epidemiologist presented empirical evidence regarding the imminent threat of a new epidemic, pleading with officials not to postpone preventive measures that could diminish infection rates."
+  },
+  {
+   "id": 262,
+   "unit": "3-12",
+   "en": "In the palace archives, miniature models of mills and barns provided integral documentation of agricultural practices underlying the region's economic development."
+  },
+  {
+   "id": 263,
+   "unit": "3-12",
+   "en": "The princess showed remarkable empathy when greeting starving villagers, her princely demeanor contrasting with the penal conditions in the poky little barn where they took refuge."
+  },
+  {
+   "id": 264,
+   "unit": "3-12",
+   "en": "As the laptop's whirling fan grew louder, the archivist worked diligently to refute claims that the historical documents had been drowned in the recent flood."
+  },
+  {
+   "id": 265,
+   "unit": "3-12",
+   "en": "The miller's dumb decision to button his cotton shirt improperly became the subject of local gossip, alternatively viewed as either amusing or evidence of diminishing mental faculties."
+  },
+  {
+   "id": 266,
+   "unit": "3-12",
+   "en": "Medical researchers discovered the virus primarily attacks the liver, with orientation sessions helping doctors empathize with patients facing imminent health crises."
+  },
+  {
+   "id": 267,
+   "unit": "3-12",
+   "en": "The penal code regarding workplace safety underwent integral revisions after multiple instances of workers being drowned in whirlpools at the textile mills."
+  },
+  {
+   "id": 268,
+   "unit": "3-12",
+   "en": "Starvation and epidemic diseases were underlying factors in the peasant rebellion, though historical accounts alternatively attribute it to the princess's limp leadership."
+  },
+  {
+   "id": 269,
+   "unit": "3-12",
+   "en": "The archivist's plea to preserve the palace's miniature art collection was met with empathy, despite the imminent need to demolish parts of the structure."
+  },
+  {
+   "id": 270,
+   "unit": "3-12",
+   "en": "Empirical studies showed how the epidemic diminished cognitive functions, with patients often greeting doctors dumbly before collapsing limply to the stairs."
+  }
+ ]
+}

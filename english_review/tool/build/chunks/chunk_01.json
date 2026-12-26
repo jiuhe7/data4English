@@ -1,0 +1,471 @@
+{
+ "unit_vocabulary": {
+  "1-13": [
+   "gamble | gambler | gambling",
+   "scale | scalable | scaler",
+   "reservoir | reservoired | reservoirless",
+   "appendix | append | appendage",
+   "refund | refundable | refunder",
+   "surge | surging | surgeless",
+   "lid | lidded | lidless",
+   "spray | sprayer | sprayable",
+   "gown | gowned | gownless",
+   "grain | grainy | grainless",
+   "enterprise | enterprising | enterpriser",
+   "terror | terrorize | terroristic",
+   "blueprint | blueprinting | blueprintless",
+   "script | scripted | scriptless",
+   "prior | priority | priorly",
+   "orbit | orbital | orbiter",
+   "publicity | publicize | public",
+   "arrogant | arrogance | arrogantly",
+   "velocity | velocious | velocimeter",
+   "ecology | ecological | ecologically",
+   "pad | padded | padding",
+   "alternate | alternation | alternately"
+  ],
+  "1-14": [
+   "exert | exertion | exertive",
+   "trifle | trifler | trifling",
+   "southwest | southwestern | southwestward",
+   "motion | motional | motionless",
+   "collaborate | collaboration | collaborative",
+   "detector | detect | detectable",
+   "obstruct | obstruction | obstructive",
+   "bind | binding | bindable",
+   "electron | electronic | electronically",
+   "hinge | hinged | hingeless",
+   "avert | aversion | avertible",
+   "brutal | brutality | brutally",
+   "bin | binned | binless",
+   "applause | applaud | applaudable",
+   "inhale | inhalation | inhalable",
+   "ideology | ideological | ideologically",
+   "canal | canalize | canalless",
+   "fossil | fossilize | fossilized",
+   "paw | pawed | pawless",
+   "blame | blamable | blameless",
+   "barbecue | barbecued | barbecueless",
+   "civil | civility | civilly",
+   "buffet | buffeted | buffetless",
+   "deplete | depletion | depletive",
+   "peep | peeper | peeping"
+  ],
+  "1-15": [
+   "bucket | bucketed | bucketless",
+   "drawer | drawered | drawerless",
+   "volume | voluminous | volumize",
+   "overflow | overflowing | overflowable",
+   "fancy | fanciful | fancily",
+   "elite | elitism | elitist",
+   "revenge | revengeful | revengeless",
+   "eyebrow | eyebrowed | eyebrowless",
+   "erroneous | error | erroneously",
+   "humid | humidity | humidly"
+  ],
+  "2-16": [
+   "avail | availability | available",
+   "knit | knitting | knitter",
+   "departure | depart | departed",
+   "ally | alliance | allied",
+   "eclipse | ecliptic | eclipsing",
+   "substitute | substitution | substitutable",
+   "sector | sectoral | sectorization",
+   "split | splitting | splittable",
+   "straightforward | straightforwardly | straightforwardness",
+   "via | viaduct | viatic",
+   "gulf | gulfy | gulfweed",
+   "field | fielding | fieldwork",
+   "exaggerate | exaggeration | exaggerated",
+   "ashore | ashoreward | ashores",
+   "formulate | formulation | formulated",
+   "crude | crudeness | crudity",
+   "siren | sirenic | sirenize",
+   "synthetic | synthesis | synthesize"
+  ],
+  "2-17": [
+   "export | exporter | exportable",
+   "tremendous | tremendously | tremendousness",
+   "revelation | revelatory | reveal",
+   "heighten | height | heightened",
+   "earnest | earnestly | earnestness",
+   "loose | loosen | loosely",
+   "copper | coppery | copperize",
+   "assume | assumption | assumed",
+   "transmission | transmit | transmissible",
+   "stream | streaming | streamy",
+   "unity | unify | unitary",
+   "devise | deviser | devisable",
+   "frontier | frontiersman | frontierless",
+   "wrist | wristlet | wristy",
+   "hemisphere | hemispheric | hemispherical",
+   "napkin | napkined | napkinless",
+   "prominent | prominence | prominently",
+   "paperback | paperbacked | paperbacking",
+   "erase | eraser | erasable",
+   "triple | triply | tripleness",
+   "submerge | submergence | submerged",
+   "fee | feebase | feedable",
+   "flourish | flourishing | flourisher"
+  ],
+  "2-18": [
+   "protocol | protocolary | protocolist",
+   "constituent | constituency | constitute",
+   "spring | springy | springless",
+   "circulate | circulation | circulatory",
+   "flour | floury | flourless",
+   "say | saying | sayable",
+   "occur | occurrence | occurring",
+   "merit | meritorious | meritless",
+   "chronic | chronically | chronicity",
+   "machinery | machine | machinist",
+   "justify | justification | justifiable",
+   "transmit | transmission | transmittable",
+   "inclusive | inclusion | inclusively",
+   "bud | budding | budless",
+   "solemn | solemnity | solemnize"
+  ],
+  "2-19": [
+   "verge | verging | vergeless",
+   "slogan | sloganeer | sloganize",
+   "kin | kinship | kinless",
+   "trunk | trunkful | trunkless",
+   "amend | amendment | amendable",
+   "controversial | controversy | controversially",
+   "jolly | jollity | jollify",
+   "vehicle | vehicular | vehiculate",
+   "crisp | crispness | crisply",
+   "holder | holdership | holderless",
+   "cluster | clustering | clustered",
+   "misery | miserable | miserably",
+   "strip | stripper | strippable",
+   "handbook | handbookish | handbookless",
+   "cab | cabbie | cabless",
+   "lay | layer | layman",
+   "tanker | tankerful | tankerless",
+   "dine | diner | dining",
+   "sentiment | sentimental | sentimentally",
+   "disclose | disclosure | disclosable",
+   "outlook | outlooker | outlookless",
+   "snap | snappy | snapness",
+   "inject | injection | injectable",
+   "tuition | tuitional | tuitionless"
+  ],
+  "2-20": [
+   "prudent | prudence | prudently",
+   "foreigner | foreign | foreignness",
+   "constant | constancy | constantly",
+   "glamor | glamorous | glamorize",
+   "investment | invest | investable",
+   "submit | submission | submittable",
+   "intensive | intensively | intensiveness",
+   "rot | rotten | rotting",
+   "hose | hosepipe | hoseless",
+   "remedy | remedial | remediless",
+   "extravagant | extravagance | extravagantly",
+   "defence | defend | defensible",
+   "intact | intactness | intactly",
+   "stance | stanced | stanceless",
+   "bait | baiter | baiting",
+   "parade | parader | paradeless",
+   "tame | tamer | tamely",
+   "mediate | mediation | mediately"
+  ],
+  "2-21": [
+   "assault | assailant",
+   "crisis | critical",
+   "compliment | complimentary",
+   "questionnaire | question",
+   "catastrophe | catastrophic",
+   "repression | repressive",
+   "liquor | liquorice",
+   "organic | organism",
+   "format | formation",
+   "articulate | articulation",
+   "deed | indeed",
+   "clerk | clerical",
+   "exile | exiled",
+   "plateau | plate",
+   "sin | sinful",
+   "warehouse | ware",
+   "issue | issuer",
+   "sheet | sheeting",
+   "impair | impairment",
+   "exotic | exoticism",
+   "transplant | transplantation",
+   "payment | pay",
+   "feasible | feasibility"
+  ],
+  "2-22": [
+   "transition | transit",
+   "sober | sobriety",
+   "reign | reigning",
+   "squirrel | squirrelly",
+   "particle | particular",
+   "cereal | cerebral",
+   "soluble | solubility",
+   "verify | verification",
+   "voltage | volt",
+   "marginal | margin",
+   "wool | woolen",
+   "overturn | overturning",
+   "stake | stakeholder",
+   "towel | toweling"
+  ],
+  "2-23": [
+   "prevail | prevailing | prevalence",
+   "documentary | document",
+   "juvenile | juvenility",
+   "enrol | enrollment",
+   "tile | tiling",
+   "cashier | cash",
+   "headline | headliner",
+   "lubricate | lubrication | lubricant",
+   "nitrogen | nitrogenous",
+   "seal | sealed",
+   "exclaim | exclamation | exclamatory",
+   "pose | poser",
+   "navy | naval",
+   "hail | hailer",
+   "ounce | ouncer",
+   "bride | bridal",
+   "oxide | oxidize",
+   "leaflet | leafleting",
+   "discreet | discretion",
+   "supper | supperless",
+   "up-to-date | update",
+   "tide | tidal",
+   "bibliography | bibliographic",
+   "sip | sipper",
+   "decorate | decoration | decorative",
+   "headquarters | headquarter"
+  ]
+ },
+ "sentences": [
+  {
+   "id": 46,
+   "unit": "1-13",
+   "en": "The gamble to invest in semiconductor startups paid off, despite initial terror of market crashes."
+  },
+  {
+   "id": 47,
+   "unit": "1-13",
+   "en": "The blueprint included a pad to absorb orbit debris, a prior concern for the space station."
+  },
+  {
+   "id": 48,
+   "unit": "1-13",
+   "en": "His arrogant dismissal of the ecology report revealed a velocity of thought lacking depth."
+  },
+  {
+   "id": 49,
+   "unit": "1-14",
+   "en": "The detector's motion sensor failed, obstructing the team's effort to avert a brutal collision."
+  },
+  {
+   "id": 50,
+   "unit": "1-14",
+   "en": "The ideology of collaborating across borders exerted influence, even as political trifles threatened progress."
+  },
+  {
+   "id": 51,
+   "unit": "1-14",
+   "en": "The canal's fossil layers bound geological history to human engineering."
+  },
+  {
+   "id": 52,
+   "unit": "1-15",
+   "en": "The bucket list included visiting the greenhouse at the premier research facility, a molecule-level marvel."
+  },
+  {
+   "id": 53,
+   "unit": "1-15",
+   "en": "Her erroneous calculation depleted the budget, leaving the team in a deficit for progressive reforms."
+  },
+  {
+   "id": 54,
+   "unit": "1-15",
+   "en": "The identical twins' profiles diverged when one chose to shield endangered species, the other profit."
+  },
+  {
+   "id": 55,
+   "unit": "2-16",
+   "en": "The availability of synthetic materials has made it possible to formulate new building techniques that can withstand even the most hostile environments."
+  },
+  {
+   "id": 56,
+   "unit": "2-16",
+   "en": "She knitted a sweater while waiting for her departure flight, the rhythmic motion helping to ease her anxiety about the upcoming journey."
+  },
+  {
+   "id": 57,
+   "unit": "2-16",
+   "en": "The eclipse cast an eerie shadow over the gulf, making the usually straightforward navigation suddenly challenging for even experienced sailors."
+  },
+  {
+   "id": 58,
+   "unit": "2-16",
+   "en": "Researchers are trying to substitute crude oil with more environmentally friendly alternatives in the energy sector."
+  },
+  {
+   "id": 59,
+   "unit": "2-16",
+   "en": "The exaggerated claims about the product's benefits were quickly debunked when independent test results came ashore from the laboratory."
+  },
+  {
+   "id": 60,
+   "unit": "2-17",
+   "en": "The tremendous growth in export markets has heightened demand for copper-based products in the manufacturing sector."
+  },
+  {
+   "id": 61,
+   "unit": "2-17",
+   "en": "In all earnest, we must assume that the transmission of this disease could be prevented through better public health measures."
+  },
+  {
+   "id": 62,
+   "unit": "2-17",
+   "en": "The unity of purpose among team members was crucial in devising a solution to the frontier challenges they faced."
+  },
+  {
+   "id": 63,
+   "unit": "2-17",
+   "en": "Her prominent role in the research project was evident when she presented their findings at the international conference."
+  },
+  {
+   "id": 64,
+   "unit": "2-17",
+   "en": "The submarine was designed to submerge to incredible depths, making it a formidable tool for oceanic exploration."
+  },
+  {
+   "id": 65,
+   "unit": "2-18",
+   "en": "The protocol for handling such sensitive constituent data requires careful consideration of both ethical and practical implications."
+  },
+  {
+   "id": 66,
+   "unit": "2-18",
+   "en": "Chronic exposure to the machinery's noise has been shown to impair workers' hearing over time."
+  },
+  {
+   "id": 67,
+   "unit": "2-18",
+   "en": "The inclusive policy was justified as it allowed for a broader range of perspectives in the decision-making process."
+  },
+  {
+   "id": 68,
+   "unit": "2-18",
+   "en": "As spring circulation of nutrients begins, the once dormant buds start to show signs of life across the solemn landscape."
+  },
+  {
+   "id": 69,
+   "unit": "2-18",
+   "en": "The temporal nature of the alliance meant that all parties involved were constantly evaluating their positions."
+  },
+  {
+   "id": 70,
+   "unit": "2-19",
+   "en": "On the verge of bankruptcy, the company amended its controversial policies in a last-ditch effort to survive."
+  },
+  {
+   "id": 71,
+   "unit": "2-19",
+   "en": "The vehicle's crisp handling made it ideal for navigating the cluster of narrow streets in the historic district."
+  },
+  {
+   "id": 72,
+   "unit": "2-19",
+   "en": "His misery was evident when he had to strip away layers of carefully constructed lies about his qualifications."
+  },
+  {
+   "id": 73,
+   "unit": "2-19",
+   "en": "The exotic plants in the greenhouse required precise conditions, with temperature and humidity needing constant monitoring."
+  },
+  {
+   "id": 74,
+   "unit": "2-19",
+   "en": "After the transplant surgery, the medical team emphasized the importance of following the rehabilitation protocol exactly."
+  },
+  {
+   "id": 75,
+   "unit": "2-20",
+   "en": "Prudent investors typically diversify their portfolios to protect against potential market downturns."
+  },
+  {
+   "id": 76,
+   "unit": "2-20",
+   "en": "The extravagant defense budget was difficult to justify when basic social services were being cut."
+  },
+  {
+   "id": 77,
+   "unit": "2-20",
+   "en": "Her intact reputation in academic circles stood in stark contrast to the scandal that had engulfed her political career."
+  },
+  {
+   "id": 78,
+   "unit": "2-20",
+   "en": "The parade of new technologies at the exhibition demonstrated the constant innovation driving the industry forward."
+  },
+  {
+   "id": 79,
+   "unit": "2-20",
+   "en": "Mediate solutions often prove most effective in resolving long-standing disputes between competing factions."
+  },
+  {
+   "id": 80,
+   "unit": "2-21",
+   "en": "The assault on traditional values during the cultural crisis provoked strong reactions from conservative groups."
+  },
+  {
+   "id": 81,
+   "unit": "2-21",
+   "en": "Organic farming methods have gained popularity as consumers become more concerned about what goes into their food."
+  },
+  {
+   "id": 82,
+   "unit": "2-21",
+   "en": "His articulate defense of the proposal helped overcome initial skepticism among the board members."
+  },
+  {
+   "id": 83,
+   "unit": "2-21",
+   "en": "The warehouse fire was a catastrophe that impaired the company's ability to meet its delivery commitments."
+  },
+  {
+   "id": 84,
+   "unit": "2-21",
+   "en": "Exotic species introduced without proper controls can sometimes wreak havoc on local ecosystems."
+  },
+  {
+   "id": 85,
+   "unit": "2-22",
+   "en": "The transition to renewable energy sources requires sober assessment of both technological capabilities and economic realities."
+  },
+  {
+   "id": 86,
+   "unit": "2-22",
+   "en": "Reign of the new policy was marked by marginal improvements in some areas but disappointing results in others."
+  },
+  {
+   "id": 87,
+   "unit": "2-22",
+   "en": "Verification of the experimental results was complicated by the soluble nature of some key compounds."
+  },
+  {
+   "id": 88,
+   "unit": "2-22",
+   "en": "The marginal notes in the ancient manuscript provided valuable clues about the scribe's thought process."
+  },
+  {
+   "id": 89,
+   "unit": "2-22",
+   "en": "Stakeholders expressed concerns that the proposed changes might overturn years of established practice."
+  },
+  {
+   "id": 90,
+   "unit": "2-23",
+   "en": "Documentary evidence prevailed in court, leading to termination of the controversial contract."
+  }
+ ]
+}

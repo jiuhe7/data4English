@@ -1,0 +1,300 @@
+{
+ "unit_vocabulary": {
+  "6-12": [
+   "humor | humorous | humorously",
+   "shoot | shooter | shooting",
+   "throat | throatiness | throaty",
+   "lap | lapping | lapped",
+   "bottom | bottomless | bottomed",
+   "pronounce | pronunciation | pronounced",
+   "emperor | emperorship",
+   "term | terminology | termed",
+   "band | banded | banding",
+   "bully | bullying | bullied",
+   "pork | porky",
+   "dialog | dialogic | dialogical",
+   "glue | glued | gluing",
+   "remain | remainder | remaining",
+   "cucumber | ",
+   "instrument | instrumental | instrumentally",
+   "attend | attendance | attentive",
+   "trade | trader | trading",
+   "athlete | athletic | athletically"
+  ],
+  "6-13": [
+   "remind | reminder | reminded",
+   "bat | batting | batted",
+   "pardon | pardonable | pardoned",
+   "guard | guardian | guarded",
+   "pale | paleness | palely",
+   "coast | coastal | coasted",
+   "rope | roped | roping",
+   "blouse | ",
+   "tape | taped | taping",
+   "fair | fairness | fairly",
+   "folk | folklore | folksy",
+   "wing | winged | winging",
+   "purpose | purposeful | purposely",
+   "shut | shutdown | shutting",
+   "sand | sandy | sanded",
+   "desert | deserted | desertion",
+   "bleed | bleeding | bled",
+   "nod | nodded | nodding",
+   "praise | praiseworthy | praised",
+   "force | forceful | forcibly",
+   "sore | soreness | sorely",
+   "madam | ",
+   "narrow | narrowness | narrowly",
+   "click | clicking | clicked",
+   "enemy | ",
+   "mobile | mobility | mobilize",
+   "standard | standardize | standardized",
+   "pot | potter | potted",
+   "hole | hollow | holed",
+   "article | articulate | articulation",
+   "soldier | soldiery | soldierly",
+   "sentence | sentencing | sentenced",
+   "repair | reparable | repaired",
+   "biscuit | ",
+   "silver | silvery | silvered",
+   "scare | scared | scary",
+   "wonder | wonderful | wondrous",
+   "instruction | instruct | instructive",
+   "lantern | ",
+   "theater | theatrical | theatrically",
+   "citizen | citizenship",
+   "rocket | rocketing | rocketed",
+   "gymnasium | gym | gymnastic",
+   "socialism | socialist | socialistic",
+   "awful | awfulness | awfully",
+   "slim | slimness | slimly"
+  ]
+ },
+ "sentences": [
+  {
+   "id": 946,
+   "unit": "6-12",
+   "en": "While often admired for his athletically built frame, the athlete’s greatest strength lay in his strategic acumen and psychological resilience."
+  },
+  {
+   "id": 947,
+   "unit": "6-13",
+   "en": "Although she had reminded him countless times, his persistent forgetfulness necessitated a more permanent reminder in the form of an automated alert system."
+  },
+  {
+   "id": 948,
+   "unit": "6-13",
+   "en": "While batting practice is often viewed as routine, the coach emphasized that each swing must be purposeful and technically precise to build muscle memory."
+  },
+  {
+   "id": 949,
+   "unit": "6-13",
+   "en": "Because the crime was considered politically motivated, the decision to issue a pardon was widely debated as either a pardonable act of mercy or a grave miscarriage of justice."
+  },
+  {
+   "id": 950,
+   "unit": "6-13",
+   "en": "Although the guardian remained vigilant, the child’s curiosity led them to circumvent the most guarded boundaries with astonishing ease."
+  },
+  {
+   "id": 951,
+   "unit": "6-13",
+   "en": "Though his paleness was initially attributed to fatigue, subsequent examinations revealed a deeper, more chronic condition."
+  },
+  {
+   "id": 952,
+   "unit": "6-13",
+   "en": "Because of rising sea levels, the construction of coastal defenses has become an urgent priority in many coasted communities."
+  },
+  {
+   "id": 953,
+   "unit": "6-13",
+   "en": "Despite being roped securely, the cargo shifted during transit, prompting concerns about the adequacy of current roping techniques."
+  },
+  {
+   "id": 954,
+   "unit": "6-13",
+   "en": "Although the blouse appeared modest in design, its embroidered details bespoke a craftsmanship seldom found in mass-produced garments."
+  },
+  {
+   "id": 955,
+   "unit": "6-13",
+   "en": "Since the taped confession contradicted earlier statements, its admissibility in court became a focal point of legal contention."
+  },
+  {
+   "id": 956,
+   "unit": "6-13",
+   "en": "Although fairness remains a universally endorsed principle, its practical implementation often reveals systemic biases that go unnoticed."
+  },
+  {
+   "id": 957,
+   "unit": "6-13",
+   "en": "While rooted in ancient traditions, contemporary folklore continues to evolve, often blending folk motifs with modern sociopolitical narratives."
+  },
+  {
+   "id": 958,
+   "unit": "6-13",
+   "en": "Because the bird was winged yet grounded, the vet suspected an injury not visible from superficial inspection."
+  },
+  {
+   "id": 959,
+   "unit": "6-13",
+   "en": "Although he claimed to act with a higher purpose, many questioned whether his supposedly purposeful actions were in fact purposely manipulative."
+  },
+  {
+   "id": 960,
+   "unit": "6-13",
+   "en": "Even though the factory shutdown was temporary, its economic repercussions rippled through the region for months."
+  },
+  {
+   "id": 961,
+   "unit": "6-13",
+   "en": "Although the cabinet appeared wooden, closer inspection revealed a sandy texture suggesting it had been heavily sanded for a rustic finish."
+  },
+  {
+   "id": 962,
+   "unit": "6-13",
+   "en": "While many travelers idealize deserts as mystical landscapes, their deserted vastness often conceals harsh and unforgiving conditions."
+  },
+  {
+   "id": 963,
+   "unit": "6-13",
+   "en": "Because the patient continued bleeding despite pressure, emergency intervention was required before he bled out completely."
+  },
+  {
+   "id": 964,
+   "unit": "6-13",
+   "en": "Though the speaker nodded in agreement throughout the discussion, her later actions contradicted the nodding signals she had given."
+  },
+  {
+   "id": 965,
+   "unit": "6-13",
+   "en": "Although widely praised for his humanitarian work, the foundation's finances—once audited—revealed less praiseworthy practices."
+  },
+  {
+   "id": 966,
+   "unit": "6-13",
+   "en": "Even though the officer appeared calm, his voice remained forceful, forcibly asserting control over an escalating situation."
+  },
+  {
+   "id": 967,
+   "unit": "6-13",
+   "en": "Because of the soreness in her joints, she moved so slowly and sorely that others began to express concern for her well-being."
+  },
+  {
+   "id": 968,
+   "unit": "6-13",
+   "en": "Though she addressed the gathering as “Madam Chair,” it became evident that the informal tone of the debate undermined her authority."
+  },
+  {
+   "id": 969,
+   "unit": "6-13",
+   "en": "Because the vehicle narrowly avoided the barrier, its narrowness proved to be an unexpected advantage in the tight alley."
+  },
+  {
+   "id": 970,
+   "unit": "6-13",
+   "en": "Although the link was clicked by thousands, the low engagement rate suggested the clicked title had been misleading."
+  },
+  {
+   "id": 971,
+   "unit": "6-13",
+   "en": "Though the enemy remained hidden, intercepted communications confirmed that their strategy had shifted from defense to offense."
+  },
+  {
+   "id": 972,
+   "unit": "6-13",
+   "en": "Because mobility has become synonymous with economic opportunity, any policy that restricts movement is now viewed as inherently unjust."
+  },
+  {
+   "id": 973,
+   "unit": "6-13",
+   "en": "Although standardized tests aim to measure student ability, critics argue that the process of standardization marginalizes creative thought."
+  },
+  {
+   "id": 974,
+   "unit": "6-13",
+   "en": "Though originally intended for cooking, the pot was repurposed by the potter into a decorative item, now proudly displayed as a potted plant container."
+  },
+  {
+   "id": 975,
+   "unit": "6-13",
+   "en": "Since the wall had been holed by shrapnel, it no longer offered sufficient protection to those taking cover."
+  },
+  {
+   "id": 976,
+   "unit": "6-13",
+   "en": "While the article articulated a bold thesis, its lack of empirical support weakened the overall impact of its articulation."
+  },
+  {
+   "id": 977,
+   "unit": "6-13",
+   "en": "Although he had never seen combat, his soldierly demeanor and precise soldiery drills left little doubt as to his military discipline."
+  },
+  {
+   "id": 978,
+   "unit": "6-13",
+   "en": "Even though the defendant pleaded for leniency, the sentencing judge imposed a punishment more severe than expected, leaving the sentenced man in disbelief."
+  },
+  {
+   "id": 979,
+   "unit": "6-13",
+   "en": "Although the damage appeared extensive, the engineer determined that the structure was still reparable without total reconstruction."
+  },
+  {
+   "id": 980,
+   "unit": "6-13",
+   "en": "While the biscuits appeared ordinary, their texture and flavor betrayed the work of a seasoned artisan trained in traditional methods."
+  },
+  {
+   "id": 981,
+   "unit": "6-13",
+   "en": "Though the frame was silvered rather than pure silver, its silvery glow lent an air of elegance to the otherwise plain photograph."
+  },
+  {
+   "id": 982,
+   "unit": "6-13",
+   "en": "Even though she claimed to be brave, the slightest noise made her visibly scared, confirming that her fears were not merely imaginary but deeply ingrained."
+  },
+  {
+   "id": 983,
+   "unit": "6-13",
+   "en": "Although the landscape itself was unremarkable, the wonder it evoked in her was so profound that it seemed almost wondrous in its serenity."
+  },
+  {
+   "id": 984,
+   "unit": "6-13",
+   "en": "Although the instruction was terse, its instructive value lay in its clarity and precision, which left no room for ambiguity."
+  },
+  {
+   "id": 985,
+   "unit": "6-13",
+   "en": "While the lantern flickered faintly in the wind, its symbolic importance illuminated the path far more than its physical light ever could."
+  },
+  {
+   "id": 986,
+   "unit": "6-13",
+   "en": "Even though the theatrical production was modest in budget, the actors' theatrically exaggerated expressions gave it unexpected emotional depth."
+  },
+  {
+   "id": 987,
+   "unit": "6-13",
+   "en": "Although the citizen had long since emigrated, her sense of citizenship remained so strong that she continued to vote in national elections."
+  },
+  {
+   "id": 988,
+   "unit": "6-13",
+   "en": "Though the rocket was launched successfully, its rocketing trajectory deviated just slightly, prompting immediate recalibration of future launch protocols."
+  },
+  {
+   "id": 989,
+   "unit": "6-13",
+   "en": "Because the gymnasium lacked air conditioning, the athletes' gymnastic routines were performed under extremely taxing conditions."
+  },
+  {
+   "id": 990,
+   "unit": "6-13",
+   "en": "Although socialism is often discussed in theoretical terms, its socialistic implementations vary widely, reflecting diverse cultural contexts."
+  }
+ ]
+}

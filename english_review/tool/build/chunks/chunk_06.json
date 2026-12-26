@@ -1,0 +1,402 @@
+{
+ "unit_vocabulary": {
+  "3-13": [
+   "boot | booting | booted",
+   "cement | cementation | cementitious",
+   "chess | chessboard | chesslike",
+   "furnish | furnishing | furnished",
+   "spacious | spaciousness | spaciously",
+   "jungle | jungly",
+   "pistol | pistols",
+   "subtle | subtlety | subtly",
+   "host | hosting | hosted",
+   "legitimate | legitimacy | legitimately",
+   "hostess | hostesses",
+   "pension | pensioner | pensionable",
+   "strenuous | strenuousness | strenuously",
+   "tailor | tailoring | tailored",
+   "simultaneous | simultaneity | simultaneously",
+   "tug | tugboat | tugging",
+   "slave | slavery | slavish",
+   "trunk | trunks",
+   "conjunction | conjunctive",
+   "adopt | adoption | adoptive",
+   "clause | clauses",
+   "trumpet | trumpeter",
+   "lure | lurement | luring",
+   "rainbow | rainbows | rainbowlike",
+   "irritate | irritation | irritating",
+   "projector | projectors",
+   "divert | diversion | diverting",
+   "geometry | geometric | geometrically",
+   "bachelor | bachelorship",
+   "explanation | explain | explanatory",
+   "cooperative | cooperation | cooperatively",
+   "laboratory | laboratories",
+   "metaphor | metaphorical | metaphorically"
+  ],
+  "3-14": [
+   "deduce | deduction | deducible",
+   "motor | motorize | motorized",
+   "naught | naughtiness | naughty",
+   "botany | botanist | botanical",
+   "pirate | piracy | piratical",
+   "gut | guts | gutless",
+   "ski | skier | skiing",
+   "sideways | ",
+   "wit | witty | wittily",
+   "paddle | paddler | paddling",
+   "conscientious | conscientiousness | conscientiously",
+   "cope | coping",
+   "remnant | remnants",
+   "costume | costumer | costumed",
+   "crowd | crowding | crowded",
+   "raid | raider",
+   "flavor | flavorful | flavorless",
+   "miracle | miraculous | miraculously",
+   "consistent | consistency | consistently",
+   "pear | pearlike",
+   "mourn | mourning | mournful",
+   "slice | slicer | sliced",
+   "tiresome | tiresomeness | tiresomely",
+   "cruel | cruelty | cruelly"
+  ],
+  "3-15": [
+   "allegiance | allegiant",
+   "thorough | thoroughness | thoroughly",
+   "assess | assessment | assessable",
+   "honorable | honor | honorably",
+   "alike | alikeness",
+   "acquisition | acquire | acquisitive",
+   "kettle | kettles",
+   "stationery | stationary",
+   "shorthand | shorthand",
+   "vacant | vacancy | vacantly",
+   "plaster | plastering | plastered",
+   "mud | muddy | muddiness",
+   "widow | widowed | widowhood",
+   "tomb | tombs",
+   "magnify | magnification | magnified",
+   "lag | lagging | lagged",
+   "combine | combination | combined",
+   "haste | hasten | hasty",
+   "illuminate | illumination | illuminated",
+   "symphony | symphonic",
+   "nickname | nicknames",
+   "poll | polling | polled",
+   "afterward | ",
+   "notwithstanding | ",
+   "entitle | entitlement | entitled",
+   "nail | nails | nailed",
+   "cue | cues",
+   "sniff | sniffer | sniffy",
+   "poisonous | poison | poisonously",
+   "dental | dentist | dentally",
+   "breed | breeder | breeding",
+   "aviation | aviator | aviation",
+   "disperse | dispersion | dispersed",
+   "slot | slots | slotted",
+   "duration | durational",
+   "induce | induction | induced"
+  ],
+  "4-1": [
+   "caution | cautious | cautiously",
+   "zoom | zoomable | zooming",
+   "centimetre | centimetric | centimetrically",
+   "twist | twisted | twistingly",
+   "foam | foamy | foamless",
+   "wreck | wreckage | wrecked",
+   "comrade | comradeship | comradely",
+   "wrap | wrapper | wrapped",
+   "democratic | democracy | democratically",
+   "overall | overalls | overalled",
+   "shrink | shrinkage | shrinkable",
+   "cape | caped | capeless",
+   "brow | browed | browless",
+   "complaint | complain | complaining",
+   "disable | disability | disabled",
+   "detail | detailed | detailing",
+   "inward | inwardly | inwardness",
+   "aeroplane | aeroplanist | aeroplaneless",
+   "civilian | civilianize | civilianized",
+   "grope | groping | groper",
+   "adequate | adequacy | adequately",
+   "navigation | navigate | navigational",
+   "sly | slyness | slyly",
+   "gossip | gossiper | gossipy",
+   "stab | stabber | stabbing",
+   "surrender | surrenderee | surrendering",
+   "expend | expenditure | expendable",
+   "module | modular | modularly",
+   "cock | cocked | cockless",
+   "despise | despisal | despised",
+   "conform | conformity | conformable",
+   "icon | iconic | iconically",
+   "compass | compassable | compassed",
+   "clash | clashing | clashingly"
+  ],
+  "4-2": [
+   "unify | unification | unified",
+   "suck | sucker | sucking",
+   "backward | backwardness",
+   "pace | pacing | paced",
+   "characterize | characterization | characteristic",
+   "spectacle | spectacles | spectacular",
+   "practice | practitioner | practical",
+   "maid | maiden",
+   "ore | ores",
+   "sponsor | sponsorship | sponsored",
+   "lick | licking | licked",
+   "consolidate | consolidation | consolidated",
+   "deduct | deduction | deductible",
+   "toss | tosser | tossing",
+   "smuggle | smuggler | smuggled",
+   "reckless | recklessness | recklessly",
+   "pupil | pupils",
+   "buzz | buzzer | buzzing",
+   "suit | suiting | suited",
+   "comic | comedy | comical",
+   "scent | scented | scentless",
+   "reptile | reptilian",
+   "transistor | transistors",
+   "weed | weedy | weedless",
+   "intercourse | ",
+   "utmost | ",
+   "recollect | recollection | recollected",
+   "rage | raging",
+   "distribute | distribution | distributed",
+   "nuisance | nuisances",
+   "ground | grounding | grounded",
+   "browse | browser | browsing",
+   "implement | implementation | implemented",
+   "commute | commuter | commuting"
+  ]
+ },
+ "sentences": [
+  {
+   "id": 271,
+   "unit": "3-13",
+   "en": "The newly furnished laboratory adopted a cooperative approach, where researchers simultaneously worked on geometric models while the projector displayed rainbow-like data visualizations."
+  },
+  {
+   "id": 272,
+   "unit": "3-13",
+   "en": "In the spacious jungle lodge, the hostess legitimately explained the pension clauses to the retired tailor, who had strenuously worked his whole life in cement factories."
+  },
+  {
+   "id": 273,
+   "unit": "3-13",
+   "en": "The chess tournament host subtly diverted attention from the irritating sound of tugboats outside by metaphorically comparing the game strategies to geometric patterns."
+  },
+  {
+   "id": 274,
+   "unit": "3-13",
+   "en": "The adoptive parents legally finalized the adoption while their booted child played with miniature trunks under the rainbow-colored projector light."
+  },
+  {
+   "id": 275,
+   "unit": "3-13",
+   "en": "The pensioner's tailored suit and legitimate explanation about chess strategies created a subtle yet interesting diversion during the hosted laboratory tour."
+  },
+  {
+   "id": 276,
+   "unit": "3-13",
+   "en": "Simultaneous demonstrations in the furnished laboratory showed how cement mixtures could be geometrically structured while cooperative teams analyzed the data."
+  },
+  {
+   "id": 277,
+   "unit": "3-13",
+   "en": "The jungle resort hostess legitimately adopted new clauses to improve pension plans for employees who had worked strenuously in their tailoring department."
+  },
+  {
+   "id": 278,
+   "unit": "3-13",
+   "en": "During the chess tournament hosted in the spacious hall, the projector displayed rainbow-like patterns that metaphorically represented different game strategies."
+  },
+  {
+   "id": 279,
+   "unit": "3-13",
+   "en": "The laboratory's cooperative research on cement mixtures legitimately adopted new geometric approaches to improve construction materials."
+  },
+  {
+   "id": 280,
+   "unit": "3-13",
+   "en": "The booted professor's explanation about chess strategies created an interesting diversion during the hosted laboratory tour, where rainbow-colored projections illustrated geometric concepts."
+  },
+  {
+   "id": 281,
+   "unit": "3-14",
+   "en": "The botanist deduced from the plant remnants that pirates had raided the island recently, their cruel actions leaving the local community in mourning."
+  },
+  {
+   "id": 282,
+   "unit": "3-14",
+   "en": "With conscientious effort, the costumed skier coped with the tiresome sideways winds while crossing the frozen lake, miraculously avoiding the crowded patches of thin ice."
+  },
+  {
+   "id": 283,
+   "unit": "3-14",
+   "en": "The witty paddler consistently navigated the motorized boat through pear-shaped buoys, his deductions about the water currents proving accurate despite the cruel weather conditions."
+  },
+  {
+   "id": 284,
+   "unit": "3-14",
+   "en": "From the sliced plant samples and gut contents of local fish, researchers deduced the botanical composition of the island's ecosystem before the pirate raid."
+  },
+  {
+   "id": 285,
+   "unit": "3-14",
+   "en": "The mourners' costumes bore remnants of their cultural traditions as they conscientiously paddled sideways around the lake in a miraculous display of unity."
+  },
+  {
+   "id": 286,
+   "unit": "3-14",
+   "en": "The naughty child's cruel prank with sliced pears left the botanist's research in disarray, though she coped with the situation wittily."
+  },
+  {
+   "id": 287,
+   "unit": "3-14",
+   "en": "Through consistent observation, the scientist deduced that motorized boats were affecting the lake's botanical life, leaving mournful remnants of once-thriving plants."
+  },
+  {
+   "id": 288,
+   "unit": "3-14",
+   "en": "The pirate raid's cruel aftermath was evident in the crowd's mourning, though miraculously, some costumed performers still managed to stage a witty show."
+  },
+  {
+   "id": 289,
+   "unit": "3-14",
+   "en": "From the gut samples and plant remnants, researchers conscientiously pieced together how the island's ecosystem had coped with consistent climate changes."
+  },
+  {
+   "id": 290,
+   "unit": "3-14",
+   "en": "The tiresome work of slicing pear samples for botanical analysis was miraculously eased when a witty assistant arrived with a motorized slicer."
+  },
+  {
+   "id": 291,
+   "unit": "3-15",
+   "en": "The honorable dentist thoroughly assessed the patient's dental health, notwithstanding the vacant look in the widow's eyes as she clutched her stationery."
+  },
+  {
+   "id": 292,
+   "unit": "3-15",
+   "en": "With allegiant haste, the aviation team combined their expertise to illuminate the runway, their efforts magnified by the symphony of roaring engines."
+  },
+  {
+   "id": 293,
+   "unit": "3-15",
+   "en": "The breeder's acquisition of poisonous snakes induced panic among polled neighbors, who sniffed suspiciously at the muddy footprints leading to the tomb."
+  },
+  {
+   "id": 294,
+   "unit": "3-15",
+   "en": "In shorthand notes, the journalist recorded how the plastered walls of the old house alike bore the nails of generations, each slot telling its own story."
+  },
+  {
+   "id": 295,
+   "unit": "3-15",
+   "en": "The widowed teacher conscientiously assessed each student's work at her stationery-covered desk, the duration of her grading illuminated only by a single kettle-warmed lamp."
+  },
+  {
+   "id": 296,
+   "unit": "3-15",
+   "en": "Aviation experts dispersed to assess the damage, their thorough investigation notwithstanding the lag in official reports from the polled witnesses."
+  },
+  {
+   "id": 297,
+   "unit": "3-15",
+   "en": "The symphony's magnified sound induced a hasty evacuation when poisonous fumes were detected, leaving the concert hall vacant afterward."
+  },
+  {
+   "id": 298,
+   "unit": "3-15",
+   "en": "With allegiant precision, the dental team worked to combine emergency procedures, their efforts nicknamed \"The Great Tooth Rescue\" by polled staff members."
+  },
+  {
+   "id": 299,
+   "unit": "3-15",
+   "en": "The breeder's thorough notes on snake breeding induced new safety protocols, which were nailed to every door notwithstanding initial objections."
+  },
+  {
+   "id": 300,
+   "unit": "3-15",
+   "en": "In the muddy field afterward, the aviator's widow stood vacantly by his tomb, the duration of her mourning illuminated only by flickering lanterns."
+  },
+  {
+   "id": 301,
+   "unit": "4-1",
+   "en": "The cautious pilot navigated through the wreckage of the aeroplane, zooming in centimetrically to examine the twisted metal while wrapped in his cape against the foamy sea spray."
+  },
+  {
+   "id": 302,
+   "unit": "4-1",
+   "en": "Democratic leaders urged comrades to exercise caution when assessing civilian complaints about inadequate navigation systems that had caused several ships to wreck along the cape."
+  },
+  {
+   "id": 303,
+   "unit": "4-1",
+   "en": "With inward dread but outward composure, the disabled veteran detailed how the sly gossip about his injuries had stabbed at his dignity, nearly inducing him to surrender to despair."
+  },
+  {
+   "id": 304,
+   "unit": "4-1",
+   "en": "The overalled mechanic cautiously examined the shrunken module of the wrecked aeroplane, his brow furrowed as he measured each centimetre of twisted wiring."
+  },
+  {
+   "id": 305,
+   "unit": "4-1",
+   "en": "Despite despising the conformist attitudes of his comrades, the caped navigator conformed to democratic procedures when reporting the clash between civilian and military aviation standards."
+  },
+  {
+   "id": 306,
+   "unit": "4-1",
+   "en": "The iconic compass design on the aeroplane's navigation module had failed catastrophically, its wreckage now surrounded by foamy waves that crashed against the cape."
+  },
+  {
+   "id": 307,
+   "unit": "4-1",
+   "en": "Civilians complained about inadequate safety measures as they groped through the twisted wreckage, while democratic officials cautioned against hasty conclusions about what had caused the aeroplane to crash."
+  },
+  {
+   "id": 308,
+   "unit": "4-1",
+   "en": "The overalled workers expended great effort to recover the aeroplane's black box from the foamy waters near the cape, their brows sweating despite the cool sea breeze."
+  },
+  {
+   "id": 309,
+   "unit": "4-1",
+   "en": "With sly precision, the investigator zoomed in on each centimetre of the wrecked module, his detailed assessment clashing with the official report about what had disabled the navigation system."
+  },
+  {
+   "id": 310,
+   "unit": "4-1",
+   "en": "The democratic committee cautiously reviewed expenditures on aeroplane navigation systems, their detailed report wrapping up months of investigation into why so many civilian flights had ended in wreckage."
+  },
+  {
+   "id": 311,
+   "unit": "4-2",
+   "en": "The unified mining company implemented new safety practices, characterizing their operations with utmost caution to avoid reckless accidents that could turn their pupils into widows."
+  },
+  {
+   "id": 312,
+   "unit": "4-2",
+   "en": "While browsing through smuggled comics, the maid recollected how the buzzing sound of transistors used to pace her childhood before she became a commuting practitioner in the city."
+  },
+  {
+   "id": 313,
+   "unit": "4-2",
+   "en": "The sponsored athlete tossed his sweaty suit aside with reckless abandon, licking his lips at the scent of victory while spectators watched this peculiar spectacle through their spectacles."
+  },
+  {
+   "id": 314,
+   "unit": "4-2",
+   "en": "Grounded in practical experience, the mining engineer deducted that the distributed ore samples needed consolidation before they could be properly characterized for commercial use."
+  },
+  {
+   "id": 315,
+   "unit": "4-2",
+   "en": "The comic reptile show became a nuisance when raging spectators started tossing weeds at performers, creating a spectacle that the organizers hadn't practiced for."
+  }
+ ]
+}

@@ -1,0 +1,390 @@
+{
+ "unit_vocabulary": {
+  "4-10": [
+   "lash | lasher | lashing",
+   "spur | spurless | spurred",
+   "spectator | spectate | spectatorial",
+   "drawback | draw | back",
+   "reciprocal | reciprocity | reciprocally",
+   "garage | garageless | garaged",
+   "concede | concession | conceding",
+   "bond | bondage | bonded",
+   "summarize | summary | summarized",
+   "fabricate | fabrication | fabricated",
+   "precision | precise | precisely",
+   "landlord | landlady | landlordism",
+   "emigrate | emigration | emigrant",
+   "accumulate | accumulation | accumulative",
+   "disorder | disordered | disorderly",
+   "cyberspace | cyber | spatial",
+   "bench | bencher | benchless",
+   "plight | plighted | plightless",
+   "jury | juror | juryless",
+   "volcano | volcanic | volcanically",
+   "latent | latency | latently",
+   "intervene | intervention | intervening",
+   "evade | evasion | evasive",
+   "scheme | schemer | schematic",
+   "productive | productivity | productively",
+   "pyramid | pyramidal | pyramidally",
+   "casual | casualty | casually",
+   "mainland | mainlander | mainlandless"
+  ],
+  "4-11": [
+   "latitude | latitudinal | latitudinally",
+   "celebrity | celebrate | celebrated",
+   "liability | liable | liableness",
+   "missing | miss | missable",
+   "penetrate | penetration | penetrative",
+   "catalog | cataloger | catalogued",
+   "arch | arched | archless",
+   "jam | jammed | jammy",
+   "confer | conference | conferrable",
+   "lease | leasable | leased",
+   "graze | grazer | grazing",
+   "litre | litric | litrically",
+   "graceful | grace | gracefully",
+   "concede | concession | conceding",
+   "rhetoric | rhetorical | rhetorically",
+   "forum | forumer | forumless",
+   "insult | insulting | insultingly",
+   "basement | baseless | basemented",
+   "retention | retain | retentive",
+   "zigzag | zigzagged | zigzaggingly",
+   "constitution | constitutional | constitutionally",
+   "sink | sinkable | sinking",
+   "portfolio | portfolioc | portfolioless",
+   "composition | compose | compositional",
+   "unanimous | unanimity | unanimously",
+   "rouse | rouser | rousing",
+   "imagination | imagine | imaginative",
+   "testimony | testify | testimonial",
+   "courtesy | courteous | courteously",
+   "redeem | redemption | redeemable",
+   "religion | religious | religiously",
+   "fling | flinger | flinging",
+   "assembly | assemble | assembled"
+  ],
+  "4-7": [
+   "corridor | corridors",
+   "adjective | adjectival | adjectivally",
+   "obstruction | obstruct | obstructive",
+   "proceed | proceeding | procedural",
+   "dazzle | dazzler | dazzling",
+   "ignite | ignition | ignitable",
+   "intermediate | intermediation | intermediately",
+   "glitter | glittering | glittery",
+   "pest | pests | pestilent",
+   "hybrid | hybridization | hybridized",
+   "behalf | ",
+   "texture | textural | textured",
+   "deplore | deploration | deplorable",
+   "defer | deferment | deferrable",
+   "regime | regimes",
+   "remainder | remain | remaining",
+   "suspend | suspension | suspended",
+   "acquaintance | acquaint | acquainted",
+   "colonial | colony | colonially",
+   "dignity | dignify | dignified",
+   "rub | rubbing | rubbed",
+   "lane | lanes",
+   "surveillance | surveil",
+   "underlying | underlie",
+   "tempt | temptation | tempting",
+   "royal | royalty | royally",
+   "tilt | tilted | tilting",
+   "spade | spades",
+   "hypocrisy | hypocrite | hypocritical",
+   "mechanical | mechanics | mechanically"
+  ],
+  "4-8": [
+   "subjective | subjectivity | subjectively",
+   "magistrate | magistracy | magisterial",
+   "plug | plugs | plugged",
+   "forehead | foreheads",
+   "elegant | elegance | elegantly",
+   "incur | incurrence | incurred",
+   "compute | computation | computational",
+   "fuel | fuels | fueled",
+   "plural | plurality | plurally",
+   "bullet | bullets | bulleted",
+   "opponent | opponents",
+   "anonymous | anonymity | anonymously",
+   "alleviate | alleviation | alleviative",
+   "pest | pests | pestilential",
+   "culminate | culmination | culminating",
+   "screen | screening | screened",
+   "forth | forthcoming",
+   "chunk | chunks | chunky",
+   "hammer | hammering | hammered",
+   "model | modeling | modeled",
+   "stadium | stadiums",
+   "centigrade | ",
+   "contradict | contradiction | contradictory",
+   "marvelous | marvel | marvelously",
+   "course | courses",
+   "blossom | blossoming | blossomed",
+   "pendulum | pendulums | pendular",
+   "colonial | colony | colonially",
+   "silicon | silicone | siliceous",
+   "porch | porches",
+   "enormous | enormity | enormously",
+   "impulse | impulsiveness | impulsive",
+   "dim | dimness | dimly",
+   "license | licensing | licensed",
+   "insurance | insure | insurable"
+  ],
+  "4-9": [
+   "despatch | despatcher | despatched",
+   "tick | ticker | ticking",
+   "correlate | correlation | correlative",
+   "orthodox | orthodoxy | orthodoxly",
+   "contingent | contingency | contingently",
+   "limb | limbed | limbless",
+   "rim | rimmed | rimless",
+   "compensate | compensation | compensatory",
+   "imaginary | imagination | imaginarily",
+   "depict | depiction | depictive",
+   "clip | clipper | clipped",
+   "marble | marbled | marbleless",
+   "counter | counteract | countered",
+   "govern | government | governable",
+   "embryo | embryonic | embryonically",
+   "dwell | dweller | dwelling",
+   "hawk | hawker | hawkish",
+   "analytic | analysis | analytically",
+   "overhear | overhearer | overheard",
+   "flash | flasher | flashy",
+   "hip | hipped | hipless",
+   "sample | sampler | sampled",
+   "durable | durability | durably"
+  ]
+ },
+ "sentences": [
+  {
+   "id": 361,
+   "unit": "4-7",
+   "en": "The dazzling glitter of royal jewels in the corridor tempted many, though surveillance cameras suspended from the tilted ceiling served as an obstructive reminder against theft."
+  },
+  {
+   "id": 362,
+   "unit": "4-7",
+   "en": "Mechanical spades proceeded to dig through the textured soil on behalf of the colonial regime, their underlying purpose remaining a hypocritical secret to the acquainted workers."
+  },
+  {
+   "id": 363,
+   "unit": "4-7",
+   "en": "Intermediate analysis revealed deplorable pest control methods, with hybridized species rubbing against the dignity of local ecosystems in the remaining forest lanes."
+  },
+  {
+   "id": 364,
+   "unit": "4-7",
+   "en": "The procedural delay deferred the ignition ceremony, while royal representatives waited in the glittering corridor, their tilted crowns reflecting light mechanically."
+  },
+  {
+   "id": 365,
+   "unit": "4-7",
+   "en": "On behalf of the suspended regime, acquainted officials deplored the obstructive tactics used in adjacent colonial lanes, where surveillance had been temptingly lax."
+  },
+  {
+   "id": 366,
+   "unit": "4-7",
+   "en": "The textured surface of the royal spade rubbed mechanically against the tilted pavement, proceeding to uncover underlying hypocrisy in the colonial administration."
+  },
+  {
+   "id": 367,
+   "unit": "4-7",
+   "en": "Intermediate surveillance revealed tempting gaps in the glittering corridor's security, though remaining dignitaries maintained their dignified composure throughout the deferred ceremony."
+  },
+  {
+   "id": 368,
+   "unit": "4-7",
+   "en": "The acquainted mechanic proceeded with ignition tests in the tilted vehicle lane, his textured gloves rubbing against the obstructive machinery on behalf of the colonial regime."
+  },
+  {
+   "id": 369,
+   "unit": "4-7",
+   "en": "Hybrid pests in the royal gardens created deplorable conditions, their underlying threat suspended only by mechanical interventions that glittered in the surveillance lights."
+  },
+  {
+   "id": 370,
+   "unit": "4-7",
+   "en": "The deferred proceeding regarding colonial land rights revealed textured layers of hypocrisy, as acquainted officials tilted between dignity and deception in their glittering chambers."
+  },
+  {
+   "id": 371,
+   "unit": "4-8",
+   "en": "The magistrate's subjective ruling on the plugged fuel pump case incurred enormous public criticism, though the elegant lawyer attempted to alleviate concerns by computing the exact centigrade measurements of the overheated engine."
+  },
+  {
+   "id": 372,
+   "unit": "4-8",
+   "en": "Anonymous opponents hammered the colonial model of governance during stadium screenings, their contradictory arguments blossoming into full debates that culminated in licensed protests."
+  },
+  {
+   "id": 373,
+   "unit": "4-8",
+   "en": "Computational analysis of silicon-based components alleviated initial pest problems in the modeled porch design, though bulleted reports still showed chunks of contradictory data."
+  },
+  {
+   "id": 374,
+   "unit": "4-8",
+   "en": "The forthcoming insurance course examined how impulsive decisions in dim lighting conditions could lead to unlicensed modifications of pendulum-based mechanisms."
+  },
+  {
+   "id": 375,
+   "unit": "4-8",
+   "en": "Marvelous blossoms on the courthouse porch swung like natural pendulums in the breeze, their elegant movements contradicting the hammered chunks of concrete nearby."
+  },
+  {
+   "id": 376,
+   "unit": "4-8",
+   "en": "Colonial-era silicon measurements, computed in centigrade rather than Fahrenheit, showed enormous variations that ultimately culminated in modern insurance standards for temperature-sensitive equipment."
+  },
+  {
+   "id": 377,
+   "unit": "4-8",
+   "en": "The anonymous magistrate's subjective ruling on the licensed stadium food vendors alleviated some concerns, though opponents hammered home contradictory points about insurance requirements."
+  },
+  {
+   "id": 378,
+   "unit": "4-8",
+   "en": "Pest control models for silicon chip manufacturing blossomed into a full course of study, with forthcoming lectures on how to compute proper pesticide measurements in centigrade temperatures."
+  },
+  {
+   "id": 379,
+   "unit": "4-8",
+   "en": "The elegant pendulum's dim but marvelous swings across the colonial porch contradicted modern computational models of physics, fueling academic debates."
+  },
+  {
+   "id": 380,
+   "unit": "4-8",
+   "en": "Insurance providers licensed to operate in the stadium incurred enormous costs when impulsive decisions led to improperly screened electrical equipment causing pest infestations in the silicon-based control systems."
+  },
+  {
+   "id": 381,
+   "unit": "4-9",
+   "en": "The orthodox government dispatched analysts to correlate marble trade data with embryonic economic trends, their clipped reports dwelling on durable market strategies."
+  },
+  {
+   "id": 382,
+   "unit": "4-9",
+   "en": "Imaginary depictions of limbless dwellers in flashy hipster attire countered the marbled halls of power, their sampled voices overheard by contingent observers."
+  },
+  {
+   "id": 383,
+   "unit": "4-9",
+   "en": "The hawkish governor's compensatory measures for rimmed ceramic losses were analytically durable, though ticked off as imaginary by orthodox economists."
+  },
+  {
+   "id": 384,
+   "unit": "4-9",
+   "en": "Despatched to sample dwelling conditions, the limbed researchers' clipped notes depicted a marbleless society governed by flashy but durable counter-narratives."
+  },
+  {
+   "id": 385,
+   "unit": "4-9",
+   "en": "Embryonic trade policies correlated with orthodox compensation models, their durable frameworks dwelling analytically on imaginary market contingencies."
+  },
+  {
+   "id": 386,
+   "unit": "4-9",
+   "en": "The overheard conversation between marble merchants and hip dwellers depicted a flashy yet durable counter-culture to orthodox governance."
+  },
+  {
+   "id": 387,
+   "unit": "4-9",
+   "en": "Sampled data from rimmed containers ticked off all boxes for durability, though analysts dispatched to verify found imaginary discrepancies in the reports."
+  },
+  {
+   "id": 388,
+   "unit": "4-9",
+   "en": "Orthodox compensation for clipped wages governed the contingent workforce, their durable protests dwelling on the imaginary promises of flashy politicians."
+  },
+  {
+   "id": 389,
+   "unit": "4-9",
+   "en": "The limbed hawk's analytic depiction of marble trade contingencies countered orthodox theories, its durable arguments dispatched to all government offices."
+  },
+  {
+   "id": 390,
+   "unit": "4-9",
+   "en": "Flashy but durable hip-wear samples overheard in the marble halls depicted an imaginary counter-culture to the dispatched orthodox dress code."
+  },
+  {
+   "id": 391,
+   "unit": "4-10",
+   "en": "The landlord conceded that the fabricated bench in the garage had precise measurements, though its drawback became apparent when spectators accumulated around it disorderly."
+  },
+  {
+   "id": 392,
+   "unit": "4-10",
+   "en": "Volcanic activity on the mainland spurred productive discussions among jurors about intervening in the plighted region, with summarized reports showing reciprocal damage."
+  },
+  {
+   "id": 393,
+   "unit": "4-10",
+   "en": "The emigrant's latent scheme to evade jury duty was casually fabricated, its precision lashing back when spectatorial scrutiny revealed its evasive nature."
+  },
+  {
+   "id": 394,
+   "unit": "4-10",
+   "en": "Pyramidal structures in cyberspace accumulated disordered data, their drawback being how casually they could be fabricated without precise intervention."
+  },
+  {
+   "id": 395,
+   "unit": "4-10",
+   "en": "The landlady's reciprocal agreement with mainlanders about garage usage had productive results, though volcanic activity later spurred conceding its latent disorder."
+  },
+  {
+   "id": 396,
+   "unit": "4-10",
+   "en": "Spectators watched as the landlord's fabricated bench was lashed by volcanic winds, its precise measurements proving no match for nature's casual power."
+  },
+  {
+   "id": 397,
+   "unit": "4-10",
+   "en": "Jurors intervened when the emigrant's evasive scheme to accumulate mainland property was casually summarized, revealing its disordered pyramid structure."
+  },
+  {
+   "id": 398,
+   "unit": "4-10",
+   "en": "The reciprocal drawback of precise fabrication became apparent when volcanic activity spurred disordered accumulation of debris in the mainland garage."
+  },
+  {
+   "id": 399,
+   "unit": "4-10",
+   "en": "Productive discussions about intervening in the plighted region were casually summarized, though latent volcanic threats lashed at the edges of their plans."
+  },
+  {
+   "id": 400,
+   "unit": "4-10",
+   "en": "The mainlander's fabricated story about bench measurements was precisely countered by spectatorial evidence, its disordered details spurring jury intervention."
+  },
+  {
+   "id": 401,
+   "unit": "4-11",
+   "en": "The celebrity's testimony about jammed traffic in the basement forum lacked graceful rhetoric, though the assembled audience unanimously conceded its imaginative composition."
+  },
+  {
+   "id": 402,
+   "unit": "4-11",
+   "en": "At the constitutional conference, lawyers catalogued penetrating insults regarding leased properties, their zigzag arguments grazing the edges of religious courtesy."
+  },
+  {
+   "id": 403,
+   "unit": "4-11",
+   "en": "The celebrated architect's retention of latitude measurements proved vital when redeeming the sinking portfolio of arched structures along the coastal litric zone."
+  },
+  {
+   "id": 404,
+   "unit": "4-11",
+   "en": "Missing data in the grazing catalog roused suspicions about the basement assembly's liability, though imaginative testimony redeemed the forum's reputation."
+  },
+  {
+   "id": 405,
+   "unit": "4-11",
+   "en": "The religious leader's flinging of jammy fruit at the arched doorway insulted the gracious conference attendees, who unanimously demanded redemption through proper courtesy."
+  }
+ ]
+}

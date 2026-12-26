@@ -1,0 +1,63 @@
+{
+ "unit_vocabulary": {
+  "6-14": [
+   "concert | concerted",
+   "flat | flatten | flatness",
+   "mistake | mistaken | mistakenly",
+   "festival | festive | festivity",
+   "emergency | emergent",
+   "height | heightened | heighten",
+   "passport | ",
+   "lamp | lampstand",
+   "wheel | wheeled | wheeling",
+   "ring | ringing | rang/rung",
+   "spoon | spoonful | spooned",
+   "scissors | ",
+   "calendar | calendrical",
+   "museum | museology | museological",
+   "circle | circular | circulation",
+   "cough | coughing | coughed",
+   "medium | median | mediate",
+   "paint | painter | painting",
+   "restaurant | restaurateur",
+   "skate | skating | skater",
+   "knee | kneel | kneeling",
+   "hen | henhouse",
+   "postcard | ",
+   "badminton | ",
+   "baseball | ",
+   "stick | sticky | sticking",
+   "pilot | piloting | piloted",
+   "pull | pulling | pulled",
+   "radio | radioed",
+   "thirsty | thirst | thirstily",
+   "form | formation | formal",
+   "primary | primarily | primacy",
+   "bowl | bowling | bowled",
+   "quarter | quarterly",
+   "planet | planetary",
+   "whale | whaling",
+   "stamp | stamped | stamping",
+   "weigh | weight | weighty",
+   "cross | crossing | crosswise",
+   "pound | pounding | pounded",
+   "count | counting | countable",
+   "couch | couched",
+   "square | squarely | squareness",
+   "sandwich | sandwiched",
+   "prize | prized | prizing"
+  ]
+ },
+ "sentences": [
+  {
+   "id": 1036,
+   "unit": "6-14",
+   "en": "Although the sandwich was hastily made, its flavor profile and texture revealed the chef’s experience, especially in the way the meats were sandwiched."
+  },
+  {
+   "id": 1037,
+   "unit": "6-14",
+   "en": "Since the trophy was highly prized among collectors, its eventual auction sparked fierce competition, with bidders prizing it not just for rarity, but for legacy."
+  }
+ ]
+}

@@ -1,0 +1,340 @@
+{
+ "unit_vocabulary": {
+  "6-10": [
+   "contrive | contrivance | contrived",
+   "probe | probing | probed",
+   "holy | holiness | holily",
+   "diligent | diligence | diligently",
+   "deposit | depositor | deposited",
+   "horizontal | horizontally | horizontalness",
+   "canteen | ",
+   "item | itemize | itemized",
+   "organism | organic | organically",
+   "weave | weaver | woven",
+   "auditorium | ",
+   "sprinkle | sprinkled | sprinkling",
+   "route | routing | routed",
+   "epoch | ",
+   "stereo | stereophonic | stereoscopy",
+   "tangle | tangled | tangling",
+   "facet | ",
+   "vinegar | ",
+   "dip | dipping | dipped",
+   "intense | intensity | intensely",
+   "chamber | ",
+   "objection | object | objectionable",
+   "frost | frosted | frostily",
+   "rear | rearing | reared",
+   "charter | chartered | chartering",
+   "beware | ",
+   "inevitable | inevitably | inevitability",
+   "body | bodily",
+   "wage | waged",
+   "mutual | mutually | mutuality",
+   "criterion | criteria",
+   "revise | revision | revised",
+   "withstand | ",
+   "biology | biological | biologically",
+   "tram | tramway",
+   "dairy | dairyman",
+   "dictation | dictate | dictatorial",
+   "cohesive | cohesion | cohesively",
+   "chop | chopped | chopping",
+   "stagger | staggered | staggering",
+   "halt | halted | halting",
+   "heritage | ",
+   "inherent | inherently | inherence",
+   "vulnerable | vulnerability | vulnerably",
+   "weary | weariness | wearily",
+   "peer | ",
+   "capture | captured | capturing",
+   "skull | ",
+   "choir | choirboy",
+   "chimney | ",
+   "dawn | dawning | dawned",
+   "resort | resorting | resorted",
+   "cocaine | ",
+   "torment | tormented | tormenting",
+   "rhythm | rhythmic | rhythmically",
+   "plot | plotted | plotting",
+   "quarantine | quarantined | quarantining",
+   "sophisticated | sophistication | sophisticatedly",
+   "finite | finiteness | finitely",
+   "invoke | invocation | invoked",
+   "whistle | whistling | whistled",
+   "shabby | shabbiness | shabbily"
+  ],
+  "6-11": [
+   "deviate | deviation | deviant",
+   "streamline | streamlined | streamliner",
+   "oppress | oppression | oppressive",
+   "badge | badged | badgeless",
+   "mayor | mayoral | mayorship",
+   "steak | steakhouse | steakless",
+   "menace | menacing | menacingly",
+   "manoeuvre | manoeuvrable | manoeuvred",
+   "fabric | fabricate | fabricated",
+   "parliament | parliamentary | parliamentarian",
+   "revolt | revolting | revolted",
+   "plague | plagued | plagueless",
+   "amplify | amplification | amplified",
+   "line | lined | lineless",
+   "geology | geologic | geologically",
+   "allege | allegation | alleged",
+   "presume | presumption | presumptive",
+   "clay | clayey | clayless",
+   "clinic | clinical | clinically",
+   "optical | optic | optically",
+   "stoop | stooped | stoopless",
+   "hollow | hollowed | hollowness",
+   "verdict | verdictive | verdictless",
+   "row | rower | rowed",
+   "arithmetic | arithmetical | arithmetically",
+   "nominal | nominate | nominally",
+   "dose | dosed | doseless",
+   "moderate | moderation | moderately",
+   "suffice | sufficiency | sufficient",
+   "harsh | harshness | harshly",
+   "scorn | scornful | scornfully",
+   "hierarchy | hierarchical | hierarchically",
+   "swell | swelling | swollen",
+   "modest | modesty | modestly",
+   "quiver | quivering | quiverful",
+   "preface | prefaced | prefaceless",
+   "immense | immensity | immensely",
+   "pioneer | pioneering | pioneered",
+   "suppose | supposition | supposed",
+   "guest | guestless | guested",
+   "medal | medaled | medalless",
+   "wound | wounded | woundless",
+   "sense | sensible | senseless"
+  ]
+ },
+ "sentences": [
+  {
+   "id": 856,
+   "unit": "6-10",
+   "en": "Materials selected for aerospace applications must withstand extreme thermal and mechanical stresses, necessitating rigorous testing protocols that simulate real-world operational conditions."
+  },
+  {
+   "id": 857,
+   "unit": "6-10",
+   "en": "Biological systems exhibit remarkable plasticity, allowing organisms to adapt biologically to environmental stressors through mechanisms that are both complex and finely regulated at the molecular level."
+  },
+  {
+   "id": 858,
+   "unit": "6-10",
+   "en": "The historic tramway, once a vital transportation artery, has been preserved as a cultural heritage site, symbolizing the evolution of urban mobility and its impact on socioeconomic development."
+  },
+  {
+   "id": 859,
+   "unit": "6-10",
+   "en": "Dictation exercises, often dismissed as archaic, continue to provide valuable insights into linguistic processing and cognitive function, particularly in studies of language acquisition and neurological disorders."
+  },
+  {
+   "id": 860,
+   "unit": "6-10",
+   "en": "The cohesive properties of polymer chains result from intermolecular forces that, when optimally balanced, impart both strength and flexibility to the resulting material."
+  },
+  {
+   "id": 861,
+   "unit": "6-10",
+   "en": "During culinary preparation, vegetables are chopped with precision to ensure uniform cooking times, an essential factor in achieving desired texture and flavor profiles in complex recipes."
+  },
+  {
+   "id": 862,
+   "unit": "6-10",
+   "en": "The staggered implementation of regulatory policies allowed industries to adjust progressively, minimizing economic disruption while fostering compliance through targeted incentives."
+  },
+  {
+   "id": 863,
+   "unit": "6-10",
+   "en": "Construction activities were halted temporarily following the identification of structural deficiencies, prompting a thorough investigation and subsequent remediation plan to ensure safety standards were met."
+  },
+  {
+   "id": 864,
+   "unit": "6-10",
+   "en": "Efforts to preserve cultural heritage must balance the inherent tension between maintaining historical authenticity and adapting to contemporary urban development pressures."
+  },
+  {
+   "id": 865,
+   "unit": "6-10",
+   "en": "Inherent biases in data collection methodologies were systematically identified and addressed through the application of advanced statistical controls, thereby enhancing the validity of research findings."
+  },
+  {
+   "id": 866,
+   "unit": "6-10",
+   "en": "Vulnerable populations, particularly those with limited access to healthcare, exhibit increased susceptibility to emerging infectious diseases, underscoring the necessity of targeted public health interventions."
+  },
+  {
+   "id": 867,
+   "unit": "6-10",
+   "en": "The athlete’s weariness, resulting from prolonged exertion, was exacerbated by inadequate recovery periods, highlighting the importance of integrating physiological monitoring into training regimens."
+  },
+  {
+   "id": 868,
+   "unit": "6-10",
+   "en": "Peer-reviewed journals serve as critical platforms for the dissemination of scientific knowledge, facilitating constructive critique and fostering collaborative advancements across disciplines."
+  },
+  {
+   "id": 869,
+   "unit": "6-10",
+   "en": "The capture of high-resolution satellite imagery enabled researchers to monitor environmental changes with unprecedented spatial and temporal precision."
+  },
+  {
+   "id": 870,
+   "unit": "6-10",
+   "en": "Analysis of the ancient skull revealed morphological features indicative of evolutionary adaptations that shed light on hominid phylogeny and migratory patterns."
+  },
+  {
+   "id": 871,
+   "unit": "6-10",
+   "en": "The choir’s performance, characterized by intricate harmonies and dynamic phrasing, demonstrated an advanced level of musical sophistication rarely achieved by amateur ensembles."
+  },
+  {
+   "id": 872,
+   "unit": "6-10",
+   "en": "Structural assessments indicated that the chimney required reinforcement to withstand increased wind loads, necessitating the implementation of engineering modifications."
+  },
+  {
+   "id": 873,
+   "unit": "6-10",
+   "en": "At dawn, the expedition team initiated the next phase of field research, capitalizing on optimal light conditions to conduct sensitive measurements."
+  },
+  {
+   "id": 874,
+   "unit": "6-10",
+   "en": "Faced with limited alternatives, policymakers resorted to emergency measures that, while controversial, were deemed necessary to address the unfolding crisis."
+  },
+  {
+   "id": 875,
+   "unit": "6-10",
+   "en": "Forensic analyses confirmed the presence of cocaine metabolites, providing crucial evidence in the ongoing investigation of illicit drug trafficking networks."
+  },
+  {
+   "id": 876,
+   "unit": "6-10",
+   "en": "The prisoner’s psychological torment, exacerbated by prolonged isolation, raised significant ethical concerns regarding humane treatment within correctional facilities."
+  },
+  {
+   "id": 877,
+   "unit": "6-10",
+   "en": "The rhythmic structure of the musical composition, characterized by irregular time signatures, challenged performers to maintain synchronization and expressive nuance."
+  },
+  {
+   "id": 878,
+   "unit": "6-10",
+   "en": "The novel’s intricate plot interwove themes of political intrigue and personal betrayal, reflecting broader societal tensions during the depicted era."
+  },
+  {
+   "id": 879,
+   "unit": "6-10",
+   "en": "Quarantine measures, though disruptive, proved effective in containing the spread of infectious diseases, emphasizing the importance of timely public health responses."
+  },
+  {
+   "id": 880,
+   "unit": "6-10",
+   "en": "The sophisticated computational model incorporated multifactorial data inputs, enabling more accurate predictions of climate change scenarios."
+  },
+  {
+   "id": 881,
+   "unit": "6-10",
+   "en": "Finite element analysis was employed to simulate stress distributions within the engineered components, providing critical insights into potential failure points."
+  },
+  {
+   "id": 882,
+   "unit": "6-10",
+   "en": "Invocation of canonical literature in theoretical discourse provided a foundational context that enriched contemporary interpretations of the subject matter."
+  },
+  {
+   "id": 883,
+   "unit": "6-10",
+   "en": "The whistle, signaling the commencement of the experiment, was carefully synchronized with automated data acquisition systems to ensure precise timing."
+  },
+  {
+   "id": 884,
+   "unit": "6-10",
+   "en": "Despite its shabby exterior, the building housed cutting-edge laboratories equipped with state-of-the-art instrumentation for advanced materials research."
+  },
+  {
+   "id": 885,
+   "unit": "6-11",
+   "en": "Although he attempted to deviate from established norms, his approach was ultimately constrained by institutional expectations."
+  },
+  {
+   "id": 886,
+   "unit": "6-11",
+   "en": "In order to enhance operational efficiency, the production process was thoroughly streamlined by a team of industrial engineers."
+  },
+  {
+   "id": 887,
+   "unit": "6-11",
+   "en": "The oppressive regime, while maintaining the appearance of order, systematically curtailed civil liberties under the guise of national security."
+  },
+  {
+   "id": 888,
+   "unit": "6-11",
+   "en": "The researcher, badged with credentials from multiple prestigious institutions, led the expedition into disputed territory."
+  },
+  {
+   "id": 889,
+   "unit": "6-11",
+   "en": "Owing to his long tenure and influential mayorship, urban policy underwent a significant transformation during his administration."
+  },
+  {
+   "id": 890,
+   "unit": "6-11",
+   "en": "Despite its reputation, the steakhouse failed to deliver a meal that met even minimal culinary standards."
+  },
+  {
+   "id": 891,
+   "unit": "6-11",
+   "en": "The constant menace of cyberattacks, especially those targeting financial systems, has necessitated a reevaluation of national security protocols."
+  },
+  {
+   "id": 892,
+   "unit": "6-11",
+   "en": "With a manoeuvre as subtle as it was strategic, the diplomat defused a potentially explosive international crisis."
+  },
+  {
+   "id": 893,
+   "unit": "6-11",
+   "en": "Although the data appeared credible, further investigation revealed that the entire report had been fabricated using synthetic sources."
+  },
+  {
+   "id": 894,
+   "unit": "6-11",
+   "en": "Parliamentary procedures, while complex and often arcane, remain essential to the legislative legitimacy of modern democracies."
+  },
+  {
+   "id": 895,
+   "unit": "6-11",
+   "en": "Despite its initial appeal, the movement began to lose momentum as its leaders became increasingly revolting to the general public."
+  },
+  {
+   "id": 896,
+   "unit": "6-11",
+   "en": "He was so plagued by doubts regarding the legitimacy of the findings that he eventually"
+  },
+  {
+   "id": 897,
+   "unit": "6-11",
+   "en": "withdrew his endorsement of the study."
+  },
+  {
+   "id": 898,
+   "unit": "6-11",
+   "en": "The acoustic engineer amplified the signal using a modified transducer that introduced minimal distortion."
+  },
+  {
+   "id": 899,
+   "unit": "6-11",
+   "en": "The document, meticulously lined with annotations in the margins, served as a testament to the scholar’s exhaustive review process."
+  },
+  {
+   "id": 900,
+   "unit": "6-11",
+   "en": "While the geologic composition of the region suggests long-term tectonic activity, surface indicators remain inconclusive."
+  }
+ ]
+}

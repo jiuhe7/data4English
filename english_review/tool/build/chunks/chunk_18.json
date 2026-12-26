@@ -1,0 +1,341 @@
+{
+ "unit_vocabulary": {
+  "6-10": [
+   "contrive | contrivance | contrived",
+   "probe | probing | probed",
+   "holy | holiness | holily",
+   "diligent | diligence | diligently",
+   "deposit | depositor | deposited",
+   "horizontal | horizontally | horizontalness",
+   "canteen | ",
+   "item | itemize | itemized",
+   "organism | organic | organically",
+   "weave | weaver | woven",
+   "auditorium | ",
+   "sprinkle | sprinkled | sprinkling",
+   "route | routing | routed",
+   "epoch | ",
+   "stereo | stereophonic | stereoscopy",
+   "tangle | tangled | tangling",
+   "facet | ",
+   "vinegar | ",
+   "dip | dipping | dipped",
+   "intense | intensity | intensely",
+   "chamber | ",
+   "objection | object | objectionable",
+   "frost | frosted | frostily",
+   "rear | rearing | reared",
+   "charter | chartered | chartering",
+   "beware | ",
+   "inevitable | inevitably | inevitability",
+   "body | bodily",
+   "wage | waged",
+   "mutual | mutually | mutuality",
+   "criterion | criteria",
+   "revise | revision | revised",
+   "withstand | ",
+   "biology | biological | biologically",
+   "tram | tramway",
+   "dairy | dairyman",
+   "dictation | dictate | dictatorial",
+   "cohesive | cohesion | cohesively",
+   "chop | chopped | chopping",
+   "stagger | staggered | staggering",
+   "halt | halted | halting",
+   "heritage | ",
+   "inherent | inherently | inherence",
+   "vulnerable | vulnerability | vulnerably",
+   "weary | weariness | wearily",
+   "peer | ",
+   "capture | captured | capturing",
+   "skull | ",
+   "choir | choirboy",
+   "chimney | ",
+   "dawn | dawning | dawned",
+   "resort | resorting | resorted",
+   "cocaine | ",
+   "torment | tormented | tormenting",
+   "rhythm | rhythmic | rhythmically",
+   "plot | plotted | plotting",
+   "quarantine | quarantined | quarantining",
+   "sophisticated | sophistication | sophisticatedly",
+   "finite | finiteness | finitely",
+   "invoke | invocation | invoked",
+   "whistle | whistling | whistled",
+   "shabby | shabbiness | shabbily"
+  ],
+  "6-9": [
+   "triangle | triangular | triangulate",
+   "arrow | arrowhead | arrowed",
+   "momentum | ",
+   "bias | biased | unbiased",
+   "mode | modal",
+   "lateral | laterally",
+   "sane | sanity | sanely",
+   "cliff | ",
+   "salvation | save",
+   "tractor | traction",
+   "cunning | cunningly",
+   "shaft | shafted",
+   "clockwise | ",
+   "session | ",
+   "mysterious | mystery | mysteriously",
+   "inference | infer | inferable",
+   "auction | auctioneer | auctioned",
+   "circus | circusy",
+   "slam | slammed | slamming",
+   "vase | ",
+   "quest | questing",
+   "ambassador | ambassadorship",
+   "album | ",
+   "odds | odd | oddly",
+   "queer | queerness | queerly",
+   "fragile | fragility | fragilely",
+   "decimal | decimalize | decimally",
+   "disguise | disguised | disguising",
+   "resent | resentment | resentful",
+   "conscious | consciousness | consciously",
+   "conversation | converse | conversational",
+   "overtake | overtaken",
+   "kidney | ",
+   "pine | pining",
+   "numerical | numerically | numeral",
+   "dwarf | dwarfish | dwarfed",
+   "greeting | greet | greeted",
+   "reservation | reserve | reserved",
+   "quart | ",
+   "migrate | migration | migratory",
+   "fixture | fix | fixed",
+   "rectify | rectification | rectified",
+   "bronze | bronzed",
+   "attribute | attribution | attributable"
+  ]
+ },
+ "sentences": [
+  {
+   "id": 811,
+   "unit": "6-9",
+   "en": "The queer anomaly in the dataset prompted a reevaluation of the underlying assumptions and methodological approach."
+  },
+  {
+   "id": 812,
+   "unit": "6-9",
+   "en": "The fragile equilibrium within the ecosystem was vulnerable to anthropogenic disturbances, necessitating robust conservation measures to preserve its fragility."
+  },
+  {
+   "id": 813,
+   "unit": "6-9",
+   "en": "The study quantified the fragility of cellular membranes under various stress conditions, demonstrating a fragile balance between stability and rupture."
+  },
+  {
+   "id": 814,
+   "unit": "6-9",
+   "en": "Numerical simulations were conducted using decimal precision algorithms to enhance the accuracy of computational fluid dynamics models."
+  },
+  {
+   "id": 815,
+   "unit": "6-9",
+   "en": "To prevent experimental bias, the research design incorporated disguised placebo controls, maintaining the integrity of the blinded study protocol."
+  },
+  {
+   "id": 816,
+   "unit": "6-9",
+   "en": "Participants expressed resentment toward the imposed restrictions, with the intensity of resentment measured via validated psychometric scales."
+  },
+  {
+   "id": 817,
+   "unit": "6-9",
+   "en": "The observed resentful attitudes among staff members were linked to organizational changes and perceived inequities in workload distribution."
+  },
+  {
+   "id": 818,
+   "unit": "6-9",
+   "en": "Patients were monitored for levels of consciousness during anesthesia to ensure safe and conscious awareness management throughout surgical procedures."
+  },
+  {
+   "id": 819,
+   "unit": "6-9",
+   "en": "A sustained conversation on ethical implications of artificial intelligence fostered an interdisciplinary dialogue among attending scholars."
+  },
+  {
+   "id": 820,
+   "unit": "6-9",
+   "en": "The autonomous vehicle successfully managed to overtake slower traffic by integrating real-time sensor data with predictive algorithms."
+  },
+  {
+   "id": 821,
+   "unit": "6-9",
+   "en": "Renal function was assessed by measuring kidney filtration rates, providing critical insight into the patient’s physiological status."
+  },
+  {
+   "id": 822,
+   "unit": "6-9",
+   "en": "The pine forest’s ecological succession was studied to understand species migration patterns and their adaptive responses to climate change."
+  },
+  {
+   "id": 823,
+   "unit": "6-9",
+   "en": "Numerical analysis revealed complex correlations among variables, with data processed numerically to ensure statistical robustness."
+  },
+  {
+   "id": 824,
+   "unit": "6-9",
+   "en": "The dwarfish morphology of certain plant species was hypothesized to confer adaptive advantages in high-altitude environments."
+  },
+  {
+   "id": 825,
+   "unit": "6-9",
+   "en": "Upon arrival, the research team was greeted by local experts who facilitated access to the study sites and logistical support."
+  },
+  {
+   "id": 826,
+   "unit": "6-9",
+   "en": "Reservation of laboratory resources was essential to coordinate the timing and availability of experimental apparatus."
+  },
+  {
+   "id": 827,
+   "unit": "6-9",
+   "en": "The experiment required exactly one quart of reagent to maintain consistent chemical concentrations throughout trials."
+  },
+  {
+   "id": 828,
+   "unit": "6-9",
+   "en": "Migratory patterns of avian species were tracked using GPS technology, revealing intricate routes and stopover sites critical for survival."
+  },
+  {
+   "id": 829,
+   "unit": "6-9",
+   "en": "Fixture installation within the facility adhered to stringent safety protocols, ensuring fixed positioning to prevent operational hazards."
+  },
+  {
+   "id": 830,
+   "unit": "6-9",
+   "en": "Engineers fixed critical errors in the software code, thereby stabilizing the system and enhancing overall functionality."
+  },
+  {
+   "id": 831,
+   "unit": "6-9",
+   "en": "The technician rectified voltage irregularities detected during routine maintenance, ensuring rectified electrical flow within specifications."
+  },
+  {
+   "id": 832,
+   "unit": "6-9",
+   "en": "The bronze alloy exhibited increased durability, with the bronzed surface resisting corrosion under harsh environmental conditions."
+  },
+  {
+   "id": 833,
+   "unit": "6-9",
+   "en": "The researchers attributed the anomalous climate trends to anthropogenic influences, substantiating the attribution through extensive data analysis."
+  },
+  {
+   "id": 834,
+   "unit": "6-10",
+   "en": "The research team contrived an elaborate experimental framework that not only addressed the initial hypotheses but also accounted for numerous confounding variables, thereby ensuring robustness in the final conclusions."
+  },
+  {
+   "id": 835,
+   "unit": "6-10",
+   "en": "Utilizing advanced probing techniques, the scientists were able to access previously unreachable regions of the cell, facilitating a deeper understanding of intracellular processes that had long eluded conventional methodologies."
+  },
+  {
+   "id": 836,
+   "unit": "6-10",
+   "en": "Throughout history, the notion of holiness has been invoked in diverse cultural contexts, often serving as a foundational concept that shapes religious doctrines and influences moral philosophy in profound and enduring ways."
+  },
+  {
+   "id": 837,
+   "unit": "6-10",
+   "en": "By working diligently over several months, the laboratory staff managed to optimize the reaction conditions, which resulted in a significantly higher yield without compromising the integrity of the synthesized compounds."
+  },
+  {
+   "id": 838,
+   "unit": "6-10",
+   "en": "Geological surveys revealed that the mineral deposits were horizontally stratified, indicating sedimentary processes that spanned several millennia and reflected complex environmental shifts during the epoch."
+  },
+  {
+   "id": 839,
+   "unit": "6-10",
+   "en": "In order to maintain nutritional balance, the institution’s canteen implemented a rigorous itemization of food components, ensuring that every meal met the established dietary criteria for health and safety."
+  },
+  {
+   "id": 840,
+   "unit": "6-10",
+   "en": "The organism’s ability to organically adapt to fluctuating environmental conditions was attributed to a sophisticated network of gene regulation mechanisms, which operated synergistically at multiple biological levels."
+  },
+  {
+   "id": 841,
+   "unit": "6-10",
+   "en": "The weaver’s craftsmanship was evident not only in the intricacy of the patterns but also in the way the fibers were woven together to maximize tensile strength while maintaining aesthetic appeal."
+  },
+  {
+   "id": 842,
+   "unit": "6-10",
+   "en": "During the conference held in the grand auditorium, the keynote speaker expounded on the implications of climate change, weaving together data from multiple disciplines to present a cohesive argument for urgent policy reform."
+  },
+  {
+   "id": 843,
+   "unit": "6-10",
+   "en": "Despite the tangled nature of the data set, the analysts employed advanced statistical models to disentangle underlying patterns, which revealed significant correlations previously obscured by noise and variability."
+  },
+  {
+   "id": 844,
+   "unit": "6-10",
+   "en": "The multifaceted approach to studying the gem included analysis of its optical facets, which provided insight into its provenance and contributed to establishing its authenticity within the broader context of mineralogical research."
+  },
+  {
+   "id": 845,
+   "unit": "6-10",
+   "en": "Experimental protocols required that samples be dipped repeatedly in solution to achieve saturation, with the dipping intervals meticulously timed to ensure consistency across all test groups."
+  },
+  {
+   "id": 846,
+   "unit": "6-10",
+   "en": "Given the intense environmental pressures exerted during the trial period, the structural integrity of the experimental chamber was continuously monitored to prevent catastrophic failure."
+  },
+  {
+   "id": 847,
+   "unit": "6-10",
+   "en": "Legislative chambers across the globe increasingly recognize the necessity of incorporating scientific expertise into policy-making, especially when addressing objectionable practices that threaten public welfare."
+  },
+  {
+   "id": 848,
+   "unit": "6-10",
+   "en": "The frosted glass panels, though aesthetically pleasing, posed significant challenges to thermal regulation within the building, necessitating innovative solutions to mitigate heat loss during winter months."
+  },
+  {
+   "id": 849,
+   "unit": "6-10",
+   "en": "The rear section of the vehicle was redesigned to improve aerodynamics and enhance occupant safety, reflecting a holistic approach to automotive engineering that integrates both form and function."
+  },
+  {
+   "id": 850,
+   "unit": "6-10",
+   "en": "By securing a charter that permitted international operations, the organization expanded its influence, allowing it to engage in mutual partnerships that bolstered economic and cultural exchanges across borders."
+  },
+  {
+   "id": 851,
+   "unit": "6-10",
+   "en": "Given the inevitability of technological disruption, businesses must inevitably adapt their operational strategies, embracing innovation while managing the risks associated with rapid change."
+  },
+  {
+   "id": 852,
+   "unit": "6-10",
+   "en": "Bodily responses to prolonged stress are complex and multifactorial, involving both neurological and hormonal pathways that interact dynamically to maintain homeostasis under adverse conditions."
+  },
+  {
+   "id": 853,
+   "unit": "6-10",
+   "en": "The labor union waged an extensive campaign advocating for workers’ rights, employing mutually reinforcing tactics such as organized strikes, public awareness drives, and legal challenges to influence policy reform."
+  },
+  {
+   "id": 854,
+   "unit": "6-10",
+   "en": "The study’s inclusion criteria were based on stringent scientific standards, ensuring that only participants who met all predefined benchmarks contributed data to the final analysis."
+  },
+  {
+   "id": 855,
+   "unit": "6-10",
+   "en": "Following a comprehensive revision of the original manuscript, the authors addressed peer reviewers’ critiques by incorporating additional experimental results and refining their theoretical framework."
+  }
+ ]
+}

@@ -1,0 +1,332 @@
+{
+ "unit_vocabulary": {
+  "5-3": [
+   "upright | uprightness | uprightly",
+   "rug | rugged | rugless",
+   "plagiarism | plagiarize | plagiaristic",
+   "offensive | offense | offensively",
+   "combination | combine | combinative",
+   "successive | succession | successively",
+   "merchant | merchandise | merchantable",
+   "carbohydrate | carbohydrated | carbohydrateless",
+   "portable | portability | portably",
+   "detain | detention | detainable",
+   "breast | breasted | breastless",
+   "fill | filler | filled",
+   "coalition | coalitional | coalitionist",
+   "pond | ponded | pondless",
+   "alien | alienate | alienly",
+   "stun | stunner | stunning",
+   "heal | healer | healing",
+   "tunnel | tunneled | tunnelless",
+   "prosperous | prosperity | prosperously",
+   "seed | seeded | seedless",
+   "slipper | slippered | slipperless",
+   "tendency | tend | tendential",
+   "scout | scouter | scoutless",
+   "bizarre | bizarrely | bizarreness",
+   "copyright | copyrighted | copyrightless",
+   "infer | inference | inferable",
+   "friction | frictional | frictionally",
+   "zip | zipped | zipper",
+   "ample | ampleness | amply",
+   "prey | preyer | preyed",
+   "evaporate | evaporation | evaporative",
+   "cite | citation | citable"
+  ],
+  "5-4": [
+   "paradise | paradisiac | paradisal",
+   "bar | barred | barless",
+   "current | currently | currency",
+   "statistics | statistical | statistically",
+   "oftentimes | often | oft",
+   "herald | heraldic | heraldry",
+   "amount | amountable | amounted",
+   "yawn | yawner | yawning",
+   "tempo | temporal | tempoed",
+   "reception | receptive | receptionist",
+   "synthesis | synthesize | synthetic",
+   "chain | chained | chainless",
+   "squeeze | squeezer | squeezing",
+   "aerial | aerially | aerialist",
+   "workshop | workshopless | workshopped",
+   "pharmacy | pharmaceutical | pharmacist",
+   "embody | embodiment | embodied",
+   "casualty | casual | casualtyless",
+   "luxury | luxurious | luxuriously",
+   "cave | caved | caveless",
+   "treaty | treat | treated",
+   "editorial | editor | editorially",
+   "perceive | perception | perceivable",
+   "sheer | sheerly | sheerness",
+   "dorm | dormitory | dormless",
+   "necessitate | necessity | necessitous",
+   "figure | figured | figureless",
+   "intimate | intimacy | intimately",
+   "parasite | parasitic | parasitically",
+   "layman | lay | layperson"
+  ],
+  "5-5": [
+   "hygiene | hygienic | hygienically",
+   "lord | lordship | lordless",
+   "indignant | indignation | indignantly",
+   "scholar | scholarly | scholarship",
+   "theoretical | theory | theoretically",
+   "propose | proposal | proposed",
+   "ivory | ivoried | ivoryless",
+   "preceding | precede | precedingly",
+   "handkerchief | handkerchiefless | handkerchiefed",
+   "conception | conceive | conceptual",
+   "conquer | conqueror | conquered",
+   "seam | seamless | seamed",
+   "equity | equitable | equitably",
+   "intermittent | intermission | intermittently",
+   "sound | soundless | sounded",
+   "scatter | scatterer | scattering",
+   "polar | polarity | polarly",
+   "sew | sewer | sewn",
+   "bald | baldness | baldly",
+   "conscience | conscientious | conscientiously",
+   "exception | exceptional | exceptionally",
+   "multiply | multiplication | multiplied",
+   "interface | interfaced | interfaceless",
+   "gorgeous | gorgeousness | gorgeously",
+   "pray | prayer | praying",
+   "somewhat | some | what",
+   "obesity | obese | obesely",
+   "amuse | amusement | amusing",
+   "permeate | permeation | permeable",
+   "peak | peaked | peakless",
+   "idiom | idiomatic | idiomatically",
+   "agony | agonize | agonizing",
+   "predator | predatory | predatorily"
+  ]
+ },
+ "sentences": [
+  {
+   "id": 496,
+   "unit": "5-3",
+   "en": "The upright merchant stood on his rugged rug, defending himself against plagiarism accusations while holding a portable device filled with copyrighted merchandise."
+  },
+  {
+   "id": 497,
+   "unit": "5-3",
+   "en": "In a bizarre succession of events, the alien spacecraft was detained near the coal pond after stunning scouts with its evaporative propulsion system."
+  },
+  {
+   "id": 498,
+   "unit": "5-3",
+   "en": "\"Combination of proper nutrition and healing techniques,\" the physician cited, \"can help reduce frictional injuries among breasted athletes,\" as he zipped up his medical bag."
+  },
+  {
+   "id": 499,
+   "unit": "5-3",
+   "en": "The prosperous publisher faced offensive allegations of successively printing plagiaristic works, though coalitionists argued this inference lacked ample evidence."
+  },
+  {
+   "id": 500,
+   "unit": "5-3",
+   "en": "Seedless grapes from the tunneled vineyards were merchantable at higher prices, their prosperity evaporating when copyright disputes arose over their cultivation technique."
+  },
+  {
+   "id": 501,
+   "unit": "5-3",
+   "en": "The detective's uprightness was stunning when he inferred the bizarre truth from seemingly unconnected citations about slippered footprints near the crime scene."
+  },
+  {
+   "id": 502,
+   "unit": "5-3",
+   "en": "Carbohydrate-rich diets tend to create frictional debates among nutritionists, with some healers citing ample evidence of their benefits while others prey on fears of weight gain."
+  },
+  {
+   "id": 503,
+   "unit": "5-3",
+   "en": "The coalition's portable water purification systems brought prosperity to pondless regions, though bureaucratic detention of the equipment caused successive delays."
+  },
+  {
+   "id": 504,
+   "unit": "5-3",
+   "en": "\"Your tendency to alienate colleagues with offensive remarks,\" the manager stated while zipping his jacket, \"has created unnecessary friction in this otherwise prosperous team.\""
+  },
+  {
+   "id": 505,
+   "unit": "5-3",
+   "en": "The filled auditorium sat in stunned silence as the upright professor cited numerous examples of how plagiarism could evaporate a scholar's credibility."
+  },
+  {
+   "id": 506,
+   "unit": "5-3",
+   "en": "In a bizarre twist, the slippered suspect was detained not for the alleged copyright offense, but for scattering seeded breadcrumbs that attracted prey birds to the crime scene."
+  },
+  {
+   "id": 507,
+   "unit": "5-3",
+   "en": "The scout's portable device captured stunning images of alien vegetation growing in the tunneled area, though skeptics inferred these might simply be exotic Earth plants."
+  },
+  {
+   "id": 508,
+   "unit": "5-3",
+   "en": "\"Proper citation prevents plagiarism,\" the teacher proclaimed, standing upright beside the rugged classroom map, \"just as zipped files protect copyrighted material from evaporative data loss.\""
+  },
+  {
+   "id": 509,
+   "unit": "5-3",
+   "en": "The merchant's prosperous business selling portable coal heaters faced successive setbacks when environmentalists cited their offensive impact on air quality near urban ponds."
+  },
+  {
+   "id": 510,
+   "unit": "5-3",
+   "en": "With ample evidence of healing properties, the herbal remedy overcame initial skepticism, though bizarre claims about its ability to infer patient needs were quickly dismissed."
+  },
+  {
+   "id": 511,
+   "unit": "5-4",
+   "en": "The paradisiac beach resort barred synthetic materials, insisting on sheer natural luxury that current statistics showed was becoming increasingly rare."
+  },
+  {
+   "id": 512,
+   "unit": "5-4",
+   "en": "\"Oftentimes the chain of events leading to war,\" the editorial argued, \"begins with a squeezed economy and culminates in treaty violations that herald new casualties.\""
+  },
+  {
+   "id": 513,
+   "unit": "5-4",
+   "en": "The pharmaceutical workshop embodied cutting-edge synthesis techniques, though laymen often perceived its aerial ventilation system as merely decorative."
+  },
+  {
+   "id": 514,
+   "unit": "5-4",
+   "en": "With yawning indifference, the receptionist explained how the dorm's cave-like architecture necessitated special fire safety measures that current regulations didn't yet cover."
+  },
+  {
+   "id": 515,
+   "unit": "5-4",
+   "en": "The heraldic figures on the ancient treaty were so intimately detailed that parasites had begun nesting in the paper's luxurious fibers."
+  },
+  {
+   "id": 516,
+   "unit": "5-4",
+   "en": "Statistical analysis revealed that aerial photography could perceive cave entrances with 87% accuracy, a figure that necessitated further research funding."
+  },
+  {
+   "id": 517,
+   "unit": "5-4",
+   "en": "\"The tempo of modern pharmacy,\" the chain store manager complained, \"leaves no room for the intimate customer service that once embodied this profession.\""
+  },
+  {
+   "id": 518,
+   "unit": "5-4",
+   "en": "The paradisal island's barless policy didn't prevent tourists from luxuriating with synthetic cocktails at beachside receptions."
+  },
+  {
+   "id": 519,
+   "unit": "5-4",
+   "en": "Current perceptions about luxury goods often amount to misconceptions, as statistical surveys show most consumers can't distinguish between synthetic and natural materials."
+  },
+  {
+   "id": 520,
+   "unit": "5-4",
+   "en": "The workshop's reception area featured a yawning display of pharmaceutical breakthroughs, though casual observers might perceive it as merely decorative."
+  },
+  {
+   "id": 521,
+   "unit": "5-4",
+   "en": "\"Treaty negotiations necessitate squeezing every possible advantage,\" the ambassador explained, her heraldic pin gleaming under the aerial lights."
+  },
+  {
+   "id": 522,
+   "unit": "5-4",
+   "en": "The cave's sheer walls and chainless passages made it a paradise for aerialists seeking unconventional performance spaces."
+  },
+  {
+   "id": 523,
+   "unit": "5-4",
+   "en": "Editorially speaking, the current statistical methods for measuring luxury consumption amount to little more than educated guesses."
+  },
+  {
+   "id": 524,
+   "unit": "5-4",
+   "en": "The dorm's pharmacy often treated students for parasites, though the receptionist yawned through most consultations, perceiving them as routine."
+  },
+  {
+   "id": 525,
+   "unit": "5-4",
+   "en": "Intimate knowledge of heraldry isn't necessary to appreciate how the treaty's figured borders synthesize artistic and political symbolism."
+  },
+  {
+   "id": 526,
+   "unit": "5-5",
+   "en": "The theoretical scholar indignantly proposed that hygiene standards in medieval lordships were exceptionally poor, though this conception somewhat ignored contemporary limitations."
+  },
+  {
+   "id": 527,
+   "unit": "5-5",
+   "en": "With intermittent sounds of sewing machines permeating the air, the conquered territory's artisans worked conscientiously to create seamless ivory ornaments for their new lord."
+  },
+  {
+   "id": 528,
+   "unit": "5-5",
+   "en": "\"The preceding proposal about polar research,\" the bald professor stated baldly, \"multiplies our understanding of how predatory species interface with their environment.\""
+  },
+  {
+   "id": 529,
+   "unit": "5-5",
+   "en": "The gorgeous handkerchief, sewn with exquisite craftsmanship, became an object of agony when the obese merchant accidentally scattered his ivory collection upon it."
+  },
+  {
+   "id": 530,
+   "unit": "5-5",
+   "en": "Prayer and amusement permeated the scholar's daily routine in what he called \"a seamless interface between spiritual and theoretical pursuits.\""
+  },
+  {
+   "id": 531,
+   "unit": "5-5",
+   "en": "The conqueror's conscience troubled him as he gazed at the peakless mountains where his predatory ancestors had once hunted, now conquered territories under his lordship."
+  },
+  {
+   "id": 532,
+   "unit": "5-5",
+   "en": "Hygienically packaged in polar conditions, the proposed ivory artifacts sounded like an exceptional find, though some scholars remained indignant about their ethical implications."
+  },
+  {
+   "id": 533,
+   "unit": "5-5",
+   "en": "\"Somewhat baldly put,\" the professor conceded, \"our theoretical framework for medieval hygiene needs to multiply its evidentiary basis beyond scattered lordship records.\""
+  },
+  {
+   "id": 534,
+   "unit": "5-5",
+   "en": "The obese lord's gorgeous robes of sewn polar bear fur became an agonizing spectacle as he struggled with the conception that his predatory ancestors would have scorned such weakness."
+  },
+  {
+   "id": 535,
+   "unit": "5-5",
+   "en": "With intermittent prayers for guidance, the conscientious scholar worked to create an equitable interface between modern hygiene standards and historical conceptions of cleanliness."
+  },
+  {
+   "id": 536,
+   "unit": "5-5",
+   "en": "The conquered territory's ivory trade peaked under the new lord's predatory economic policies, though scattered voices of indignation protested this exception to ethical norms."
+  },
+  {
+   "id": 537,
+   "unit": "5-5",
+   "en": "\"The preceding idiom about sewing what you reap,\" the professor noted somewhat amusingly, \"permeates many cultures' conceptions of equitable labor practices.\""
+  },
+  {
+   "id": 538,
+   "unit": "5-5",
+   "en": "Theoretical scholarship on medieval hygiene often agonizes over how to interface modern standards with historical realities in a conscientious manner."
+  },
+  {
+   "id": 539,
+   "unit": "5-5",
+   "en": "The gorgeous but somewhat impractical ivory headdress became an object of amusement when the bald lord discovered its permeable construction offered no protection from polar winds."
+  },
+  {
+   "id": 540,
+   "unit": "5-5",
+   "en": "With intermittent sounds of protest permeating the halls, the conquered people indignant at their new lord's predatory taxes prayed for equitable treatment."
+  }
+ ]
+}

@@ -1,0 +1,13 @@
+{
+  "name": "kaoyan-english-docx-builder",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Offline Word (.docx) compiler for Kaoyan English I exam JSON data.",
+  "scripts": {
+    "build-docx": "node build_docx.mjs"
+  },
+  "dependencies": {
+    "docx": "^9.20.0"
+  }
+}

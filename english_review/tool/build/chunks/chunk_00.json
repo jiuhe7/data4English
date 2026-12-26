@@ -1,0 +1,472 @@
+{
+ "unit_vocabulary": {
+  "1-1": [
+   "interpret | interpretation | interpreter",
+   "suppress | suppression | suppressor",
+   "hostile | hostility | hostilely",
+   "federal | federalism | federalize",
+   "expel | expulsion | expellable",
+   "dominant | dominance | dominate",
+   "esteem | esteemed | self-esteem",
+   "commission | commissioner | commissioned",
+   "provoke | provocation | provocative",
+   "cosmic | cosmos | cosmically",
+   "stroke | stroking | stroked",
+   "banquet | banqueting | banqueter",
+   "pitch | pitcher | pitchy",
+   "trim | trimmer | trimming",
+   "humiliate | humiliation | humiliating",
+   "blur | blurred | blurry",
+   "turbine | turbined | turbineless",
+   "tumble | tumbler | tumbling"
+  ],
+  "1-10": [
+   "wedge | wedged | wedgeless",
+   "veto | vetoed | vetoer",
+   "rejoice | rejoicing | rejoicingly",
+   "isle | islet | isleless",
+   "excerpt | excerpted | excerptor",
+   "speculate | speculation | speculative",
+   "identification | identify | identifiable",
+   "parameter | parametric | parameterize",
+   "hook | hooked | hookless",
+   "laser | lased | laserless",
+   "hence | henceforth | henceforward",
+   "horsepower | horsepowered | horsepowerless",
+   "plea | plead | pleading",
+   "accessory | accessorize | accessorial",
+   "scenario | scenarize | scenarioless",
+   "viewpoint | viewpointed | viewpointless",
+   "specification | specify | specific",
+   "lawsuit | lawsuited | lawsuitless",
+   "confront | confrontation | confrontational",
+   "soar | soaring | soarable"
+  ],
+  "1-11": [
+   "quote | quotation | quotable",
+   "hedge | hedger | hedgeless",
+   "persuasion | persuasive | persuasively",
+   "oak | oaken | oaklike",
+   "doze | dozer | dozily",
+   "representative | represent | representation",
+   "conversion | convert | convertible",
+   "noble | nobility | nobly",
+   "dial | dialer | dialable",
+   "exempt | exemption | exemptible",
+   "senate | senator | senatorial",
+   "inertia | inertial | inertness",
+   "benign | benignity | benignly",
+   "coke | coked | cokeless",
+   "volatile | volatility | volatilize",
+   "brevity | brief | briefly",
+   "formidable | formidably | formidability",
+   "grease | greasy | greaseless",
+   "extensive | extension | extensively",
+   "lavatory | lavatorial | lavatorially",
+   "drift | drifter | drifting",
+   "cabin | cabinet | cabinless"
+  ],
+  "1-12": [
+   "inferior | inferiority | inferiorly",
+   "portray | portrayal | portrayable",
+   "metric | metrical | metricate",
+   "peasant | peasantry | peasantlike",
+   "wardrobe | wardrober | wardrobeless",
+   "stem | stemless | stemmed",
+   "gaze | gazer | gazeless",
+   "weird | weirdness | weirdly",
+   "proximate | proximity | proximately",
+   "fragrant | fragrance | fragrantly",
+   "allocate | allocation | allocable",
+   "rubber | rubbery | rubberless",
+   "parallel | parallelism | parallelize",
+   "indulge | indulgence | indulgent",
+   "thirst | thirsty | thirstily",
+   "exterior | exteriority | exteriorly",
+   "plough | ploughman | ploughable",
+   "wrench | wrencher | wrenching",
+   "intrude | intrusion | intrusive",
+   "beverage | beverageless | beveraged"
+  ],
+  "1-2": [
+   "release | releasable | releaser",
+   "stereotype | stereotypical | stereotyping",
+   "manipulate | manipulation | manipulative",
+   "eliminate | elimination | eliminative",
+   "glorious | glory | gloriously",
+   "breakdown | break down | breakdownable",
+   "rust | rusty | rustless",
+   "hysterical | hysteria | hysterically",
+   "screw | screwed | screwy",
+   "hijack | hijacker | hijacking",
+   "fracture | fractured | fracturable",
+   "benevolent | benevolence | benevolently",
+   "cattle | cattleman | cattleless",
+   "melody | melodic | melodious",
+   "glacier | glacial | glaciated"
+  ],
+  "1-3": [
+   "withhold | withholding | withholdable",
+   "crack | cracked | crackable",
+   "pin | pinned | pinless",
+   "commonplace | commonplaceness | commonplacely",
+   "ego | egotistic | egoless",
+   "cord | corded | cordless",
+   "abide | abidance | abiding",
+   "rag | ragged | raglike",
+   "chalk | chalky | chalkless",
+   "exploit | exploitation | exploitative",
+   "artery | arterial | arteryless",
+   "peninsula | peninsular | peninsulas",
+   "precedent | precedented | precedential",
+   "stripe | striped | stripy",
+   "barrel | barreled | barrelful",
+   "giggle | giggler | giggly",
+   "pasture | pastured | pastureless",
+   "triumph | triumphant | triumphantly"
+  ],
+  "1-4": [
+   "locomotive | locomotion | locomote",
+   "sibling | siblingless | siblinghood",
+   "anguish | anguished | anguishful",
+   "gum | gummed | gumless",
+   "merely | mere | mereness",
+   "repel | repellent | repeller",
+   "thrill | thriller | thrilling",
+   "dismiss | dismissal | dismissive",
+   "bundle | bundled | bundler",
+   "suburb | suburban | suburbanite",
+   "instinct | instinctive | instinctively",
+   "boost | booster | boostable",
+   "shatter | shattered | shatterproof",
+   "phenomenon | phenomenal | phenomenally",
+   "broker | brokerage | brokered",
+   "rehearsal | rehearse | rehearsed",
+   "hinder | hindrance | hindering",
+   "obligation | obligate | obligatory",
+   "detach | detachment | detachable"
+  ],
+  "1-5": [
+   "intimidate | intimidation | intimidating",
+   "premier | premiership | premierless",
+   "beam | beaming | beamless",
+   "voyage | voyager | voyageless",
+   "impose | imposition | imposable",
+   "cloud | cloudy | cloudless",
+   "goat | goatee | goatlike",
+   "scarcely | scarce | scarceness",
+   "invalid | invalidity | invalidate",
+   "rid | riddance | ridable",
+   "density | dense | densely",
+   "corn | corny | cornless",
+   "conservative | conservatism | conservatively",
+   "locality | local | localize",
+   "tan | tanned | tannery",
+   "ponder | ponderous | ponderingly",
+   "sauce | saucy | sauceless",
+   "nut | nutty | nutlike",
+   "drain | drainage | drainable",
+   "derive | derivation | derivable",
+   "telescope | telescopic | telescoped"
+  ],
+  "1-6": [
+   "saucer | saucered | saucerless",
+   "resume | resumption | resumable",
+   "hamper | hampered | hampering",
+   "auxiliary | auxiliarily | auxiliaryness",
+   "staircase | staircased | staircaseless",
+   "sociology | sociological | sociologist",
+   "stiff | stiffen | stiffness",
+   "substance | substantial | substantiate",
+   "trolley | trolleyed | trolleyless",
+   "propagate | propagation | propagative",
+   "cardinal | cardinally | cardinalate",
+   "sacrifice | sacrificial | sacrificer",
+   "tribe | tribal | tribeless",
+   "forge | forgery | forgeable",
+   "capsule | capsular | capsulate"
+  ],
+  "1-7": [
+   "erode | erosion | erosive",
+   "mortgage | mortgagee | mortgagor",
+   "plaintiff | plaintiffship | plaintiffless",
+   "cradle | cradled | cradlesong",
+   "lest | lestful | lestness",
+   "certify | certification | certifiable",
+   "stain | stained | stainless",
+   "plug | plugged | plugless",
+   "dull | dullness | dullish",
+   "clip | clipped | clipper",
+   "permanent | permanence | permanently",
+   "tone | tonal | toneless",
+   "configuration | configurational | configure",
+   "dizzy | dizziness | dizzily",
+   "coherent | coherence | coherently",
+   "remains | remaining | remain"
+  ],
+  "1-8": [
+   "launch | launcher | launchable",
+   "hop | hopper | hopping",
+   "occupation | occupational | occupant",
+   "blow | blower | blowy",
+   "privilege | privileged | privilegeless",
+   "drill | driller | drilled",
+   "diabetes | diabetic | diabetogenic",
+   "recede | recession | receding",
+   "contaminate | contamination | contaminant",
+   "outline | outlined | outlineless",
+   "installment | installment | installment",
+   "distil | distillation | distillable",
+   "magnitude | magnitudinal | magnitudinous",
+   "jar | jarring | jarless",
+   "custody | custodial | custodian",
+   "crystal | crystalline | crystallize",
+   "chorus | choral | chorister",
+   "brief | briefing | briefly",
+   "soak | soaked | soakage",
+   "hatch | hatcher | hatchable",
+   "safeguard | safeguarded | safeguarder"
+  ],
+  "1-9": [
+   "omit | omission | omissible",
+   "confine | confinement | confined",
+   "staple | stapler | stapled",
+   "superfluous | superfluity | superfluously",
+   "due | duly | dueness",
+   "monument | monumental | monumented",
+   "retort | retortion | retortive",
+   "elementary | elementarily | elementariness",
+   "semiconductor | semiconducting | semiconductive",
+   "query | querier | queryable",
+   "tow | tower | towable",
+   "confidential | confidentiality | confidentially"
+  ]
+ },
+ "sentences": [
+  {
+   "id": 1,
+   "unit": "1-1",
+   "en": "The psychologist attempted to interpret the patient's dream, which seemed to provoke anxiety rooted in a hostile childhood environment."
+  },
+  {
+   "id": 2,
+   "unit": "1-1",
+   "en": "The federal law aimed to suppress protests, but critics argued it would humiliate dissenters and blur civil rights."
+  },
+  {
+   "id": 3,
+   "unit": "1-1",
+   "en": "After being expelled, his self-esteem suffered, though a cosmic perspective from astronomy class gave him solace."
+  },
+  {
+   "id": 4,
+   "unit": "1-1",
+   "en": "The commission proposed a banquet to honor scientists, but budget cuts trimmed the plan to a modest lunch."
+  },
+  {
+   "id": 5,
+   "unit": "1-1",
+   "en": "She suffered a stroke mid-pitch while presenting, her speech suddenly tumbling into incoherence."
+  },
+  {
+   "id": 6,
+   "unit": "1-2",
+   "en": "The release of the study manipulated public opinion, reinforcing gender stereotypes despite glorious progress in equality."
+  },
+  {
+   "id": 7,
+   "unit": "1-2",
+   "en": "To eliminate bias, researchers used a benevolent AI model, though a breakdown in data hijacked the results."
+  },
+  {
+   "id": 8,
+   "unit": "1-2",
+   "en": "The hysterical crowd's laughter made the speaker screw up his notes, dropping them into a cattle trough."
+  },
+  {
+   "id": 9,
+   "unit": "1-2",
+   "en": "The melody echoed through the glacier valley, its rust-covered instruments oddly harmonious."
+  },
+  {
+   "id": 10,
+   "unit": "1-3",
+   "en": "The CEO withheld reports, citing a crack in the system, while employees abided by uneasy silence."
+  },
+  {
+   "id": 11,
+   "unit": "1-3",
+   "en": "Her ego was bruised when her art was called commonplace, though she exploited the critique to refine her style."
+  },
+  {
+   "id": 12,
+   "unit": "1-3",
+   "en": "The artery blockage case set a precedent, its legal stripes now cited in medical lawsuits."
+  },
+  {
+   "id": 13,
+   "unit": "1-3",
+   "en": "He used a rag and chalk to map the fracture lines in the quarry walls."
+  },
+  {
+   "id": 14,
+   "unit": "1-4",
+   "en": "The locomotive's roar shattered the suburb's calm, triggering a dizzy panic in some residents."
+  },
+  {
+   "id": 15,
+   "unit": "1-4",
+   "en": "Anguish over his dismissed appeal made him chew gum aggressively, a thrill he later regretted."
+  },
+  {
+   "id": 16,
+   "unit": "1-4",
+   "en": "The wind turbine's configuration was designed to repel debris and withstand tumbles in storms."
+  },
+  {
+   "id": 17,
+   "unit": "1-4",
+   "en": "The remains revealed a coherent urban plan, its instinct for symmetry astonishing archaeologists."
+  },
+  {
+   "id": 18,
+   "unit": "1-5",
+   "en": "The premier journal published findings on molecule behavior derived from telescope data."
+  },
+  {
+   "id": 19,
+   "unit": "1-5",
+   "en": "The invalid contract forced them to rid assets, despite the land's high density of resources."
+  },
+  {
+   "id": 20,
+   "unit": "1-5",
+   "en": "His tan hinted at hours in corn fields, a staple crop in the rural locality."
+  },
+  {
+   "id": 21,
+   "unit": "1-5",
+   "en": "The confidential files, soaked in the drain, were now illegible."
+  },
+  {
+   "id": 22,
+   "unit": "1-6",
+   "en": "The UFO sighting, dubbed \"flying saucer,\" was later deemed a hampered weather balloon launch."
+  },
+  {
+   "id": 23,
+   "unit": "1-6",
+   "en": "She resumed work after updating her resume, though auxiliary staff shortages stiffened the pressure."
+  },
+  {
+   "id": 24,
+   "unit": "1-6",
+   "en": "The staircase collapse became a sociology case study on class divides in housing."
+  },
+  {
+   "id": 25,
+   "unit": "1-6",
+   "en": "The substance abuse report propagated swiftly, its cardinal findings igniting policy debates."
+  },
+  {
+   "id": 26,
+   "unit": "1-7",
+   "en": "The mortgage crisis eroded trust in banks, with plaintiffs citing stained reputations."
+  },
+  {
+   "id": 27,
+   "unit": "1-7",
+   "en": "The cradle of civilization artifacts were certified genuine, despite dull debates among scholars."
+  },
+  {
+   "id": 28,
+   "unit": "1-7",
+   "en": "Lest we forget, the lavatory's permanent graffiti recorded wartime protests."
+  },
+  {
+   "id": 29,
+   "unit": "1-7",
+   "en": "The coherent light experiment required a plug to stabilize the configuration."
+  },
+  {
+   "id": 30,
+   "unit": "1-8",
+   "en": "The rocket launch was thrilling, though a hop in the trajectory sparked concerns."
+  },
+  {
+   "id": 31,
+   "unit": "1-8",
+   "en": "The occupation policy provoked backlash, with critics calling it a blow to sovereignty."
+  },
+  {
+   "id": 32,
+   "unit": "1-8",
+   "en": "The privilege audit revealed contaminated funds, now outlined in the final report."
+  },
+  {
+   "id": 33,
+   "unit": "1-8",
+   "en": "The installment plan's magnitude overwhelmed buyers, its fine print jarring their expectations."
+  },
+  {
+   "id": 34,
+   "unit": "1-9",
+   "en": "The monument's elementary design omitted names, confining its message to pure form."
+  },
+  {
+   "id": 35,
+   "unit": "1-9",
+   "en": "The semiconductor query sparked debates, with engineers towing opposing views."
+  },
+  {
+   "id": 36,
+   "unit": "1-9",
+   "en": "The blueprint for the enterprise included a pad to absorb terror-related market shocks."
+  },
+  {
+   "id": 37,
+   "unit": "1-10",
+   "en": "The veto power wedged a rift in negotiations, though diplomats rejoiced over minor compromises."
+  },
+  {
+   "id": 38,
+   "unit": "1-10",
+   "en": "The isle's ecology was depleted, its scenario now a textbook case of neglect."
+  },
+  {
+   "id": 39,
+   "unit": "1-10",
+   "en": "The laser's velocity exceeded predictions, hence the team's plea for more funding."
+  },
+  {
+   "id": 40,
+   "unit": "1-11",
+   "en": "The historian quoted a noble speech from the Senate archives, highlighting how benign policies can boost social cohesion."
+  },
+  {
+   "id": 41,
+   "unit": "1-11",
+   "en": "The volatile chemical reaction shattered the lab's lavatory, proving the formidable power of electron imbalances."
+  },
+  {
+   "id": 42,
+   "unit": "1-11",
+   "en": "His ego prevented him from admitting the brevity of his research, though peers called it superfluous."
+  },
+  {
+   "id": 43,
+   "unit": "1-12",
+   "en": "The peasant's weird gaze at the rubber tree hinted at his thirst for knowledge beyond farming."
+  },
+  {
+   "id": 44,
+   "unit": "1-12",
+   "en": "The parallel lines of the fragrant flower beds allocated in the park created a proximate symmetry to urban design."
+  },
+  {
+   "id": 45,
+   "unit": "1-12",
+   "en": "She indulged in sketching the exterior of the barn, its plough marks telling stories of labor."
+  }
+ ]
+}

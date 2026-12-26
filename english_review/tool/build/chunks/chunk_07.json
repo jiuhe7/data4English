@@ -1,0 +1,394 @@
+{
+ "unit_vocabulary": {
+  "4-2": [
+   "unify | unification | unified",
+   "suck | sucker | sucking",
+   "backward | backwardness",
+   "pace | pacing | paced",
+   "characterize | characterization | characteristic",
+   "spectacle | spectacles | spectacular",
+   "practice | practitioner | practical",
+   "maid | maiden",
+   "ore | ores",
+   "sponsor | sponsorship | sponsored",
+   "lick | licking | licked",
+   "consolidate | consolidation | consolidated",
+   "deduct | deduction | deductible",
+   "toss | tosser | tossing",
+   "smuggle | smuggler | smuggled",
+   "reckless | recklessness | recklessly",
+   "pupil | pupils",
+   "buzz | buzzer | buzzing",
+   "suit | suiting | suited",
+   "comic | comedy | comical",
+   "scent | scented | scentless",
+   "reptile | reptilian",
+   "transistor | transistors",
+   "weed | weedy | weedless",
+   "intercourse | ",
+   "utmost | ",
+   "recollect | recollection | recollected",
+   "rage | raging",
+   "distribute | distribution | distributed",
+   "nuisance | nuisances",
+   "ground | grounding | grounded",
+   "browse | browser | browsing",
+   "implement | implementation | implemented",
+   "commute | commuter | commuting"
+  ],
+  "4-3": [
+   "conceal | concealment | concealed",
+   "elevate | elevation | elevated",
+   "grasp | grasping | graspable",
+   "device | devices",
+   "turnover | turnovers",
+   "ridge | ridges | ridged",
+   "ditch | ditches | ditched",
+   "vague | vagueness | vaguely",
+   "industrial | industry | industrially",
+   "simplicity | simplification | simple",
+   "tumour | tumours | tumourous",
+   "prospective | prospect | prospectively",
+   "blend | blender | blended",
+   "mash | masher | mashed",
+   "oar | oars",
+   "flock | flocks",
+   "justice | injustice | just",
+   "secretary | secretaries | secretarial",
+   "adjacent | adjacency | adjacently",
+   "sturdy | sturdiness | sturdily",
+   "moisture | moist | moisturize",
+   "aggregate | aggregation | aggregated",
+   "herd | herds | herding",
+   "brass | brasses | brassy",
+   "bubble | bubbles | bubbly",
+   "statute | statutes | statutory",
+   "seize | seizure | seized",
+   "constrain | constraint | constrained",
+   "loaf | loaves | loafing",
+   "audio | auditory",
+   "venture | ventures | venturesome"
+  ],
+  "4-4": [
+   "obsession | obsessive | obsessively",
+   "fruitful | fruitfulness | fruitfully",
+   "dam | dams | dammed",
+   "trace | tracer | traceable",
+   "removal | remove | removable",
+   "fundamental | fundamentally",
+   "nylon | nylons",
+   "horn | horns | horned",
+   "worship | worshiper | worshipful",
+   "sympathize | sympathy | sympathetic",
+   "symposium | symposia",
+   "symmetry | symmetric | symmetrically",
+   "readily | readiness | ready",
+   "deal | dealer | dealt",
+   "firm | firmly | firmness",
+   "corp | corps",
+   "massacre | massacres",
+   "slippery | slipperiness",
+   "timber | timbers | timbered",
+   "freight | freighter | freighted",
+   "supersonic | supersonics",
+   "stocking | stockings",
+   "missile | missiles",
+   "retrospect | retrospective | retrospectively",
+   "principal | principalship | principally",
+   "tale | tales",
+   "vegetation | vegetate | vegetative",
+   "bid | bidder | bidding",
+   "campaign | campaigner",
+   "border | bordering | borderless"
+  ],
+  "4-5": [
+   "cage | caged | cagey",
+   "defer | deferment | deferrable",
+   "symptom | symptomatic | symptomatically",
+   "corridor | corridors",
+   "fortune | fortunate | fortunately",
+   "dazzle | dazzler | dazzling",
+   "fireplace | fireplaces",
+   "segment | segmentation | segmented",
+   "moist | moisture | moisten",
+   "moan | moaner | moaning",
+   "diplomatic | diplomacy | diplomatically",
+   "liberty | liberal | liberate",
+   "faith | faithful | faithfully",
+   "swamp | swampy | swampland",
+   "dividend | dividends",
+   "beard | bearded | beardless",
+   "remove | removal | removable",
+   "lung | lungs | lunged",
+   "pause | pausing",
+   "inland | ",
+   "displace | displacement | displaced",
+   "extraordinary | extraordinarily",
+   "proceed | proceeding | procedural",
+   "mould | moulding | mouldy",
+   "savage | savagery | savagely",
+   "collide | collision | colliding",
+   "ignite | ignition | ignitable",
+   "worthy | worth | worthily"
+  ],
+  "4-6": [
+   "appraisal | appraise | appraisable",
+   "thief | theft | thievish",
+   "pope | papacy | papal",
+   "van | vans",
+   "prose | prosaic | prosaically",
+   "variation | vary | variable",
+   "apparatus | apparatuses",
+   "summit | summits",
+   "compatible | compatibility | compatibly",
+   "climate | climatic | climatically",
+   "blast | blaster | blasted",
+   "initiate | initiation | initial",
+   "confirm | confirmation | confirmed",
+   "fiber | fibrous | fiberless",
+   "edge | edged | edgeless",
+   "harbor | harborage | harbored",
+   "escalate | escalation | escalating",
+   "consecutive | consecutiveness | consecutively",
+   "vanity | vain | vainly",
+   "patriotic | patriotism | patriotically",
+   "flap | flapper | flapping",
+   "restrain | restraint | restrained",
+   "condense | condensation | condensed",
+   "carpet | carpeting | carpeted",
+   "resilient | resilience | resiliently",
+   "coal | coals | coaly",
+   "predominant | predominance | predominantly",
+   "lyric | lyrical | lyrically",
+   "verse | versed | versify",
+   "stroll | stroller | strolling"
+  ]
+ },
+ "sentences": [
+  {
+   "id": 316,
+   "unit": "4-2",
+   "en": "With backward glances at her maiden days, the mining town's matriarch recollected how intercourse between workers and management had improved since the unification of competing ore companies."
+  },
+  {
+   "id": 317,
+   "unit": "4-2",
+   "en": "The suited commuter brows through reports while sucking on mint candies, his spectacles reflecting the buzzing lights of the train as it paced toward the city."
+  },
+  {
+   "id": 318,
+   "unit": "4-2",
+   "en": "Implementation of new safety rules consolidated the mining company's reputation, though some reckless workers still considered them a nuisance that sucked the joy from their practice."
+  },
+  {
+   "id": 319,
+   "unit": "4-2",
+   "en": "The comic spectacle of pupils tossing ore samples while their teacher raged about proper scientific practice became a much-recollected incident in mining school lore."
+  },
+  {
+   "id": 320,
+   "unit": "4-2",
+   "en": "Distributed evenly across the claim, the weed-covered ore deposits required consolidated effort from all practitioners to implement proper extraction methods."
+  },
+  {
+   "id": 321,
+   "unit": "4-3",
+   "en": "The concealed industrial device was elevated on the ridge, its vague shape barely graspable in the moist morning air as flocks of birds circled overhead."
+  },
+  {
+   "id": 322,
+   "unit": "4-3",
+   "en": "With sturdy oars, the fishermen ventured into adjacent waters, their turnover of catches constrained by statutory limits on herding fish into nets."
+  },
+  {
+   "id": 323,
+   "unit": "4-3",
+   "en": "The secretary's simple explanation blended justice with practicality, though some found her prospectively vague about the aggregated moisture levels affecting tumour growth in the region."
+  },
+  {
+   "id": 324,
+   "unit": "4-3",
+   "en": "Brass instruments bubbled with lively tunes as villagers mashed potatoes for the feast, their justice system having seized the opportunity to implement new statutes."
+  },
+  {
+   "id": 325,
+   "unit": "4-3",
+   "en": "The industrial blender's concealed motor whirred as it elevated the mashed mixture, its simplicity of design contrasting with the complex ridges of its outer casing."
+  },
+  {
+   "id": 326,
+   "unit": "4-3",
+   "en": "Adjacent to the ditch, a venturesome herd of goats loafed about, their presence creating vague justice issues when they wandered onto seized property."
+  },
+  {
+   "id": 327,
+   "unit": "4-3",
+   "en": "The prospective entrepreneur grasped the audio device firmly, its bubbly surface moist with condensation as she explained its simple but sturdy construction."
+  },
+  {
+   "id": 328,
+   "unit": "4-3",
+   "en": "Constrained by industrial regulations, the fishermen ditched their old oars in favor of newer models, the turnover in equipment concealed from bureaucratic oversight."
+  },
+  {
+   "id": 329,
+   "unit": "4-3",
+   "en": "The secretary's aggregated notes on moisture levels and tumour growth blended medical data with environmental factors, creating a simple but sturdy framework for justice."
+  },
+  {
+   "id": 330,
+   "unit": "4-3",
+   "en": "With venturesome spirit but constrained resources, the researchers elevated their concealed device to the ridge, hoping its audio capabilities would help them grasp the herding patterns below."
+  },
+  {
+   "id": 331,
+   "unit": "4-4",
+   "en": "The engineer's obsession with symmetry was fruitfully applied in designing the dam, where every timber was placed with precise balance to withstand the freighted waters."
+  },
+  {
+   "id": 332,
+   "unit": "4-4",
+   "en": "In retrospect, the principal admitted the school's campaign against bullying had fundamentally changed the bordering communities, though traces of the old problems remained."
+  },
+  {
+   "id": 333,
+   "unit": "4-4",
+   "en": "The symposium on vegetation removal near dams revealed slippery statistics about how timbered areas were being dealt with by various corps."
+  },
+  {
+   "id": 334,
+   "unit": "4-4",
+   "en": "Worshippers at the nature symposium wore horned headdresses in sympathetic tribute to endangered species, their stockinged feet moving silently across the timbered floor."
+  },
+  {
+   "id": 335,
+   "unit": "4-4",
+   "en": "The freight company's bid for the supersonic missile contract was dealt a severe blow when investigators found traces of removable nylon components in their prototypes."
+  },
+  {
+   "id": 336,
+   "unit": "4-4",
+   "en": "With ready enthusiasm, the dealer explained how the firm's principal product - borderless stockings - had become an obsessive trend among fashion campaigners."
+  },
+  {
+   "id": 337,
+   "unit": "4-4",
+   "en": "The massacre's retrospective analysis showed how fundamental failures in dealing with border disputes had led to the tragic events now memorialized in folk tales."
+  },
+  {
+   "id": 338,
+   "unit": "4-4",
+   "en": "Sympathetically listening to the bidding war stories, the worshipful apprentice learned how his principal had built the timber firm from nothing."
+  },
+  {
+   "id": 339,
+   "unit": "4-4",
+   "en": "The slippery slope of vegetation removal near the dam became apparent in retrospect, as the bordering areas showed traces of irreversible ecological damage."
+  },
+  {
+   "id": 340,
+   "unit": "4-4",
+   "en": "Obsessed with symmetry, the engineer readily pointed out how the freight containers could be more fruitfully arranged in the timbered warehouse."
+  },
+  {
+   "id": 341,
+   "unit": "4-5",
+   "en": "The caged bird's moaning symptoms in the moist corridor led the veterinarian to defer its removal, fortunately detecting the lung infection before it could proceed to a savage stage."
+  },
+  {
+   "id": 342,
+   "unit": "4-5",
+   "en": "Diplomatic proceedings paused as displaced families from the swampy inland regions collided with authorities over the removal of their mouldy dwellings, creating an extraordinary situation worthy of international attention."
+  },
+  {
+   "id": 343,
+   "unit": "4-5",
+   "en": "The bearded doctor faithfully documented how the segmented mould in the fireplace had ignited respiratory symptoms, while the dazzling light from the corridor made diagnosis difficult."
+  },
+  {
+   "id": 344,
+   "unit": "4-5",
+   "en": "Liberty dividends were worthily distributed to the displaced swamp dwellers, though some savagely moaned about the removable cages being installed as temporary shelters."
+  },
+  {
+   "id": 345,
+   "unit": "4-5",
+   "en": "With extraordinary diplomacy, the negotiator proceeded to liberate the caged animals from the moist swampland, their colliding needs for removal and preservation creating a complex situation."
+  },
+  {
+   "id": 346,
+   "unit": "4-5",
+   "en": "The segmented corridors of the hospital echoed with moaning patients, their lung symptoms having proceeded to such a savage state that removal to a drier inland facility became necessary."
+  },
+  {
+   "id": 347,
+   "unit": "4-5",
+   "en": "Faithfully following procedural guidelines, the firefighters ignited controlled burns to remove the mouldy vegetation from the swampy borderlands, an extraordinary measure that dazzled onlookers."
+  },
+  {
+   "id": 348,
+   "unit": "4-5",
+   "en": "The worthy but cagey diplomat deferred making any removal decisions about the displaced families until their symptomatic conditions could be properly assessed in the inland clinic."
+  },
+  {
+   "id": 349,
+   "unit": "4-5",
+   "en": "Moisture removal from the segmented library corridors proceeded at an extraordinary pace, though workers paused frequently to avoid colliding with the dazzling array of historical artefacts being relocated."
+  },
+  {
+   "id": 350,
+   "unit": "4-5",
+   "en": "The bearded biologist's faithful research on swamp mould ignition points was worthily recognized, despite savage criticism from those who wanted the dangerous vegetation removed immediately."
+  },
+  {
+   "id": 351,
+   "unit": "4-6",
+   "en": "The papal van's appraisal confirmed the theft of valuable fibers from its carpeted interior, initiating an escalating investigation that reached the summit of diplomatic attention."
+  },
+  {
+   "id": 352,
+   "unit": "4-6",
+   "en": "Climatic variations affected the resilient coal industry predominantly, as consecutive blasts in the harbor area restrained production, leaving many workers strolling vainly through town."
+  },
+  {
+   "id": 353,
+   "unit": "4-6",
+   "en": "The patriotic poet's lyrical verses about the harbor's edge flapped in the wind, their condensed prose confirming his reputation as a versed observer of coastal life."
+  },
+  {
+   "id": 354,
+   "unit": "4-6",
+   "en": "Thievish acts at the coal summit escalated when apparatuses containing fibrous materials were stolen from consecutively parked vans near the carpeted conference hall."
+  },
+  {
+   "id": 355,
+   "unit": "4-6",
+   "en": "The restrained but lyrical appraisal of harbor conditions varied climatically, confirming the need for compatible safety measures on all edged vessels."
+  },
+  {
+   "id": 356,
+   "unit": "4-6",
+   "en": "Predominantly concerned with vanity, the flapping tourist strolled past the coal-laden vans without noticing the patriotic verses painted on their edges."
+  },
+  {
+   "id": 357,
+   "unit": "4-6",
+   "en": "Initial confirmation of fiber theft from papal documents led to an escalating investigation that restrained several thievish individuals harboring stolen apparatuses."
+  },
+  {
+   "id": 358,
+   "unit": "4-6",
+   "en": "The condensed prose in his lyrical verses varied from patriotic to vain, painting a carpeted tapestry of life at the harbor's edge."
+  },
+  {
+   "id": 359,
+   "unit": "4-6",
+   "en": "Consecutive blasts at the coal mine initiated a climatic crisis that required resilient solutions compatible with environmental restraints."
+  },
+  {
+   "id": 360,
+   "unit": "4-6",
+   "en": "The versed investigator's appraisal of the harbor thefts confirmed an escalating pattern of thievish acts, predominantly targeting fibrous materials shipped in papal vans."
+  }
+ ]
+}

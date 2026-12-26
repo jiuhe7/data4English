@@ -1,0 +1,343 @@
+{
+ "unit_vocabulary": {
+  "6-8": [
+   "alter | alteration | altered",
+   "technician | technical | technically",
+   "poverty | poor | poorly",
+   "surface | surfaced | surfacing",
+   "vest | vested | vesting",
+   "prestige | prestigious | prestigiously",
+   "contempt | contemptuous | contemptuously",
+   "retail | retailer | retailing",
+   "ballot | balloting",
+   "liner | line | lined",
+   "terrify | terror | terrified",
+   "dwelling | dwell | dweller",
+   "quarrel | quarrelsome | quarreling",
+   "compartment | compartmentalize | compartmentalized",
+   "rotate | rotation | rotatory",
+   "sparkle | sparkling | sparkly",
+   "engineer | engineering | engineered",
+   "overtime | ",
+   "liable | liability",
+   "dual | duality | dually",
+   "virgin | virginity | virginal",
+   "fluctuate | fluctuation | fluctuating",
+   "brake | braking | braked",
+   "masculine | masculinity",
+   "nonsense | nonsensical",
+   "utilize | utilization | utilizable",
+   "separate | separation | separately",
+   "standpoint | ",
+   "denounce | denunciation | denounced",
+   "capacity | capacious",
+   "check | checker | checkable",
+   "priest | priesthood",
+   "artefact | ",
+   "duplicate | duplication | duplicated",
+   "nasty | nastiness | nastily",
+   "lot | allot | allotted",
+   "scratch | scratched | scratching",
+   "nephew | ",
+   "bowel | bowels",
+   "radical | radicalism | radically",
+   "fume | fumigate | fuming",
+   "clergy | clergyman | clerical",
+   "suspicion | suspect | suspicious",
+   "extinguish | extinction | extinguishable",
+   "levy | levied",
+   "rival | rivalry | rivalrous",
+   "minister | ministry | ministerial",
+   "invade | invasion | invasive",
+   "renew | renewal | renewable",
+   "deputy | deputize | deputation",
+   "submarine | submersible",
+   "broom | sweep",
+   "slight | slightly | slightness",
+   "comprise | comprised",
+   "curve | curved | curving",
+   "personnel | ",
+   "resemblance | resemble",
+   "withdraw | withdrawal | withdrawn",
+   "scramble | scrambled | scrambling",
+   "provision | provide | provisional",
+   "dome | domed",
+   "obscure | obscurity | obscurely",
+   "sketch | sketchy | sketched",
+   "layoff | lay off"
+  ],
+  "6-9": [
+   "triangle | triangular | triangulate",
+   "arrow | arrowhead | arrowed",
+   "momentum | ",
+   "bias | biased | unbiased",
+   "mode | modal",
+   "lateral | laterally",
+   "sane | sanity | sanely",
+   "cliff | ",
+   "salvation | save",
+   "tractor | traction",
+   "cunning | cunningly",
+   "shaft | shafted",
+   "clockwise | ",
+   "session | ",
+   "mysterious | mystery | mysteriously",
+   "inference | infer | inferable",
+   "auction | auctioneer | auctioned",
+   "circus | circusy",
+   "slam | slammed | slamming",
+   "vase | ",
+   "quest | questing",
+   "ambassador | ambassadorship",
+   "album | ",
+   "odds | odd | oddly",
+   "queer | queerness | queerly",
+   "fragile | fragility | fragilely",
+   "decimal | decimalize | decimally",
+   "disguise | disguised | disguising",
+   "resent | resentment | resentful",
+   "conscious | consciousness | consciously",
+   "conversation | converse | conversational",
+   "overtake | overtaken",
+   "kidney | ",
+   "pine | pining",
+   "numerical | numerically | numeral",
+   "dwarf | dwarfish | dwarfed",
+   "greeting | greet | greeted",
+   "reservation | reserve | reserved",
+   "quart | ",
+   "migrate | migration | migratory",
+   "fixture | fix | fixed",
+   "rectify | rectification | rectified",
+   "bronze | bronzed",
+   "attribute | attribution | attributable"
+  ]
+ },
+ "sentences": [
+  {
+   "id": 766,
+   "unit": "6-8",
+   "en": "Quarreling erupted in the legislative compartment, where quarrelsome deputies refused to compartmentalize policy from politics."
+  },
+  {
+   "id": 767,
+   "unit": "6-8",
+   "en": "The rotatory motion of the machinery was carefully timed to prevent imbalance during rotation, though fluctuating voltage posed technical risks."
+  },
+  {
+   "id": 768,
+   "unit": "6-8",
+   "en": "Sparkling under the spotlight, the engineer’s sparkly prototype drew attention even from the most skeptical technicians."
+  },
+  {
+   "id": 769,
+   "unit": "6-8",
+   "en": "During overtime, the engineered solution was implemented with meticulous care, despite technical constraints and a lack of utilizable resources."
+  },
+  {
+   "id": 770,
+   "unit": "6-8",
+   "en": "The dual nature of the proposal—dually economic and environmental—highlighted the duality of modern policymaking."
+  },
+  {
+   "id": 771,
+   "unit": "6-8",
+   "en": "In a virgin rainforest, the team observed a rare species whose virginal habitat had remained untouched by invasive industries."
+  },
+  {
+   "id": 772,
+   "unit": "6-8",
+   "en": "A fluctuating market caused concern among retailers, especially those already liable for past fluctuations in retail capacity."
+  },
+  {
+   "id": 773,
+   "unit": "6-8",
+   "en": "The braked vehicle skidded slightly on the curved road, prompting a reevaluation of braking system design."
+  },
+  {
+   "id": 774,
+   "unit": "6-8",
+   "en": "Masculinity, once prized in this workplace, has been radically redefined in light of growing concerns over gender-based nastiness."
+  },
+  {
+   "id": 775,
+   "unit": "6-8",
+   "en": "The nonsensical logic in the suspect’s alibi led to further suspicion, prompting the clergyman to denounce it during his sermon."
+  },
+  {
+   "id": 776,
+   "unit": "6-8",
+   "en": "The priesthood issued a denunciation of invasive policies, arguing they extinguished communal traditions and were extinguishable only through spiritual renewal."
+  },
+  {
+   "id": 777,
+   "unit": "6-8",
+   "en": "The checkable list compiled by the checker included a provision to levy fines on any personnel found duplicating sensitive data."
+  },
+  {
+   "id": 778,
+   "unit": "6-8",
+   "en": "The duplicated records indicated a lack of oversight, and a radical restructuring of data storage protocols was immediately ordered."
+  },
+  {
+   "id": 779,
+   "unit": "6-8",
+   "en": "After a series of layoffs, the deputy minister addressed the scrambling personnel with a provisional plan to renew training initiatives."
+  },
+  {
+   "id": 780,
+   "unit": "6-8",
+   "en": "The submarine’s domed control room, engineered for submersible pressure, featured curved panels and sparkly displays."
+  },
+  {
+   "id": 781,
+   "unit": "6-8",
+   "en": "The obscurity surrounding the withdrawal of funds led to an internal investigation, revealing that a withdrawn accountant had circumvented proper channels."
+  },
+  {
+   "id": 782,
+   "unit": "6-8",
+   "en": "Despite the nasty tone of the debate, the deputy maintained a composed demeanor, allotting speaking time fairly."
+  },
+  {
+   "id": 783,
+   "unit": "6-8",
+   "en": "Sketchy evidence submitted by a suspect led to the resemblance being questioned, though one priest claimed it resembled an artefact from the ministry."
+  },
+  {
+   "id": 784,
+   "unit": "6-8",
+   "en": "From the obscure bowels of the archive, the technician retrieved a compartmentalized record that had been altered decades earlier."
+  },
+  {
+   "id": 785,
+   "unit": "6-8",
+   "en": "While sweeping the narrow compartment, the cleaner discovered scratched documents likely damaged during the last ministerial transition."
+  },
+  {
+   "id": 786,
+   "unit": "6-8",
+   "en": "The fumigated dome, though obscurely visible through the haze, remained a symbol of the ministry’s capacity for radical change."
+  },
+  {
+   "id": 787,
+   "unit": "6-9",
+   "en": "By triangulating spatial coordinates through the establishment of three distinct points forming a precise triangular framework, surveyors enhanced the accuracy of topographical mapping."
+  },
+  {
+   "id": 788,
+   "unit": "6-9",
+   "en": "The projectile's trajectory was carefully calibrated by affixing an aerodynamic arrowhead, thereby optimizing the kinetic efficiency of each arrow."
+  },
+  {
+   "id": 789,
+   "unit": "6-9",
+   "en": "The initial momentum gained by the experimental apparatus significantly influenced the subsequent phases of the physical reaction under study."
+  },
+  {
+   "id": 790,
+   "unit": "6-9",
+   "en": "It is imperative to minimize biased data collection to ensure the validity of results, thereby achieving an unbiased representation of the population."
+  },
+  {
+   "id": 791,
+   "unit": "6-9",
+   "en": "Researchers evaluated multiple modes of cognitive processing to elucidate the modal distinctions inherent in human decision-making strategies."
+  },
+  {
+   "id": 792,
+   "unit": "6-9",
+   "en": "The lateral stress exerted on the structural beams was analyzed to assess the building’s resilience against seismic lateral forces, with lateral displacement monitored continuously."
+  },
+  {
+   "id": 793,
+   "unit": "6-9",
+   "en": "Despite exposure to severe psychological stressors, subjects maintained cognitive functions indicative of sanity, as measured by standardized assessments of mental health and sanity."
+  },
+  {
+   "id": 794,
+   "unit": "6-9",
+   "en": "The geological survey revealed a precipitous cliff, the stability of which was critical to the evaluation of potential landslide hazards in the region."
+  },
+  {
+   "id": 795,
+   "unit": "6-9",
+   "en": "The intervention program was heralded as a form of salvation, successfully mitigating the deleterious effects of socio-economic deprivation on the local population."
+  },
+  {
+   "id": 796,
+   "unit": "6-9",
+   "en": "The tractor’s traction capabilities were compromised under saturated soil conditions, necessitating adaptive adjustments to maintain operational efficacy."
+  },
+  {
+   "id": 797,
+   "unit": "6-9",
+   "en": "The cunning design of the algorithm allowed it to circumvent conventional security protocols through sophisticated obfuscation techniques implemented cunningly."
+  },
+  {
+   "id": 798,
+   "unit": "6-9",
+   "en": "The torque transmitted along the shaft was integral to the mechanical performance of the rotating assembly, with shaft integrity paramount to system reliability."
+  },
+  {
+   "id": 799,
+   "unit": "6-9",
+   "en": "The experiment utilized a clockwise rotation protocol to simulate the natural directional flow observed in specific fluid dynamic models."
+  },
+  {
+   "id": 800,
+   "unit": "6-9",
+   "en": "During the conference session, interdisciplinary experts engaged in a comprehensive discourse spanning advancements in renewable energy technologies."
+  },
+  {
+   "id": 801,
+   "unit": "6-9",
+   "en": "The enigmatic disappearance of the archival documents remains a mystery, prompting an extensive investigative inquiry into potential security breaches."
+  },
+  {
+   "id": 802,
+   "unit": "6-9",
+   "en": "Drawing from the statistical data, it is possible to infer correlations between environmental factors and disease incidence, supporting an inferable causative hypothesis."
+  },
+  {
+   "id": 803,
+   "unit": "6-9",
+   "en": "The rare manuscript was auctioned at an international venue, attracting bids from collectors worldwide and highlighting its exceptional provenance."
+  },
+  {
+   "id": 804,
+   "unit": "6-9",
+   "en": "The auctioneer’s adept management of competitive bidding ensured the efficient allocation of resources during the high-stakes auction event."
+  },
+  {
+   "id": 805,
+   "unit": "6-9",
+   "en": "The chaotic and circusy environment of the public forum complicated the orderly presentation of scientific arguments and data."
+  },
+  {
+   "id": 806,
+   "unit": "6-9",
+   "en": "The forceful slam of the laboratory door caused vibrations that interfered with the sensitive instrumentation, necessitating procedural adjustments."
+  },
+  {
+   "id": 807,
+   "unit": "6-9",
+   "en": "The archaeological quest to locate prehistoric artefacts was guided by satellite imagery and advanced ground-penetrating radar technology."
+  },
+  {
+   "id": 808,
+   "unit": "6-9",
+   "en": "The ambassador’s diplomatic conduct during the international summit underscored her country’s commitment to peaceful negotiation and ambassadorship responsibilities."
+  },
+  {
+   "id": 809,
+   "unit": "6-9",
+   "en": "The album, comprising a collection of peer-reviewed articles, synthesized contemporary research findings in molecular biology."
+  },
+  {
+   "id": 810,
+   "unit": "6-9",
+   "en": "The odds of observing statistically significant results increased with the expansion of the experimental sample size and controlled variables."
+  }
+ ]
+}

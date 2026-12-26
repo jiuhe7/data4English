@@ -1,0 +1,326 @@
+{
+ "unit_vocabulary": {
+  "6-13": [
+   "remind | reminder | reminded",
+   "bat | batting | batted",
+   "pardon | pardonable | pardoned",
+   "guard | guardian | guarded",
+   "pale | paleness | palely",
+   "coast | coastal | coasted",
+   "rope | roped | roping",
+   "blouse | ",
+   "tape | taped | taping",
+   "fair | fairness | fairly",
+   "folk | folklore | folksy",
+   "wing | winged | winging",
+   "purpose | purposeful | purposely",
+   "shut | shutdown | shutting",
+   "sand | sandy | sanded",
+   "desert | deserted | desertion",
+   "bleed | bleeding | bled",
+   "nod | nodded | nodding",
+   "praise | praiseworthy | praised",
+   "force | forceful | forcibly",
+   "sore | soreness | sorely",
+   "madam | ",
+   "narrow | narrowness | narrowly",
+   "click | clicking | clicked",
+   "enemy | ",
+   "mobile | mobility | mobilize",
+   "standard | standardize | standardized",
+   "pot | potter | potted",
+   "hole | hollow | holed",
+   "article | articulate | articulation",
+   "soldier | soldiery | soldierly",
+   "sentence | sentencing | sentenced",
+   "repair | reparable | repaired",
+   "biscuit | ",
+   "silver | silvery | silvered",
+   "scare | scared | scary",
+   "wonder | wonderful | wondrous",
+   "instruction | instruct | instructive",
+   "lantern | ",
+   "theater | theatrical | theatrically",
+   "citizen | citizenship",
+   "rocket | rocketing | rocketed",
+   "gymnasium | gym | gymnastic",
+   "socialism | socialist | socialistic",
+   "awful | awfulness | awfully",
+   "slim | slimness | slimly"
+  ],
+  "6-14": [
+   "concert | concerted",
+   "flat | flatten | flatness",
+   "mistake | mistaken | mistakenly",
+   "festival | festive | festivity",
+   "emergency | emergent",
+   "height | heightened | heighten",
+   "passport | ",
+   "lamp | lampstand",
+   "wheel | wheeled | wheeling",
+   "ring | ringing | rang/rung",
+   "spoon | spoonful | spooned",
+   "scissors | ",
+   "calendar | calendrical",
+   "museum | museology | museological",
+   "circle | circular | circulation",
+   "cough | coughing | coughed",
+   "medium | median | mediate",
+   "paint | painter | painting",
+   "restaurant | restaurateur",
+   "skate | skating | skater",
+   "knee | kneel | kneeling",
+   "hen | henhouse",
+   "postcard | ",
+   "badminton | ",
+   "baseball | ",
+   "stick | sticky | sticking",
+   "pilot | piloting | piloted",
+   "pull | pulling | pulled",
+   "radio | radioed",
+   "thirsty | thirst | thirstily",
+   "form | formation | formal",
+   "primary | primarily | primacy",
+   "bowl | bowling | bowled",
+   "quarter | quarterly",
+   "planet | planetary",
+   "whale | whaling",
+   "stamp | stamped | stamping",
+   "weigh | weight | weighty",
+   "cross | crossing | crosswise",
+   "pound | pounding | pounded",
+   "count | counting | countable",
+   "couch | couched",
+   "square | squarely | squareness",
+   "sandwich | sandwiched",
+   "prize | prized | prizing"
+  ]
+ },
+ "sentences": [
+  {
+   "id": 991,
+   "unit": "6-13",
+   "en": "Though the report was filled with awfully grim statistics, the author’s tone managed to convey a quiet sense of optimism amid the awfulness."
+  },
+  {
+   "id": 992,
+   "unit": "6-13",
+   "en": "Even though her slimness drew compliments, the doctor warned that her slimly framed body might not withstand the physical stress of the upcoming surgery."
+  },
+  {
+   "id": 993,
+   "unit": "6-14",
+   "en": "Although the concert was initially delayed due to technical difficulties, the performers delivered a concerted effort that left the audience deeply moved."
+  },
+  {
+   "id": 994,
+   "unit": "6-14",
+   "en": "Because the terrain had been deliberately flattened for construction, the resulting flatness of the landscape evoked a sense of artificial uniformity."
+  },
+  {
+   "id": 995,
+   "unit": "6-14",
+   "en": "Though his reasoning was sound, the mistaken identity of the witness led the jury to mistakenly question the validity of the entire testimony."
+  },
+  {
+   "id": 996,
+   "unit": "6-14",
+   "en": "Although the festival spanned only three days, its festive atmosphere and vibrant festivities drew visitors from across the country."
+  },
+  {
+   "id": 997,
+   "unit": "6-14",
+   "en": "Even though the emergency room was overcrowded, the staff's emergent response system allowed for swift prioritization of critical patients."
+  },
+  {
+   "id": 998,
+   "unit": "6-14",
+   "en": "As tensions heightened between the two factions, their rhetoric became more aggressive, reflecting a heightened sense of urgency and insecurity."
+  },
+  {
+   "id": 999,
+   "unit": "6-14",
+   "en": "Since her passport had expired, she was denied boarding, despite having all other travel documents in perfect order."
+  },
+  {
+   "id": 1000,
+   "unit": "6-14",
+   "en": "Though the lamp was modest in design, the intricacy of its carved lampstand revealed a touch of antique elegance."
+  },
+  {
+   "id": 1001,
+   "unit": "6-14",
+   "en": "Because the vehicle was equipped with wheeled treads, it was capable of smooth wheeling over uneven terrain without sacrificing balance."
+  },
+  {
+   "id": 1002,
+   "unit": "6-14",
+   "en": "Though the bell rang faintly at first, its ringing crescendoed until the entire hall echoed with its sharp, metallic clarity."
+  },
+  {
+   "id": 1003,
+   "unit": "6-14",
+   "en": "Since the soup required precise measurement, she added a single spoonful of salt, using a carefully cleaned, silver-plated spoon."
+  },
+  {
+   "id": 1004,
+   "unit": "6-14",
+   "en": "Although scissors are a common household item, their design reflects a remarkable balance between mechanical function and ergonomic form."
+  },
+  {
+   "id": 1005,
+   "unit": "6-14",
+   "en": "Because the ceremony was scheduled using a traditional calendrical system, its timing coincided with the lunar solstice."
+  },
+  {
+   "id": 1006,
+   "unit": "6-14",
+   "en": "Though small in size, the museum boasted a collection that any museological institution would consider enviable, both in scope and in curation."
+  },
+  {
+   "id": 1007,
+   "unit": "6-14",
+   "en": "As the children formed a circle and began to dance, the teacher explained the cultural significance of such circular rituals in folk traditions."
+  },
+  {
+   "id": 1008,
+   "unit": "6-14",
+   "en": "Although his coughing worsened overnight, he refused to seek medical attention until the continuous coughing had clearly disrupted his sleep."
+  },
+  {
+   "id": 1009,
+   "unit": "6-14",
+   "en": "Because the negotiation involved multiple conflicting interests, a neutral party was needed to mediate and find a median compromise."
+  },
+  {
+   "id": 1010,
+   "unit": "6-14",
+   "en": "Though the paint had long since dried, the painter remained unsatisfied with the final outcome, declaring the painting incomplete until retouched."
+  },
+  {
+   "id": 1011,
+   "unit": "6-14",
+   "en": "While the restaurant gained fame quickly, it was the restaurateur's emphasis on locally sourced ingredients that ensured its lasting reputation."
+  },
+  {
+   "id": 1012,
+   "unit": "6-14",
+   "en": "Although the rink was crowded, the young skater glided effortlessly, her skating displaying a finesse rarely seen in someone her age."
+  },
+  {
+   "id": 1013,
+   "unit": "6-14",
+   "en": "Even though his knee ached from prior injuries, he kneeled down and remained in a kneeling position throughout the solemn prayer."
+  },
+  {
+   "id": 1014,
+   "unit": "6-14",
+   "en": "Though the hen seemed ordinary, her ability to return to the same henhouse each evening without guidance baffled even seasoned farmers."
+  },
+  {
+   "id": 1015,
+   "unit": "6-14",
+   "en": "Because the postcard bore a rare stamp, collectors from overseas contacted the sender in hopes of negotiation."
+  },
+  {
+   "id": 1016,
+   "unit": "6-14",
+   "en": "Though badminton is considered a light sport, its competitive form demands exceptional agility, precision, and cardiovascular endurance."
+  },
+  {
+   "id": 1017,
+   "unit": "6-14",
+   "en": "Even though baseball is widely regarded as America’s pastime, its growing popularity abroad signals a shifting global sports culture."
+  },
+  {
+   "id": 1018,
+   "unit": "6-14",
+   "en": "Since the adhesive was overly sticky, the documents became inseparably joined during the sticking process and had to be reprinted."
+  },
+  {
+   "id": 1019,
+   "unit": "6-14",
+   "en": "Though the turbulence intensified, the pilot calmly radioed control and piloted the aircraft safely through the storm, demonstrating his mastery of piloting."
+  },
+  {
+   "id": 1020,
+   "unit": "6-14",
+   "en": "Despite the heavy load, the oxen pulled the cart steadily, the audible pulling sounds rhythmically echoing across the valley."
+  },
+  {
+   "id": 1021,
+   "unit": "6-14",
+   "en": "Though the soldier radioed for backup, poor signal conditions rendered the radioed transmission nearly unintelligible to headquarters."
+  },
+  {
+   "id": 1022,
+   "unit": "6-14",
+   "en": "Although she was merely thirsty, her thirst was expressed so dramatically that one might have mistaken it for dehydration, especially as she drank thirstily."
+  },
+  {
+   "id": 1023,
+   "unit": "6-14",
+   "en": "Though his response lacked form, the clarity of his ideas hinted at a deeply internalized process of conceptual formation rooted in formal logic."
+  },
+  {
+   "id": 1024,
+   "unit": "6-14",
+   "en": "Although the primary cause of failure was technical, the team's response focused primarily on procedural shortcomings, revealing deeper concerns over operational primacy."
+  },
+  {
+   "id": 1025,
+   "unit": "6-14",
+   "en": "Because the bowl was chipped, it could no longer be used for serving, although it still served a decorative purpose in the bowling lounge."
+  },
+  {
+   "id": 1026,
+   "unit": "6-14",
+   "en": "Though profits dropped this quarter, the board noted that quarterly performance often fluctuates due to seasonal demand."
+  },
+  {
+   "id": 1027,
+   "unit": "6-14",
+   "en": "Although the planet appeared barren from afar, planetary scans indicated the possible presence of subsurface water."
+  },
+  {
+   "id": 1028,
+   "unit": "6-14",
+   "en": "Despite legal restrictions, the persistence of whaling operations continues to threaten already vulnerable whale populations."
+  },
+  {
+   "id": 1029,
+   "unit": "6-14",
+   "en": "While the document was stamped with official seals, the faint stamping raised suspicions of forgery among the inspectors."
+  },
+  {
+   "id": 1030,
+   "unit": "6-14",
+   "en": "Although he tried to weigh his options carefully, the weight of responsibility was so great that his final decision bore a particularly weighty significance."
+  },
+  {
+   "id": 1031,
+   "unit": "6-14",
+   "en": "Since the bridge had collapsed, pedestrians were forced to take a detour via a crossing that lay several kilometers downstream, moving crosswise to their original path."
+  },
+  {
+   "id": 1032,
+   "unit": "6-14",
+   "en": "Although the drums were pounded rhythmically, the incessant pounding soon became more of a distraction than an artistic feature."
+  },
+  {
+   "id": 1033,
+   "unit": "6-14",
+   "en": "Even though he had long since lost count of the days, the monotony of routine life was broken only by the occasional counting of passing trains."
+  },
+  {
+   "id": 1034,
+   "unit": "6-14",
+   "en": "Because the message was couched in highly technical jargon, even professionals found it difficult to interpret the couched warning correctly."
+  },
+  {
+   "id": 1035,
+   "unit": "6-14",
+   "en": "Though the plaza was crowded, she managed to sit squarely in the center, admiring the geometric precision and overall squareness of the layout."
+  }
+ ]
+}

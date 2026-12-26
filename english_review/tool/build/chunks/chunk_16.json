@@ -1,0 +1,427 @@
+{
+ "unit_vocabulary": {
+  "6-5": [
+   "conspicuous | conspicuity | conspicuously",
+   "abolish | abolition | abolished",
+   "weapon | ",
+   "dealer | deal | dealing",
+   "siege | besiege",
+   "shutter | shuttered | shuttering",
+   "exemplify | exemplification | exemplary",
+   "proceedings | proceed | procedural",
+   "envisage | envisagement | envisaged",
+   "sacred | sacredness | sacredly",
+   "column | columnar",
+   "kit | kitbag",
+   "exit | exiting | exited",
+   "reluctant | reluctance | reluctantly",
+   "generator | generate | generation",
+   "outset | ",
+   "client | clientele",
+   "retreat | retreating | retreated",
+   "disposal | dispose | disposable",
+   "batch | batching | batched",
+   "extract | extraction | extracted",
+   "incline | inclination | inclined",
+   "deceive | deception | deceptive",
+   "steep | steepness | steeply",
+   "infrastructure | ",
+   "custom | customary | customarily",
+   "naval | navy",
+   "toil | toiler",
+   "censorship | censor | censored",
+   "versus | ",
+   "freelance | freelancer | freelancing",
+   "idle | idleness | idly",
+   "distort | distortion | distorted"
+  ],
+  "6-6": [
+   "inherit | inheritance | inherited",
+   "proclaim | proclamation | proclaimed",
+   "implication | imply | implicit",
+   "linguistic | linguist | linguistically",
+   "democracy | democratic | democratically",
+   "embassy | ambassador",
+   "incentive | incentivize",
+   "strive | striving",
+   "augment | augmentation | augmented",
+   "encyclopedia | encyclopedic",
+   "servant | serve | servitude",
+   "maiden | maidenhood",
+   "smash | smashed | smashing",
+   "proposition | propose | propositional",
+   "steward | stewardship | stewarded",
+   "council | councilor",
+   "convene | convention | convened",
+   "humidity | humid | humidly",
+   "fond | fondness | fondly",
+   "pact | ",
+   "endorse | endorsement | endorsed",
+   "devil | devilish | devilishly",
+   "franchise | franchising | franchised",
+   "castle | ",
+   "composite | composition",
+   "impart | impartation | imparted",
+   "magnificent | magnificence | magnificently",
+   "tablet | tableted",
+   "persist | persistence | persistent",
+   "skyscraper | ",
+   "monotonous | monotony | monotonously",
+   "cop | ",
+   "condemn | condemnation | condemned",
+   "distress | distressed | distressing",
+   "communism | communist",
+   "descendant | descend | descent",
+   "circumstance | circumstantial",
+   "cannon | cannonade",
+   "rigorous | rigor | rigorously",
+   "fatal | fatality | fatally",
+   "cumulative | cumulate | cumulatively",
+   "idiot | idiotic | idiotically",
+   "bureaucracy | bureaucrat | bureaucratic",
+   "paste | pasted | pasting"
+  ],
+  "6-7": [
+   "scrutiny | scrutinize | scrutinizing",
+   "acclaim | acclaimed | acclamation",
+   "prevalent | prevalence | prevalently",
+   "differentiate | differentiation | differentiated",
+   "strife | ",
+   "abound | abundance | abundant",
+   "loyalty | loyal | loyally",
+   "adhere | adherence | adherent",
+   "sociable | sociability | sociably",
+   "classification | classify | classified",
+   "currency | ",
+   "variance | variant | vary",
+   "merry | merriness | merrily",
+   "assassinate | assassination | assassin",
+   "very | ",
+   "handicap | handicapped",
+   "fringe | fringed",
+   "decent | decency | decently",
+   "cruise | cruiser | cruising",
+   "novelty | novel",
+   "embed | embedded | embedding",
+   "singular | singularity | singularly",
+   "acute | acuteness | acutely",
+   "superb | superbly",
+   "undo | undone | undoing",
+   "array | arrayed",
+   "patch | patched | patching",
+   "summon | summoning | summoned",
+   "senator | senate | senatorial",
+   "paradigm | paradigmatic",
+   "decay | decayed | decaying",
+   "recur | recurrence | recurrent",
+   "analog | analogous | analogy",
+   "hurricane | ",
+   "integrity | ",
+   "diagram | diagrammatic | diagrammed",
+   "fraction | fractional | fractionally",
+   "stool | ",
+   "trail | trailer | trailing",
+   "burglar | burglary | burgle",
+   "incorporate | incorporation | incorporated",
+   "antique | antiquity",
+   "salient | salience | saliently",
+   "mentor | mentorship | mentored",
+   "rebel | rebellion | rebellious",
+   "infrared | ",
+   "purify | purification | purified"
+  ],
+  "6-8": [
+   "alter | alteration | altered",
+   "technician | technical | technically",
+   "poverty | poor | poorly",
+   "surface | surfaced | surfacing",
+   "vest | vested | vesting",
+   "prestige | prestigious | prestigiously",
+   "contempt | contemptuous | contemptuously",
+   "retail | retailer | retailing",
+   "ballot | balloting",
+   "liner | line | lined",
+   "terrify | terror | terrified",
+   "dwelling | dwell | dweller",
+   "quarrel | quarrelsome | quarreling",
+   "compartment | compartmentalize | compartmentalized",
+   "rotate | rotation | rotatory",
+   "sparkle | sparkling | sparkly",
+   "engineer | engineering | engineered",
+   "overtime | ",
+   "liable | liability",
+   "dual | duality | dually",
+   "virgin | virginity | virginal",
+   "fluctuate | fluctuation | fluctuating",
+   "brake | braking | braked",
+   "masculine | masculinity",
+   "nonsense | nonsensical",
+   "utilize | utilization | utilizable",
+   "separate | separation | separately",
+   "standpoint | ",
+   "denounce | denunciation | denounced",
+   "capacity | capacious",
+   "check | checker | checkable",
+   "priest | priesthood",
+   "artefact | ",
+   "duplicate | duplication | duplicated",
+   "nasty | nastiness | nastily",
+   "lot | allot | allotted",
+   "scratch | scratched | scratching",
+   "nephew | ",
+   "bowel | bowels",
+   "radical | radicalism | radically",
+   "fume | fumigate | fuming",
+   "clergy | clergyman | clerical",
+   "suspicion | suspect | suspicious",
+   "extinguish | extinction | extinguishable",
+   "levy | levied",
+   "rival | rivalry | rivalrous",
+   "minister | ministry | ministerial",
+   "invade | invasion | invasive",
+   "renew | renewal | renewable",
+   "deputy | deputize | deputation",
+   "submarine | submersible",
+   "broom | sweep",
+   "slight | slightly | slightness",
+   "comprise | comprised",
+   "curve | curved | curving",
+   "personnel | ",
+   "resemblance | resemble",
+   "withdraw | withdrawal | withdrawn",
+   "scramble | scrambled | scrambling",
+   "provision | provide | provisional",
+   "dome | domed",
+   "obscure | obscurity | obscurely",
+   "sketch | sketchy | sketched",
+   "layoff | lay off"
+  ]
+ },
+ "sentences": [
+  {
+   "id": 721,
+   "unit": "6-5",
+   "en": "During the siege, the naval forces used advanced weaponry and generators to maintain the infrastructure, while the enemy attempted to besiege and shutter the port facilities."
+  },
+  {
+   "id": 722,
+   "unit": "6-5",
+   "en": "The freelance dealer was inclined to dispose of the batch of kits quickly, fearing the steep market decline and deceptive offers from competitors."
+  },
+  {
+   "id": 723,
+   "unit": "6-5",
+   "en": "Officials envisaged abolishing the customary censorship policies that had long distorted public opinion, aiming for a more open society."
+  },
+  {
+   "id": 724,
+   "unit": "6-5",
+   "en": "The retreating army, reluctant to abandon their posts, left behind a disposable kitbag filled with essential supplies and documents extracted from the battlefield."
+  },
+  {
+   "id": 725,
+   "unit": "6-5",
+   "en": "Despite the deceptive allure of quick profits, the dealer proceeded cautiously, aware that the steep incline of market prices could quickly reverse."
+  },
+  {
+   "id": 726,
+   "unit": "6-5",
+   "en": "The exemplary activist advocated for the abolition of outdated customs and stressed the importance of infrastructure development versus maintaining the status quo."
+  },
+  {
+   "id": 727,
+   "unit": "6-5",
+   "en": "Toil and perseverance were necessary for the freelance journalist who, amid censorship, struggled to report accurately without being distorted by political pressure."
+  },
+  {
+   "id": 728,
+   "unit": "6-5",
+   "en": "The sacredness of the ancient site was conspicuously evident in the columnar ruins that had withstood centuries of decay and human interference."
+  },
+  {
+   "id": 729,
+   "unit": "6-5",
+   "en": "The committee explicitly outlined procedural reforms designed to generate a more transparent and accountable system, reflecting the shifting inclinations of the new generation."
+  },
+  {
+   "id": 730,
+   "unit": "6-6",
+   "en": "The ambassador delivered a proclamation outlining the country's new democratic reforms."
+  },
+  {
+   "id": 731,
+   "unit": "6-6",
+   "en": "She inherited a castle from her grandmother, a symbol of her noble descent and family inheritance."
+  },
+  {
+   "id": 732,
+   "unit": "6-6",
+   "en": "His implicit message was clear, even if he didn’t proclaim his opinion outright."
+  },
+  {
+   "id": 733,
+   "unit": "6-6",
+   "en": "Under harsh circumstances, the communist regime faced strong condemnation from the international community."
+  },
+  {
+   "id": 734,
+   "unit": "6-6",
+   "en": "The linguist was fond of studying encyclopedic texts to uncover the implications of ancient languages."
+  },
+  {
+   "id": 735,
+   "unit": "6-6",
+   "en": "The council convened to discuss economic incentives for small business franchise development."
+  },
+  {
+   "id": 736,
+   "unit": "6-6",
+   "en": "Despite the distress of defeat, the team persisted, driven by their coach’s unwavering rigor."
+  },
+  {
+   "id": 737,
+   "unit": "6-6",
+   "en": "As a descendant of royalty, she felt obligated to uphold the magnificence of her family's traditions."
+  },
+  {
+   "id": 738,
+   "unit": "6-6",
+   "en": "The cumulative effect of humidity and heat caused many guests to leave the outdoor event early."
+  },
+  {
+   "id": 739,
+   "unit": "6-6",
+   "en": "A bureaucratic delay in the embassy resulted in the cancellation of several pacts with foreign dignitaries."
+  },
+  {
+   "id": 740,
+   "unit": "6-6",
+   "en": "His fondness for history was reflected in his encyclopedic knowledge of ancient wars and skyscraper architecture."
+  },
+  {
+   "id": 741,
+   "unit": "6-6",
+   "en": "That idiotic stunt almost caused a fatality, which would have been a fatal mistake."
+  },
+  {
+   "id": 742,
+   "unit": "6-7",
+   "en": "Under intense scrutiny, the acclaimed scientist differentiated between prevalent theories, though political strife threatened to undo his research progress."
+  },
+  {
+   "id": 743,
+   "unit": "6-7",
+   "en": "The senator's loyalty to his principles was abundantly clear when he adhered to decent conduct despite the rebellious faction's attempts to assassinate his character."
+  },
+  {
+   "id": 744,
+   "unit": "6-7",
+   "en": "Sociable by nature, the mentor embedded novel ideas into his lectures while acutely aware of the variance in student comprehension levels."
+  },
+  {
+   "id": 745,
+   "unit": "6-7",
+   "en": "The classified diagram arrayed all salient points about hurricane patterns, though a fraction of the data remained analog rather than digital."
+  },
+  {
+   "id": 746,
+   "unit": "6-7",
+   "en": "With superb integrity, the antique dealer refused to incorporate stolen goods into his collection, summoning authorities when he spotted trailing evidence of burglary."
+  },
+  {
+   "id": 747,
+   "unit": "6-7",
+   "en": "The recurrent decay in urban infrastructure became singularly apparent after the hurricane, when patches on roads proved wholly inadequate."
+  },
+  {
+   "id": 748,
+   "unit": "6-7",
+   "en": "\"Purify your motives,\" the wise mentor advised, \"lest petty rivalries become your undoing in this paradigmatic institution.\""
+  },
+  {
+   "id": 749,
+   "unit": "6-7",
+   "en": "The infrared scan revealed acutely detailed images of the ancient manuscript, its embedded writing barely visible to the naked eye."
+  },
+  {
+   "id": 750,
+   "unit": "6-7",
+   "en": "Amidst merriment at the fringe festival, a sobering discussion emerged about how currency fluctuations affect society's most handicapped members."
+  },
+  {
+   "id": 751,
+   "unit": "6-7",
+   "en": "The rebellious scholar's critique of prevailing paradigms was initially met with scorn, but later gained traction through his meticulous scrutiny of evidence."
+  },
+  {
+   "id": 752,
+   "unit": "6-7",
+   "en": "While cruising through antiquities, the collector noticed with acute disappointment how time had decayed the once-superb craftsmanship."
+  },
+  {
+   "id": 753,
+   "unit": "6-7",
+   "en": "The senator's adherence to protocol was tested when summoned to explain variances in the classified budget array."
+  },
+  {
+   "id": 754,
+   "unit": "6-7",
+   "en": "In the aftermath of the burglary, investigators diagrammed the trail of stolen artifacts with singular precision."
+  },
+  {
+   "id": 755,
+   "unit": "6-7",
+   "en": "The mentor's analogy comparing political strife to a raging hurricane resonated deeply with his mentored students."
+  },
+  {
+   "id": 756,
+   "unit": "6-7",
+   "en": "Though the antique chair's patched legs showed visible decay, its salient historical value remained undiminished under expert scrutiny."
+  },
+  {
+   "id": 757,
+   "unit": "6-8",
+   "en": "The technician implemented a technically sound solution that altered the system’s core structure, prompting an immediate but necessary alteration of procedures."
+  },
+  {
+   "id": 758,
+   "unit": "6-8",
+   "en": "Despite years of poverty, the poorly clothed child spoke with a dignity that made the visiting minister reconsider his standpoint on aid distribution."
+  },
+  {
+   "id": 759,
+   "unit": "6-8",
+   "en": "A surfaced report revealed that surfacing materials used in low-income dwellings were substandard, increasing liability for the construction firm."
+  },
+  {
+   "id": 760,
+   "unit": "6-8",
+   "en": "The vested interests of the board made any alteration nearly impossible, and the process of vesting new powers required an amendment to the charter."
+  },
+  {
+   "id": 761,
+   "unit": "6-8",
+   "en": "Prestigious universities often appear prestigiously ranked, though some question whether such rankings reflect true academic capacity."
+  },
+  {
+   "id": 762,
+   "unit": "6-8",
+   "en": "Her contempt for the rivalrous media industry was evident in her contemptuous tone and the way she contemptuously dismissed questions about prestige."
+  },
+  {
+   "id": 763,
+   "unit": "6-8",
+   "en": "Retailers reported a downturn in retailing figures after a failed marketing campaign, with ballots indicating widespread consumer dissatisfaction."
+  },
+  {
+   "id": 764,
+   "unit": "6-8",
+   "en": "The ship's liner was carefully inspected, and workers lined the hold with protective materials before the precious artefacts were loaded."
+  },
+  {
+   "id": 765,
+   "unit": "6-8",
+   "en": "The terror induced by the explosion terrified local dwellers, many of whom now live in fear, refusing to dwell near the blast site."
+  }
+ ]
+}

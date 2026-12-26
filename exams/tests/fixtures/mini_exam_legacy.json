@@ -1,0 +1,640 @@
+{
+  "year": 2004,
+  "title": "2004年全国硕士研究生招生考试英语试题（测试精简样例）",
+  "format_era": "legacy_2001_2004",
+  "source_pdf": "真题/真题及答案速查（2001-2024）/2004年真题及答案速查【公众号：南山 小菊花】.pdf",
+  "page_count": 14,
+  "answer_source": "pdf",
+  "answer_reference_note": null,
+  "answer_summary": {
+    "1": "A",
+    "2": "D",
+    "3": "B",
+    "4": "合理分配资源的学校能帮助年轻学习者满怀信心地解读陌生文本。",
+    "5": "见范文"
+  },
+  "status": "reviewed",
+  "sections": [
+    {
+      "id": "cloze",
+      "section_label": "Section I · Use of English",
+      "type": "cloze",
+      "points": 10,
+      "directions": "Read the following text. Choose the best word(s) for each numbered blank.",
+      "title": null,
+      "paragraphs": [
+        {
+          "paragraph_no": 1,
+          "role_note": "回顾早期学者审慎解读线索与改革受阻的情形。",
+          "sentences": [
+            {
+              "id": "2004-CL-P1-S1",
+              "en": "Early scholars had to interpret ambiguous clues carefully before publishing a claim.",
+              "en_with_blanks": "Early scholars had to {{1}} ambiguous clues carefully before publishing a claim.",
+              "en_filled": "Early scholars had to interpret ambiguous clues carefully before publishing a claim.",
+              "zh": "早期学者在发表论断之前，必须审慎地解读模棱两可的线索。",
+              "literal_zh": null,
+              "is_complex": false,
+              "difficulty": 2,
+              "syntax_segments": [
+                {
+                  "text": "Early scholars",
+                  "role": "subject"
+                },
+                {
+                  "text": " ",
+                  "role": "plain"
+                },
+                {
+                  "text": "had to interpret",
+                  "role": "predicate"
+                },
+                {
+                  "text": " ",
+                  "role": "plain"
+                },
+                {
+                  "text": "ambiguous clues",
+                  "role": "object"
+                },
+                {
+                  "text": " ",
+                  "role": "plain"
+                },
+                {
+                  "text": "carefully",
+                  "role": "adverbial"
+                },
+                {
+                  "text": " ",
+                  "role": "plain"
+                },
+                {
+                  "text": "before publishing a claim",
+                  "role": "adverbial",
+                  "note": "介词短语作时间状语"
+                },
+                {
+                  "text": ".",
+                  "role": "plain"
+                }
+              ],
+              "syntax_outline": null,
+              "grammar_tags": [],
+              "grammar_notes": [],
+              "vocab_refs": [
+                {
+                  "vocab_id": "2004-V001",
+                  "surface": "interpret"
+                }
+              ]
+            },
+            {
+              "id": "2004-CL-P1-S2",
+              "en": "Many committees tried to postpone reform, yet they fought with no success.",
+              "en_with_blanks": "Many committees tried to postpone reform, yet they fought {{2}} no success.",
+              "en_filled": "Many committees tried to postpone reform, yet they fought with no success.",
+              "zh": "许多委员会试图推迟改革，但他们的抵制毫无成效。",
+              "literal_zh": null,
+              "is_complex": false,
+              "difficulty": 2,
+              "syntax_segments": [
+                {
+                  "text": "Many committees",
+                  "role": "subject"
+                },
+                {
+                  "text": " ",
+                  "role": "plain"
+                },
+                {
+                  "text": "tried",
+                  "role": "predicate"
+                },
+                {
+                  "text": " ",
+                  "role": "plain"
+                },
+                {
+                  "text": "to postpone reform",
+                  "role": "object"
+                },
+                {
+                  "text": ", ",
+                  "role": "plain"
+                },
+                {
+                  "text": "yet",
+                  "role": "connector"
+                },
+                {
+                  "text": " ",
+                  "role": "plain"
+                },
+                {
+                  "text": "they",
+                  "role": "subject"
+                },
+                {
+                  "text": " ",
+                  "role": "plain"
+                },
+                {
+                  "text": "fought",
+                  "role": "predicate"
+                },
+                {
+                  "text": " ",
+                  "role": "plain"
+                },
+                {
+                  "text": "with no success",
+                  "role": "adverbial",
+                  "note": "固定介词短语，表结果“徒劳无功”"
+                },
+                {
+                  "text": ".",
+                  "role": "plain"
+                }
+              ],
+              "syntax_outline": null,
+              "grammar_tags": [],
+              "grammar_notes": [],
+              "vocab_refs": [
+                {
+                  "vocab_id": "2004-V003",
+                  "surface": "with no success"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question_no": 1,
+          "stem": "",
+          "stem_zh": "第 1 空完形填空",
+          "question_type": "词义辨析",
+          "options": [
+            {
+              "key": "A",
+              "text": "interpret",
+              "zh": "解读；解释",
+              "is_correct": true,
+              "error_type": null,
+              "analysis": "interpret ambiguous clues 意为“解读模棱两可的线索”，与语境及后半句发布论断的逻辑一致。"
+            },
+            {
+              "key": "B",
+              "text": "invent",
+              "zh": "编造；发明",
+              "is_correct": false,
+              "error_type": "reversed_logic",
+              "analysis": "invent 会歪曲学术研究审慎核查线索的原意。"
+            },
+            {
+              "key": "C",
+              "text": "forget",
+              "zh": "忘记",
+              "is_correct": false,
+              "error_type": "wrong_meaning",
+              "analysis": "与副词 carefully 及发表前的严谨动作矛盾。"
+            },
+            {
+              "key": "D",
+              "text": "cancel",
+              "zh": "取消",
+              "is_correct": false,
+              "error_type": "wrong_collocation",
+              "analysis": "cancel 通常搭配会议、订单等，不与 ambiguous clues 搭配。"
+            }
+          ],
+          "correct_answer": "A",
+          "evidence_sentence_ids": [
+            "2004-CL-P1-S1"
+          ],
+          "paraphrase_pair": null,
+          "solution_steps": [
+            "结合主语 scholars 和宾语 ambiguous clues，判断此处应表达“解析、解读”动作。",
+            "逐一排查词义与搭配，确定 A 项 interpret 正确。"
+          ]
+        },
+        {
+          "question_no": 2,
+          "stem": "",
+          "stem_zh": "第 2 空完形填空",
+          "question_type": "固定搭配",
+          "options": [
+            {
+              "key": "A",
+              "text": "from",
+              "zh": "来自",
+              "is_correct": false,
+              "error_type": "wrong_collocation",
+              "analysis": "英语中无 from no success 表达。"
+            },
+            {
+              "key": "B",
+              "text": "into",
+              "zh": "进入",
+              "is_correct": false,
+              "error_type": "wrong_collocation",
+              "analysis": "into 不用于表示“没有成功”的状态。"
+            },
+            {
+              "key": "C",
+              "text": "over",
+              "zh": "在……上方；关于",
+              "is_correct": false,
+              "error_type": "wrong_connector",
+              "analysis": "over 无法与 no success 组成结果状语。"
+            },
+            {
+              "key": "D",
+              "text": "with",
+              "zh": "带着；以……结果",
+              "is_correct": true,
+              "error_type": null,
+              "analysis": "with no success 为固定搭配，表示“毫无结果、未能成功”。"
+            }
+          ],
+          "correct_answer": "D",
+          "evidence_sentence_ids": [
+            "2004-CL-P1-S2"
+          ],
+          "paraphrase_pair": null,
+          "solution_steps": [
+            "根据空后 no success 识别固定介词搭配 with no success。",
+            "选 D。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "reading_a_1",
+      "section_label": "Section II Part A · Reading Comprehension",
+      "type": "reading_a",
+      "points": 40,
+      "directions": "Read the following passage carefully and choose the best answer to the question.",
+      "title": "Value of Early Reading",
+      "paragraphs": [
+        {
+          "paragraph_no": 1,
+          "role_note": "用表语前置倒装强调研究者归功于早期阅读的优势。",
+          "sentences": [
+            {
+              "id": "2004-R1-P1-S1",
+              "en": "Less well known is the advantage that researchers allocate to early reading.",
+              "en_with_blanks": null,
+              "en_filled": null,
+              "zh": "鲜为人知的是研究者归功于早期阅读的优势。",
+              "literal_zh": "较少为人所知的是那项研究者分配给早期阅读的优势。",
+              "is_complex": true,
+              "difficulty": 4,
+              "syntax_segments": [
+                {
+                  "text": "Less well known",
+                  "role": "inversion",
+                  "note": "比较级表语前置构成全部倒装"
+                },
+                {
+                  "text": " ",
+                  "role": "plain"
+                },
+                {
+                  "text": "is",
+                  "role": "predicate"
+                },
+                {
+                  "text": " ",
+                  "role": "plain"
+                },
+                {
+                  "text": "the advantage",
+                  "role": "subject",
+                  "note": "真正主语后置"
+                },
+                {
+                  "text": " ",
+                  "role": "plain"
+                },
+                {
+                  "text": "that researchers allocate to early reading",
+                  "role": "clause",
+                  "note": "that 引导定语从句修饰 advantage"
+                },
+                {
+                  "text": ".",
+                  "role": "plain"
+                }
+              ],
+              "syntax_outline": "主干（还原语序）：The advantage is less well known. 定语从句：that researchers allocate to early reading（修饰先行词 advantage）。",
+              "grammar_tags": [
+                "full_inversion_predicative",
+                "nested_attributive_clause"
+              ],
+              "grammar_notes": [
+                "Less well known 置于句首作前置表语，系动词 is 后面的 the advantage 才是真正主语。",
+                "定语从句 that researchers allocate to early reading 紧跟先行词 advantage，适用定语从句先行词定位与拆句翻译方法（此处为单层示例，关联 nested_attributive_clause 卡片复习）。"
+              ],
+              "vocab_refs": [
+                {
+                  "vocab_id": "2004-V002",
+                  "surface": "allocate"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question_no": 3,
+          "stem": "What does the author imply about the advantage linked to early reading?",
+          "stem_zh": "关于与早期阅读相关的优势，作者暗示了什么？",
+          "question_type": "推理判断题",
+          "options": [
+            {
+              "key": "A",
+              "text": "It is widely praised by every parent.",
+              "zh": "它受到每一位家长的广泛称赞。",
+              "is_correct": false,
+              "error_type": "too_absolute",
+              "analysis": "原文明确说 less well known，与 widely praised 矛盾且 every 过于绝对。"
+            },
+            {
+              "key": "B",
+              "text": "It receives less public recognition than it exists.",
+              "zh": "它所获得的公众认知相对有限。",
+              "is_correct": true,
+              "error_type": null,
+              "analysis": "精准对应 Less well known is the advantage。"
+            },
+            {
+              "key": "C",
+              "text": "It has been completely rejected by researchers.",
+              "zh": "它已被研究者彻底否定。",
+              "is_correct": false,
+              "error_type": "distorted",
+              "analysis": "原文指出研究者将这一优势归功于早期阅读，并非否定。"
+            },
+            {
+              "key": "D",
+              "text": "It only applies to adult university courses.",
+              "zh": "它仅适用于成人大学课程。",
+              "is_correct": false,
+              "error_type": "too_narrow",
+              "analysis": "原文讨论 early reading，未将其限定于大学课程。"
+            }
+          ],
+          "correct_answer": "B",
+          "evidence_sentence_ids": [
+            "2004-R1-P1-S1"
+          ],
+          "paraphrase_pair": "Less well known is the advantage ↔ It receives less public recognition",
+          "solution_steps": [
+            "先将倒装句还原为 The advantage that researchers allocate to early reading is less well known。",
+            "抓住核心表语 less well known，锁定同义选项 B。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "translation",
+      "section_label": "Section II Part B · Translation",
+      "type": "translation",
+      "points": 10,
+      "directions": "Translate the underlined sentence into Chinese.",
+      "title": null,
+      "paragraphs": [
+        {
+          "paragraph_no": 1,
+          "role_note": "说明学校合理配置资源对阅读能力培养的作用。",
+          "sentences": [
+            {
+              "id": "2004-TR-P1-S1",
+              "en": "Schools that allocate resources wisely help young learners interpret unfamiliar texts with confidence.",
+              "en_with_blanks": null,
+              "en_filled": null,
+              "zh": "明智分配资源的学校能帮助年轻学习者满怀信心地解读陌生文本。",
+              "literal_zh": null,
+              "is_complex": false,
+              "difficulty": 3,
+              "syntax_segments": [
+                {
+                  "text": "Schools",
+                  "role": "subject"
+                },
+                {
+                  "text": " ",
+                  "role": "plain"
+                },
+                {
+                  "text": "that allocate resources wisely",
+                  "role": "clause",
+                  "note": "定语从句修饰 Schools"
+                },
+                {
+                  "text": " ",
+                  "role": "plain"
+                },
+                {
+                  "text": "help",
+                  "role": "predicate"
+                },
+                {
+                  "text": " ",
+                  "role": "plain"
+                },
+                {
+                  "text": "young learners",
+                  "role": "object"
+                },
+                {
+                  "text": " ",
+                  "role": "plain"
+                },
+                {
+                  "text": "interpret unfamiliar texts with confidence",
+                  "role": "non_finite",
+                  "note": "省略 to 的不定式作宾语补足语"
+                },
+                {
+                  "text": ".",
+                  "role": "plain"
+                }
+              ],
+              "syntax_outline": null,
+              "grammar_tags": [],
+              "grammar_notes": [],
+              "vocab_refs": [
+                {
+                  "vocab_id": "2004-V002",
+                  "surface": "allocate"
+                },
+                {
+                  "vocab_id": "2004-V001",
+                  "surface": "interpret"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "translation_items": [
+        {
+          "question_no": 4,
+          "sentence_id": "2004-TR-P1-S1",
+          "underlined_en": "Schools that allocate resources wisely help young learners interpret unfamiliar texts with confidence.",
+          "official_zh": "合理分配资源的学校能帮助年轻学习者满怀信心地解读陌生文本。",
+          "score_chunks": [
+            {
+              "en_chunk": "Schools that allocate resources wisely",
+              "literal": "明智地分配资源的学校",
+              "polished": "合理分配资源的学校",
+              "trap_note": "allocate 在资源语境下宜译为“分配/配置”，勿泛译为“安排”。"
+            },
+            {
+              "en_chunk": "help young learners interpret unfamiliar texts with confidence",
+              "literal": "帮助年轻学习者自信地解释不熟悉的文本",
+              "polished": "能帮助年轻学习者满怀信心地解读陌生文本",
+              "trap_note": "with confidence 可灵活前置修饰动词“解读”。"
+            }
+          ],
+          "polished_zh": "善于合理配置资源的学校，能够帮助年轻的学习者自信地解读陌生文本。",
+          "pitfalls": [
+            "将 allocate 误译为“允许”或“聚集”。",
+            "把 with confidence 孤立放在句末导致中文语序生硬。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "writing_b",
+      "section_label": "Section III · Writing",
+      "type": "writing_b",
+      "points": 20,
+      "directions": "Write an essay of about 200 words discussing the value of sustained reading in a digital age.",
+      "title": null,
+      "writing_task": {
+        "question_no": 5,
+        "genre": "议论文",
+        "word_limit": {
+          "min": 160,
+          "max": 240,
+          "target_text": "about 200 words"
+        },
+        "points": 20,
+        "directions_en": "Write an essay of about 200 words explaining why sustained deep reading still matters when digital summaries are widely available.",
+        "directions_zh": "写一篇约 200 词的议论文，论述在数字摘要随处可得的时代，持续深入阅读为何依然重要。",
+        "images": [],
+        "analysis": {
+          "topic_intent": "论证完整深读相较于碎片化浏览的不可替代价值，并提出切实可行的阅读习惯建议。",
+          "visual_data_reading": null,
+          "outline": [
+            "第一段：引入大学生阅读习惯分化的现象并亮明讨论背景。",
+            "第二段：从批判性解读证据与培养专注耐心两方面阐述深读优势。",
+            "第三段：辩证看待数字工具并给出具体阅读计划建议。"
+          ]
+        },
+        "model_essay": {
+          "content_origin": "authored_model_essay",
+          "word_count": 185,
+          "paragraphs": [
+            {
+              "en": "In recent years, reading habits among university students across many campuses have become a subject of lively discussion. While some students prefer fragmented updates from digital feeds, others insist that sustained reading of complete books remains indispensable for independent thinking and careful judgment.",
+              "zh": "近年来，许多校园里大学生的阅读习惯成为热烈讨论的话题。尽管一些学生偏爱来自数字信息流的碎片化内容，但另一些人坚持认为，持续阅读完整书籍对于独立思考与审慎判断依然不可或缺。",
+              "role": "introduction",
+              "highlights": [
+                "fragmented updates",
+                "remains indispensable for independent thinking"
+              ],
+              "frame_pattern": "In recent years, [topic] has become a subject of lively discussion. While some ..., others insist that ..."
+            },
+            {
+              "en": "From my perspective, steady deep reading offers reliable advantages that quick browsing can rarely match. First, following an extended argument trains readers to examine evidence critically and interpret complex ideas without jumping to hasty conclusions. Second, allocating regular quiet hours to books nurtures patience and concentration, qualities that benefit both academic study and future professional life. By contrast, relying solely on brief summaries often encourages passive reception and weakens our ability to evaluate conflicting viewpoints thoughtfully.",
+              "zh": "在我看来，持之以恒的深度阅读具有快速浏览难以企及的可靠优势。首先，跟进长篇论证能够训练读者批判性地审视证据并解读复杂观点，而非仓促下结论。其次，定期安排安静时段读书能培养耐心与专注力，这些品质对学业和未来职场都大有裨益。相比之下，仅依赖简短摘要往往滋长被动接受，并削弱我们深思熟虑地评估对立观点的能力。",
+              "role": "body",
+              "highlights": [
+                "jumping to hasty conclusions",
+                "allocating regular quiet hours to books"
+              ],
+              "frame_pattern": "From my perspective, [A] offers reliable advantages that [B] can rarely match."
+            },
+            {
+              "en": "Admittedly, digital tools make it convenient to locate facts quickly when deadlines are tight. Yet technology should support rather than replace thoughtful study. Therefore, students should establish a realistic weekly reading plan, discuss challenging chapters with peers, and pause to summarize key insights in their own words. Only by combining efficient tools with disciplined reading can young learners cultivate lasting intellectual curiosity and sound practical judgment.",
+              "zh": "诚然，在时间紧迫时，数字工具让我们能够迅速查找事实。然而，技术应当服务而非取代深度思考。因此，学生应制定切实可行的每周阅读计划，与同伴探讨有难度的章节，并停下来用自己的话总结核心洞见。唯有将高效工具与自律阅读相结合，年轻学习者才能培养持久的求知欲与稳健务实的判断力。",
+              "role": "conclusion",
+              "highlights": [
+                "support rather than replace",
+                "Only by combining ... can young learners ..."
+              ],
+              "frame_pattern": "Only by combining [A] with [B] can [group] cultivate [outcome]."
+            }
+          ]
+        },
+        "reusable_frames": [
+          "From my perspective, [A] offers reliable advantages that [B] can rarely match.",
+          "Only by combining [A] with [B] can [group] cultivate [outcome]."
+        ],
+        "vocab_refs": [
+          "2004-V001",
+          "2004-V002"
+        ]
+      }
+    }
+  ],
+  "vocab": [
+    {
+      "id": "2004-V001",
+      "headword": "interpret",
+      "phonetic": "/ɪnˈtɜːprət/",
+      "pos": "v.",
+      "context_meaning": "解读；解释",
+      "base_meaning": "解释；口译",
+      "category": "exam_core",
+      "note": "跨年份高频核心词，与 2024 年样例共享词条以测试跨年聚合。",
+      "sentence_ids": [
+        "2004-CL-P1-S1",
+        "2004-TR-P1-S1"
+      ],
+      "in_core_vocab": false,
+      "matched_core_word": null,
+      "core_unit": null
+    },
+    {
+      "id": "2004-V002",
+      "headword": "allocate",
+      "phonetic": "/ˈæləkeɪt/",
+      "pos": "v.",
+      "context_meaning": "归功于；分配",
+      "base_meaning": "分配；拨给",
+      "category": "exam_core",
+      "note": "常用搭配 allocate A to B，既可表分配资源，也可引申为将某项功劳或优势归于某事物。",
+      "sentence_ids": [
+        "2004-R1-P1-S1",
+        "2004-TR-P1-S1"
+      ],
+      "in_core_vocab": false,
+      "matched_core_word": null,
+      "core_unit": null
+    },
+    {
+      "id": "2004-V003",
+      "headword": "with no success",
+      "phonetic": null,
+      "pos": "phr.",
+      "context_meaning": "毫无成功；徒劳无功",
+      "base_meaning": null,
+      "category": "collocation",
+      "note": "与 2024 年样例共享的高频结果搭配。",
+      "sentence_ids": [
+        "2004-CL-P1-S2"
+      ],
+      "in_core_vocab": false,
+      "matched_core_word": null,
+      "core_unit": null
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "version": "1.0",
+  "cards": [
+    {
+      "id": "full_inversion_predicative",
+      "title": "表语前置全部倒装",
+      "category": "倒装",
+      "formula": "表语（形容词/分词/介词短语/副词比较级） + 系动词（be 等） + 主语（常带长修饰语）",
+      "core_rules": [
+        "当表语较短、需要突出评价或承接上文，且主语带有较长定语从句或修饰语时，常将表语提前并构成全部倒装。",
+        "系动词的单复数形式必须与后置的真正主语保持一致，而非与前置表语中的名词一致。",
+        "还原语序时，先把系动词后的主语及其修饰成分移回句首，再把前置表语放回系动词后。"
+      ],
+      "pitfalls": [
+        "误把前置表语当成主语，导致主谓一致判断错误或主干翻译颠倒。",
+        "忽略后置主语往往一直延伸到句末（含定语从句或同位语从句），截断过早造成理解残缺。"
+      ],
+      "mnemonic": "头重脚轻倒着摆，表语在前主语后；系动词前看真主，先还顺装再翻译。",
+      "comparison_table": {
+        "headers": [
+          "倒装类型",
+          "句首触发成分",
+          "语序结构",
+          "典型例句"
+        ],
+        "rows": [
+          [
+            "表语前置全部倒装",
+            "形容词/分词/介词短语表语",
+            "表语 + be + 主语",
+            "Equally revealing is the habit that guides scholars."
+          ],
+          [
+            "否定副词部分倒装",
+            "never / seldom / little / not only 等",
+            "否定词 + 助动词/情态动词 + 主语 + 谓语",
+            "Seldom do researchers ignore early warning signs."
+          ],
+          [
+            "地点副词全部倒装",
+            "here / there / 地点介词短语",
+            "地点成分 + 不及物动词 + 名词主语",
+            "Among the papers lies a crucial methodological clue."
+          ]
+        ]
+      },
+      "mini_exercises": [
+        {
+          "prompt": "请将下列倒装句还原为正常语序并指出真正主语：Less well known is the advantage that researchers allocate to early reading.",
+          "answer": "正常语序：The advantage that researchers allocate to early reading is less well known. 真正主语：the advantage that researchers allocate to early reading。",
+          "explanation": "句首 Less well known 为比较级表语，系动词 is 后才是带定语从句的真正主语。"
+        },
+        {
+          "prompt": "判断正误并说明理由：Equally important are the principle behind the rule and the evidence cited in the report.",
+          "answer": "正确。",
+          "explanation": "后置主语为 A and B 并列结构，表示复数概念，因此系动词用 are 与真正主语保持一致。"
+        }
+      ],
+      "summary_tip": "阅读中见到“形容词/分词/介词短语 + be + 名词短语”开头时，立即识别为表语前置倒装，还原成“主语 + be + 表语”再抓取句子重心。",
+      "added_in_batch": "fixture"
+    },
+    {
+      "id": "nested_attributive_clause",
+      "title": "嵌套定语从句",
+      "category": "从句",
+      "formula": "先行词 A + 关系词1（that/which/who...） + ... + 先行词 B + 关系词2（who/which/that...） + 从句谓语",
+      "core_rules": [
+        "外层定语从句修饰主干中的先行词 A，其内部出现的名词 B 可再引出内层定语从句，形成逐层右嵌套结构。",
+        "拆分时应先找到每一层关系词所指代的先行词，优先依据单复数、语义搭配和“人/物”特征判定归属。",
+        "翻译长嵌套句时可先译主干或内层短定语，必要时将长定语拆成独立短句，避免连续多个“的”字堆叠。"
+      ],
+      "pitfalls": [
+        "把内层关系词误挂到最前面的先行词 A 上，导致逻辑主语错位。",
+        "在阅读和翻译中直接直译成“……的……的……”，句子晦涩且易丢分。"
+      ],
+      "mnemonic": "遇关系词画括号，先找最近先行词；人用 who 物 which，层层拆开别堆“的”。",
+      "comparison_table": null,
+      "mini_exercises": [
+        {
+          "prompt": "标出下列句子中两层定语从句各自的先行词：the disciplined habit that guides scholars who interpret evidence before declaring conclusions",
+          "answer": "外层 that 从句的先行词是 habit；内层 who 从句的先行词是 scholars。",
+          "explanation": "habit 为事物由 that 引导，scholars 为人由 who 引导，二者形成“habit ← that ... scholars ← who ...”的嵌套链条。"
+        }
+      ],
+      "summary_tip": "长难句出现连续两个关系词时，按“由内向外画界、由外向内理逻辑”的顺序拆解，并在翻译时把过长的外层定语转译为并列分句。",
+      "added_in_batch": "fixture"
+    }
+  ]
+}

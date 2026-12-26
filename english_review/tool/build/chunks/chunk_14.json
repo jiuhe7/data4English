@@ -1,0 +1,394 @@
+{
+ "unit_vocabulary": {
+  "5-12": [
+   "dilemma | dilemmatic | dilemmatically",
+   "prescription | prescribe | prescribed",
+   "refusal | refuse | refused",
+   "spear | speared | spearless",
+   "modernization | modernize | modernized",
+   "premise | premised | premiseless",
+   "herb | herbal | herbless",
+   "oval | ovally | ovalness",
+   "inn | inner | innless",
+   "terrific | terrifically | terrificness",
+   "prophet | prophetic | prophetically",
+   "deliberate | deliberation | deliberately",
+   "token | tokenism | tokenless",
+   "pour | pourer | pouring",
+   "mathematical | mathematics | mathematically",
+   "surplus | surplusage | surplusless",
+   "aggravate | aggravation | aggravated",
+   "lorry | lorried | lorryless",
+   "mingle | mingler | mingled",
+   "preserve | preservation | preserved",
+   "settlement | settle | settled",
+   "lunge | lunger | lunging",
+   "climax | climactic | climaxless",
+   "eject | ejection | ejected",
+   "indicative | indication | indicatively",
+   "fertile | fertility | fertility",
+   "advisable | advise | advisability",
+   "genre | genred | genreless",
+   "obedience | obedient | obediently",
+   "diversion | divert | diversionary",
+   "exhaust | exhaustion | exhausted"
+  ],
+  "5-13": [
+   "aural | aura | aurally",
+   "supervise | supervision | supervised",
+   "bulletin | bulletined | bulletinless",
+   "reconcile | reconciliation | reconciled",
+   "nurture | nurturer | nurtured",
+   "perpetual | perpetuity | perpetually",
+   "terminal | terminate | terminally",
+   "scold | scolder | scolding",
+   "pinch | pinched | pinchable",
+   "succeed | success | successful",
+   "mineral | mineralize | mineralized",
+   "assist | assistance | assisted",
+   "erosion | erode | erosional",
+   "enthusiastic | enthusiasm | enthusiastically",
+   "degenerate | degeneration | degenerately",
+   "cease | ceaseless | ceasing",
+   "outfit | outfitter | outfitted",
+   "rash | rashly | rashness",
+   "coupon | couponed | couponless",
+   "ribbon | ribboned | ribbonless",
+   "junction | juncture | junctional",
+   "pavement | paved | pavementless",
+   "nutrition | nutritional | nutritionally",
+   "fellowship | fellow | fellowshipless",
+   "amateur | amateurish | amateurishly",
+   "precede | precedent | preceding",
+   "nourish | nourishment | nourishing",
+   "cabinet | cabinetry | cabinetless",
+   "saturate | saturation | saturated",
+   "hazard | hazardous | hazardously",
+   "blunt | bluntness | bluntly",
+   "constitute | constitution | constitutive",
+   "petty | pettiness | pettily",
+   "inverse | inversion | inversely",
+   "ascribe | ascription | ascribed"
+  ],
+  "5-14": [
+   "punctual | punctuality | punctually",
+   "intensity | intense | intensely",
+   "coincide | coincidence | coincident",
+   "albeit | ",
+   "illiterate | illiteracy | illiterately",
+   "deceit | deceitful | deceitfully",
+   "retrieve | retrieval | retrievable",
+   "sequence | sequential | sequentially",
+   "commit | commitment | committed",
+   "stipulate | stipulation | stipulated",
+   "jargon | jargonic | jargonless",
+   "governor | govern | governorship",
+   "kill | killer | killed",
+   "quota | quotable | quotaed",
+   "implicit | implication | implicitly",
+   "specialise | specialisation | specialised",
+   "resultant | result | resultantly",
+   "versatile | versatility | versatilely",
+   "ape | apelike | aped",
+   "initiative | initiation | initiatory",
+   "pamphlet | pamphleteer | pamphletless",
+   "tragic | tragedy | tragically",
+   "costly | cost | costliness",
+   "bull | bullish | bulled"
+  ],
+  "5-15": [
+   "champion | championship | championed",
+   "equivalent | equivalence | equivalently",
+   "utter | utterance | utterly",
+   "collective | collectivity | collectively",
+   "hell | hellish | hellishly",
+   "recession | recessive | recessively",
+   "filter | filtration | filtered",
+   "ozone | ozone layer | ozonic",
+   "literacy | illiteracy | literate",
+   "deficiency | deficient | deficiently",
+   "paralyze | paralysis | paralyzed",
+   "isolate | isolation | isolated",
+   "tariff | tariffing | tariffed",
+   "inhabitant | inhabit | inhabited",
+   "facility | facilitate | facilitation",
+   "legislation | legislate | legislative",
+   "inspect | inspection | inspector",
+   "plantation | planter | planted",
+   "tedious | tedium | tediously",
+   "protest | protester | protesting",
+   "slaughter | slaughterhouse | slaughtered",
+   "panorama | panoramic | panoramically",
+   "sustain | sustainability | sustainable",
+   "diffuse | diffusion | diffusely",
+   "manual | manually | manualness",
+   "ratio | proportional | proportionally"
+  ],
+  "6-1": [
+   "daunting | daunt | daunted",
+   "impact | impactful | impacted",
+   "density | dense | densely",
+   "recipient | receive | reception",
+   "carriage | carry | carried",
+   "contagious | contagion | contagiously",
+   "seminar | seminarian | seminarist",
+   "refugee | refuge | take refuge",
+   "huddle | huddled | huddling",
+   "formation | form | formative",
+   "map | mapping | mapped",
+   "velvet | velvety",
+   "harassment | harass | harassed",
+   "surname | ",
+   "suspicious | suspicion | suspiciously",
+   "neutral | neutrality | neutrally",
+   "block | blockage | blocked",
+   "convention | conventional | conventionally",
+   "assure | assurance | assured",
+   "introduce | introduction | introductory",
+   "emit | emission | emitted",
+   "bare | bare | barely",
+   "furnace | ",
+   "calcium | ",
+   "equip | equipment | equipped",
+   "whip | whipping | whipped",
+   "jurisdiction | jurisdictional",
+   "hover | hovering | hovered",
+   "dew | dewy",
+   "exclusive | exclusion | exclusively",
+   "offset | offsetting | offset",
+   "evoke | evocation | evocative",
+   "culprit | culpability | culpable",
+   "roundabout | roundaboutness | roundaboutly",
+   "rectangle | rectangular | rectangularly",
+   "feeble | feebleness | feebly",
+   "grind | grinder | ground"
+  ]
+ },
+ "sentences": [
+  {
+   "id": 631,
+   "unit": "5-12",
+   "en": "The doctor faced a medical dilemma when the patient refused the prescribed herbal treatment, insisting on modernized chemical drugs instead."
+  },
+  {
+   "id": 632,
+   "unit": "5-12",
+   "en": "With deliberate precision, the prophet poured mathematical calculations into his oval-shaped device, creating a terrifically accurate prediction model."
+  },
+  {
+   "id": 633,
+   "unit": "5-12",
+   "en": "The preservation settlement's surplus lorry traffic aggravated local residents, who saw it as diverting attention from real environmental issues."
+  },
+  {
+   "id": 634,
+   "unit": "5-12",
+   "en": "\"This token refusal of modernization preserves our cultural heritage,\" argued the innkeeper, while obediently serving mingled herbal teas to exhausted travelers."
+  },
+  {
+   "id": 635,
+   "unit": "5-12",
+   "en": "The spear's climactic ejection from the ancient weaponry exhibit indicated how fertile the ground was for historical preservation debates."
+  },
+  {
+   "id": 636,
+   "unit": "5-12",
+   "en": "Premised on prophetic warnings, the diversionary tactics at the settlement's entrance deliberately preserved an air of mystery about their herbal research."
+  },
+  {
+   "id": 637,
+   "unit": "5-12",
+   "en": "The mathematical genius faced a terrific dilemma when his calculations indicated the surplus population would exhaust the preserved food supplies by winter."
+  },
+  {
+   "id": 638,
+   "unit": "5-12",
+   "en": "With obedient precision, the pharmacist poured the prescribed herbal mixture into oval bottles, though some patients refused this \"old-fashioned\" treatment."
+  },
+  {
+   "id": 639,
+   "unit": "5-12",
+   "en": "The lorry's sudden lunge forward aggravated the delicate preservation equipment being transported to the modernized medical settlement."
+  },
+  {
+   "id": 640,
+   "unit": "5-12",
+   "en": "\"Diversion from our traditional herbal remedies is not advisable,\" warned the elder, his prophetic tone indicating grave consequences for such refusal."
+  },
+  {
+   "id": 641,
+   "unit": "5-12",
+   "en": "The exhausted researcher's mathematical models provided indicative data that modernized farming was depleting once-fertile lands at a terrific rate."
+  },
+  {
+   "id": 642,
+   "unit": "5-12",
+   "en": "At the climax of the debate, the preservationist deliberately speared his notes with a token gesture, showing his refusal to accept the modernization plan."
+  },
+  {
+   "id": 643,
+   "unit": "5-12",
+   "en": "The settlement's herbal preservation project created a surplus of medicinal plants, though transporting them by lorry exhausted their limited funds."
+  },
+  {
+   "id": 644,
+   "unit": "5-12",
+   "en": "With obedient patience, the apprentice poured the prescribed herbal formula into oval containers, understanding the dilemma of balancing tradition and modernization."
+  },
+  {
+   "id": 645,
+   "unit": "5-12",
+   "en": "The prophet's terrific mathematical predictions about soil fertility were initially refused, but later proved accurate when the first harvests came in."
+  },
+  {
+   "id": 646,
+   "unit": "5-13",
+   "en": "The supervisor issued a bulletin warning that any rash decisions made without proper assistance could lead to hazardous consequences."
+  },
+  {
+   "id": 647,
+   "unit": "5-13",
+   "en": "After years of failed talks, the two nations finally reached reconciliation, marking the end of a conflict that had perpetually strained their junction."
+  },
+  {
+   "id": 648,
+   "unit": "5-13",
+   "en": "The amateur scientist, though lacking formal training, enthusiastically conducted nutritional experiments using only basic cabinet equipment."
+  },
+  {
+   "id": 649,
+   "unit": "5-13",
+   "en": "At the terminal, passengers were outfitted with emergency supplies as flooding eroded parts of the pavement near the main exit."
+  },
+  {
+   "id": 650,
+   "unit": "5-13",
+   "en": "The fellow’s attempt to nourish his community through education programs was ascribed to a deep belief in grassroots fellowship."
+  },
+  {
+   "id": 651,
+   "unit": "5-13",
+   "en": "A sharp scold echoed through the hallway as the teacher reprimanded a student for rashly tearing the ribbon before the ceremony."
+  },
+  {
+   "id": 652,
+   "unit": "5-13",
+   "en": "Saturated with conflicting demands, the committee ceased discussion, acknowledging that no success could proceed without compromise."
+  },
+  {
+   "id": 653,
+   "unit": "5-13",
+   "en": "He pinched the coupon between his fingers, debating whether the petty savings justified a long walk down the pavementless street."
+  },
+  {
+   "id": 654,
+   "unit": "5-13",
+   "en": "Despite being aurally impaired, she succeeded in mastering public speaking, guided by a nurturer who emphasized inverse learning techniques."
+  },
+  {
+   "id": 655,
+   "unit": "5-13",
+   "en": "The blunt outline of the proposed constitution was met with skepticism, not for its content but for the erosion of precedent it implied."
+  },
+  {
+   "id": 656,
+   "unit": "5-14",
+   "en": "The governor launched an initiative to combat illiteracy, stipulating that every child must have access to education, albeit with limited funding."
+  },
+  {
+   "id": 657,
+   "unit": "5-14",
+   "en": "His intense commitment to punctuality often coincided with increased workplace efficiency and reduced resultant delays."
+  },
+  {
+   "id": 658,
+   "unit": "5-14",
+   "en": "The pamphlet detailed the stipulations of the new quota policy, written in jargon so dense that even specialised staff needed assistance to retrieve its meaning."
+  },
+  {
+   "id": 659,
+   "unit": "5-14",
+   "en": "During the trial, the prosecutor implied—implicitly rather than directly—that the killer had acted under deceitful instructions."
+  },
+  {
+   "id": 660,
+   "unit": "5-14",
+   "en": "A tragic coincidence occurred when the sequence of system failures coincided with a power outage, preventing the timely retrieval of data."
+  },
+  {
+   "id": 661,
+   "unit": "5-14",
+   "en": "Despite being bullish about the market, the investor admitted that his confidence was based more on instinct than on any versatile analytical model."
+  },
+  {
+   "id": 662,
+   "unit": "5-14",
+   "en": "The ape in the experiment was able to sequentially arrange symbols to request food, demonstrating an intensity of focus that stunned the researchers."
+  },
+  {
+   "id": 663,
+   "unit": "5-14",
+   "en": "The illiterate worker, albeit eager to learn, struggled to follow the pamphletless safety instructions issued by the company."
+  },
+  {
+   "id": 664,
+   "unit": "5-14",
+   "en": "Her costly error stemmed from misreading a quota notice, a mistake that tragically nullified months of initiative."
+  },
+  {
+   "id": 665,
+   "unit": "5-14",
+   "en": "The commitment required to specialise in legal translation involves not only mastering jargon but also interpreting implicit cultural implications."
+  },
+  {
+   "id": 666,
+   "unit": "5-15",
+   "en": "The champion of environmental reform delivered an utter rebuke to industries whose unchecked emissions damaged the ozone layer and exposed inhabitants to health risks。"
+  },
+  {
+   "id": 667,
+   "unit": "5-15",
+   "en": "During the economic recession, many manual laborers lost access to basic facilities, highlighting a systemic deficiency in public support structures。"
+  },
+  {
+   "id": 668,
+   "unit": "5-15",
+   "en": "The newly passed legislation imposed a tariff on imported goods, aiming to sustain local production while balancing the ratio of domestic to foreign consumption。"
+  },
+  {
+   "id": 669,
+   "unit": "5-15",
+   "en": "A team of inspectors was dispatched to the remote plantation to investigate reports of tedious working conditions and improperly filtered drinking water。"
+  },
+  {
+   "id": 670,
+   "unit": "5-15",
+   "en": "The peaceful protest escalated as collective frustration over rising costs and poor governance spread diffusely through urban centers。"
+  },
+  {
+   "id": 671,
+   "unit": "5-15",
+   "en": "A sweeping panoramic shot of the refugee camp revealed overcrowding and isolated tents, a stark portrayal of humanitarian neglect。"
+  },
+  {
+   "id": 672,
+   "unit": "5-15",
+   "en": "Despite the hellish conditions in the slaughterhouse, the local council delayed reform, citing equivalent labor shortages in nearby industries。"
+  },
+  {
+   "id": 673,
+   "unit": "5-15",
+   "en": "Experts argue that national literacy campaigns must be paired with digital access to facilitate learning and reduce long-term paralysis in workforce development。"
+  },
+  {
+   "id": 674,
+   "unit": "6-1",
+   "en": "The daunting task of relocating thousands of refugees was made even harder by limited equipment and dense urban conditions."
+  },
+  {
+   "id": 675,
+   "unit": "6-1",
+   "en": "During the seminar, the speaker assured recipients of the new aid program that impactful reforms were underway."
+  }
+ ]
+}

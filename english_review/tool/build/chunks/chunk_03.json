@@ -1,0 +1,418 @@
+{
+ "unit_vocabulary": {
+  "2-30": [
+   "accord | accordance | accordant",
+   "boycott | boycotter | boycottable",
+   "conceive | conception | conceivable",
+   "colony | colonial | colonize",
+   "counterpart | counterparty | counterpartless",
+   "coward | cowardly | cowardice",
+   "demographic | demography | demographically",
+   "diameter | diametric | diametrically",
+   "drum | drummer | drumless",
+   "echo | echoic | echoless",
+   "fatigue | fatigued | fatigueless",
+   "flush | flushed | flushable",
+   "fragment | fragmented | fragmentary",
+   "harness | harnessed | harnessless",
+   "inhabit | inhabitant | inhabitable",
+   "incidentally | incidental | incident",
+   "intersection | intersect | intersectional",
+   "intrinsic | intrinsically | intrinsicality",
+   "interact | interaction | interactive",
+   "lever | leverage | leverless",
+   "motel | motellike | moteless",
+   "normalization | normalize | normalizable",
+   "pedestrian | pedestrianize | pedestrianism",
+   "peel | peeled | peeler",
+   "plunge | plunger | plunging",
+   "pop | popper | popless",
+   "preach | preacher | preachable",
+   "quantitative | quantity | quantitatively",
+   "reinforce | reinforcement | reinforced",
+   "snatch | snatcher | snatchy",
+   "sole | solely | soleless",
+   "spark | sparkly | sparkless",
+   "straight | straighten | straightness",
+   "sway | swaying | swayless",
+   "tub | tubful | tubless",
+   "tuck | tucked | tucker",
+   "warrant | warranty | warranted",
+   "wicked | wickedly | wickedness"
+  ],
+  "3-1": [
+   "brace | bracing | braced",
+   "bulb | bulbous | bulbed",
+   "compound | compounding | compounded",
+   "corporate | corporation | corporately",
+   "descend | descent | descending",
+   "discipline | disciplined | disciplinary",
+   "elapse | elapsed | elapsing",
+   "empire | imperial | empireless",
+   "flare | flaring | flared",
+   "hay | haystack | hayless",
+   "historic | historical | historically",
+   "kindergarten | kindergartener | kindergartenlike",
+   "luggage | luggageless | luggaged",
+   "mortal | mortality | mortally",
+   "mosquito | mosquitoey | mosquitoless",
+   "motive | motivation | motiveless",
+   "mug | mugger | mugged",
+   "occupy | occupation | occupied",
+   "peddle | peddler | peddling",
+   "perfume | perfumed | perfumery",
+   "pledge | pledged | pledger",
+   "practitioner | practice | practical",
+   "reckon | reckoning | reckoned",
+   "rebellion | rebellious | rebelliously",
+   "religious | religion | religiously",
+   "resistant | resistance | resist",
+   "scandal | scandalous | scandalize",
+   "sophomore | sophomoreic | sophomorehood",
+   "superiority | superior | superiorly",
+   "sympathy | sympathetic | sympathize",
+   "tin | tinny | tinned",
+   "violet | violetish | violetlike",
+   "vicinity | vicinal | vicinities",
+   "vital | vitality | vitally"
+  ],
+  "3-2": [
+   "algorithm | algorithmic | algorithmically",
+   "arise | arising | arisen",
+   "booth | boothed | boothless",
+   "bypass | bypassing | bypassed",
+   "captive | captivity | captor",
+   "cathedral | cathedralesque | cathedral-like",
+   "cigarette | cigarette-like | cigaretteless",
+   "complement | complementary | complementation",
+   "conspiracy | conspiratorial | conspire",
+   "crown | crowned | crownless",
+   "deem | deemed | deeming",
+   "dense | density | densely",
+   "discourse | discoursive | discourser",
+   "flaw | flawed | flawless",
+   "forthcoming | forthcomingness | forthcome",
+   "fuse | fused | fuseless",
+   "furniture | furnished | furnitureless",
+   "grocer | grocery | grocers",
+   "henceforth | hence | forth",
+   "industrialize | industrialization | industrialized",
+   "linger | lingering | lingerer",
+   "linear | linearity | linearly",
+   "magnet | magnetic | magnetism",
+   "marital | maritally | maritality",
+   "mute | muted | mutely",
+   "nominate | nomination | nominative",
+   "overhead | overheaded | overheadless",
+   "pedal | pedaled | pedalless",
+   "realm | realmless | realmic",
+   "roast | roasted | roaster",
+   "rotten | rottenness | rottenly",
+   "ruthless | ruthlessly | ruthlessness",
+   "spin | spinning | spinner",
+   "stitch | stitched | stitcher",
+   "suggest | suggestion | suggestive",
+   "thermal | thermally | thermality",
+   "tobacco | tobacco-like | tobaccoless"
+  ],
+  "3-3": [
+   "stir | stirring | stirrer",
+   "skim | skimming | skimmed",
+   "manifest | manifestation | manifestly",
+   "reproach | reproachful | reproachable",
+   "prone | proneness | pronely",
+   "steer | steering | steerable",
+   "grieve | grief | grieving",
+   "fiscal | fiscally | fiscalize",
+   "dread | dreadful | dreadfully",
+   "crawl | crawling | crawler",
+   "elastic | elasticity | elastically",
+   "interim | interimly | interimness",
+   "eloquent | eloquence | eloquently",
+   "pilgrim | pilgrimage | pilgrimlike",
+   "available | availability | availably",
+   "bolt | bolted | boltless",
+   "jug | jugful | jugless",
+   "assimilate | assimilation | assimilative",
+   "elbow | elbowed | elbowless",
+   "stagnant | stagnancy | stagnantly",
+   "roar | roaring | roarer",
+   "resemble | resemblance | resembling",
+   "chef | chefdom | chefless",
+   "axis | axial | axially",
+   "unite | unity | united",
+   "precaution | precautionary | precautionless",
+   "ax | axed | axless",
+   "dove | dovelike | doveless",
+   "tense | tension | tensely"
+  ],
+  "3-4": [
+   "turbulent | turbulence | turbulently",
+   "orchestra | orchestral | orchestrally",
+   "optimum | optimal | optimally",
+   "lodge | lodging | lodger",
+   "break | broken | breaker",
+   "hormone | hormonal | hormonally",
+   "signify | significance | significant",
+   "faint | faintness | faintly",
+   "restore | restoration | restorative",
+   "hut | hutlike | hutless",
+   "thrive | thriving | thriver",
+   "torch | torched | torchless",
+   "coordinate | coordination | coordinated",
+   "criminal | criminality | criminally",
+   "thigh | thighed | thighless",
+   "convict | conviction | convicted",
+   "alphabet | alphabetic | alphabetically",
+   "mask | masked | maskless",
+   "drone | droning | droneless",
+   "venue | venueless | venued",
+   "comprise | comprised | comprisal",
+   "compact | compaction | compactly",
+   "troop | trooper | troopless",
+   "residence | residential | resident",
+   "expertise | expert | expertize",
+   "recruit | recruitment | recruiter",
+   "atmosphere | atmospheric | atmospherically",
+   "gramme | grammage | grammeless",
+   "blade | bladed | bladeless",
+   "namely | name | named",
+   "knob | knobbed | knobless",
+   "trivial | triviality | trivially",
+   "consent | consensual | consentingly",
+   "engineering | engineer | engineered",
+   "favorable | favorably | favorableness",
+   "heave | heaving | heaver",
+   "default | defaulter | defaultless",
+   "weep | weeping | weeper",
+   "accordance | accord | accordant"
+  ]
+ },
+ "sentences": [
+  {
+   "id": 136,
+   "unit": "2-30",
+   "en": "The preacher's sole focus on quantitative growth metrics rather than qualitative community impact swayed many congregants to reconsider their support."
+  },
+  {
+   "id": 137,
+   "unit": "2-30",
+   "en": "At the intersection of art and commerce, pop musicians often struggle with the fragmentary nature of fame while trying to maintain intrinsic artistic integrity."
+  },
+  {
+   "id": 138,
+   "unit": "2-30",
+   "en": "The demographically diverse neighborhood's accord to pedestrianize the shopping district created sparks of innovation in urban planning circles."
+  },
+  {
+   "id": 139,
+   "unit": "2-30",
+   "en": "After conceiving a plan to reinforce the fragile bridge, engineers had to warrant that their calculations accounted for all intrinsic structural weaknesses."
+  },
+  {
+   "id": 140,
+   "unit": "3-1",
+   "en": "The corporate empire faced scandal when its bracing financial reports revealed compounded losses over the elapsed fiscal year, descending into chaos as rebellious shareholders demanded accountability."
+  },
+  {
+   "id": 141,
+   "unit": "3-1",
+   "en": "In the historic vicinity of the old perfume factory, practitioners still peddle violet-scented products while mosquitoes swarm around haystacks in the summer heat."
+  },
+  {
+   "id": 142,
+   "unit": "3-1",
+   "en": "The disciplined kindergarten teacher braced herself as she reckoned with a sophomore's mortally embarrassing question about why tinned vegetables lack vitality compared to fresh ones."
+  },
+  {
+   "id": 143,
+   "unit": "3-1",
+   "en": "After occupying the laboratory for months, researchers finally developed bulbous, flare-resistant glass that could revolutionize lighting in mosquitoey climates."
+  },
+  {
+   "id": 144,
+   "unit": "3-1",
+   "en": "The sympathetic judge heard the mugger's plea about his motiveless crime before sentencing him to community service at a local perfumery."
+  },
+  {
+   "id": 145,
+   "unit": "3-1",
+   "en": "During the religious rebellion, many pledged their superior loyalty to the cause while secretly maintaining corporate ties to the imperial government."
+  },
+  {
+   "id": 146,
+   "unit": "3-1",
+   "en": "The practical solution to luggage theft involved installing tin-plated lockers throughout the airport vicinity, though some considered this approach scandalously simplistic."
+  },
+  {
+   "id": 147,
+   "unit": "3-1",
+   "en": "As autumn descended, workers harvested the last hay before winter while peddlers sold bulb-based remedies promising vital health benefits."
+  },
+  {
+   "id": 148,
+   "unit": "3-1",
+   "en": "The resistant material's superiority became apparent when it withstood both flaring heat and descending impacts during military testing."
+  },
+  {
+   "id": 149,
+   "unit": "3-1",
+   "en": "Historically, many empires have elapsed not through external threats but through internal scandals that fractured corporate discipline among their ruling classes."
+  },
+  {
+   "id": 150,
+   "unit": "3-2",
+   "en": "The algorithmic approach to urban planning arose from the need to bypass traditional bureaucratic flaws in the forthcoming infrastructure projects."
+  },
+  {
+   "id": 151,
+   "unit": "3-2",
+   "en": "In the dense discourse about industrialization, many deem the crown jewel of progress to be the fusion of technology and sustainable practices."
+  },
+  {
+   "id": 152,
+   "unit": "3-2",
+   "en": "The cathedral-like architecture of the new shopping mall complements the historic district, though some critics suggest its overhead costs may prove rotten for local businesses."
+  },
+  {
+   "id": 153,
+   "unit": "3-2",
+   "en": "While lingering near the tobacco booth, the mute pianist spun a conspiratorial tale about the captive audience at last night's performance."
+  },
+  {
+   "id": 154,
+   "unit": "3-2",
+   "en": "The grocer's marital problems became magnetic material for neighborhood gossip after his nomination for local business awards."
+  },
+  {
+   "id": 155,
+   "unit": "3-2",
+   "en": "Thermal imaging revealed flaws in the furniture manufacturing process, henceforth changing how we roast wood for durability."
+  },
+  {
+   "id": 156,
+   "unit": "3-2",
+   "en": "In the realm of scientific research, linear thinking often gives way to more complementary approaches that fuse different disciplines."
+  },
+  {
+   "id": 157,
+   "unit": "3-2",
+   "en": "The ruthless efficiency of the industrialized food system stands in stark contrast to the pedal-powered methods of pre-war grocers."
+  },
+  {
+   "id": 158,
+   "unit": "3-2",
+   "en": "As the conspiracy theory gained momentum, even the most dense arguments couldn't stitch together a coherent explanation for the mysterious events."
+  },
+  {
+   "id": 159,
+   "unit": "3-2",
+   "en": "The magnetic personality of the cathedral's dean made him a crown favorite among parishioners, despite his occasionally muted sermons."
+  },
+  {
+   "id": 160,
+   "unit": "3-3",
+   "en": "The grieving chef stirred the soup mechanically, his usually eloquent words replaced by a stagnant silence that filled the kitchen."
+  },
+  {
+   "id": 161,
+   "unit": "3-3",
+   "en": "Fiscal concerns manifested clearly when the interim manager skimmed through the budget reports with increasing dread."
+  },
+  {
+   "id": 162,
+   "unit": "3-3",
+   "en": "The pilgrim's stirring speech about unity resembled the roaring waterfall nearby, both powerful and axial to the community's spirit."
+  },
+  {
+   "id": 163,
+   "unit": "3-3",
+   "en": "\"Your reproachable actions need addressing,\" said the judge, steering the tense courtroom discussion toward precautionary measures."
+  },
+  {
+   "id": 164,
+   "unit": "3-3",
+   "en": "The elastic band snapped back axially, while nearby a dove cooed peacefully, creating an odd contrast to the bolt of lightning that split the sky."
+  },
+  {
+   "id": 165,
+   "unit": "3-3",
+   "en": "After assimilating the shocking news, she stood frozen - her usually animated elbows now stiff, her voice reduced to a crawl."
+  },
+  {
+   "id": 166,
+   "unit": "3-3",
+   "en": "The available data suggests we're prone to fiscal crises when precautionary measures aren't implemented during prosperous periods."
+  },
+  {
+   "id": 167,
+   "unit": "3-3",
+   "en": "His jug of water remained untouched as he delivered an eloquent yet reproachful address about the stagnant progress of their united mission."
+  },
+  {
+   "id": 168,
+   "unit": "3-3",
+   "en": "The roaring crowd's stirring reaction to the performance manifested in a spontaneous standing ovation that lasted several minutes."
+  },
+  {
+   "id": 169,
+   "unit": "3-3",
+   "en": "With bolted doors and tense expressions, the team skimmed through documents resembling evidence of dreadful financial mismanagement."
+  },
+  {
+   "id": 170,
+   "unit": "3-4",
+   "en": "Here are sophisticated sentences incorporating multiple vocabulary words from your list:"
+  },
+  {
+   "id": 171,
+   "unit": "3-4",
+   "en": "The turbulent atmosphere in the remote mountain lodge made it difficult to restore order as criminal elements thrived in the darkness, their torches flickering against the compact huts."
+  },
+  {
+   "id": 172,
+   "unit": "3-4",
+   "en": "Forensic expertise was required to coordinate the investigation when faint traces of hormones were discovered on the blade near the convict's thigh, potentially signifying foul play."
+  },
+  {
+   "id": 173,
+   "unit": "3-4",
+   "en": "The orchestra's optimal performance comprised precisely timed movements where each musician's consent to follow the conductor prevented trivial mistakes from disrupting the musical atmosphere."
+  },
+  {
+   "id": 174,
+   "unit": "3-4",
+   "en": "Engineering recruits struggled to heave the heavy drone equipment through the venue's narrow passages while maintaining accordance with safety protocols."
+  },
+  {
+   "id": 175,
+   "unit": "3-4",
+   "en": "Hidden behind an alphabet mask of respectability, the criminal troop operated from an unassuming residence, their operations comprising drug trafficking and defaulting on loans."
+  },
+  {
+   "id": 176,
+   "unit": "3-4",
+   "en": "The anthropologist's fieldwork in the tribal hut revealed how their thriving culture rested on favorable environmental conditions and optimal resource management."
+  },
+  {
+   "id": 177,
+   "unit": "3-4",
+   "en": "From the trivial matter of a loose doorknob to the complex engineering of the building's ventilation system, every detail was coordinated to create the perfect concert venue atmosphere."
+  },
+  {
+   "id": 178,
+   "unit": "3-4",
+   "en": "The convict's faint weeping could be heard through the residence walls as forensic teams worked to restore the crime scene to its original state for investigation."
+  },
+  {
+   "id": 179,
+   "unit": "3-4",
+   "en": "Military recruits trained in optimal troop movements, their expertise allowing them to coordinate complex maneuvers through turbulent terrain while carrying heavy blades and torches."
+  },
+  {
+   "id": 180,
+   "unit": "3-4",
+   "en": "The hormonal imbalance signified by the patient's symptoms required restoration through precise medical intervention and favorable lifestyle changes."
+  }
+ ]
+}
